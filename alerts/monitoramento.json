@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-30T18:58:48-03:00",
- "updatedLabel": "30/11/2026 18:58",
+ "updatedAt": "2026-11-30T20:52:04-03:00",
+ "updatedLabel": "30/11/2026 20:52",
  "fenabrave": {
   "url": "https://www.fenabrave.org.br/portal/files/2026_10_02 2.pdf",
   "periodo": "Outubro/2026",
@@ -4391,120 +4391,120 @@
   ]
  },
  "seminovos": {
-  "gerado_em": "2026-11-30T09:01:17-03:00",
+  "gerado_em": "2026-11-30T20:50:27-03:00",
   "dia": "2026-11-30",
   "lojas": {
    "movida": {
     "cats": {
      "Hatch": {
-      "n": 2601,
-      "media": 68703,
+      "n": 2498,
+      "media": 68728,
       "mediana": 69300,
-      "km": 56118,
+      "km": 56154,
       "ano": 2025.0
      },
      "Sedã": {
-      "n": 1125,
-      "media": 88411,
-      "mediana": 86200,
-      "km": 51984,
+      "n": 1066,
+      "media": 88665,
+      "mediana": 86900,
+      "km": 52278,
       "ano": 2025.4
      },
      "SUV": {
-      "n": 1639,
-      "media": 113288,
+      "n": 1521,
+      "media": 113446,
       "mediana": 110600,
-      "km": 47367,
+      "km": 48041,
       "ano": 2025.1
      },
      "Picape": {
-      "n": 388,
-      "media": 105390,
-      "mediana": 86400,
-      "km": 47227,
+      "n": 377,
+      "media": 105813,
+      "mediana": 86800,
+      "km": 48000,
       "ano": 2025.2
      },
      "Outros": {
-      "n": 122,
-      "media": 114712,
+      "n": 123,
+      "media": 115146,
       "mediana": 113300,
-      "km": 46792,
+      "km": 46597,
       "ano": 2025.3
      },
      "Total": {
-      "n": 5875,
-      "media": 88294,
-      "mediana": 83500,
-      "km": 52104,
+      "n": 5585,
+      "media": 88237,
+      "mediana": 83400,
+      "km": 52444,
       "ano": 2025.1
      }
     },
-    "total_site": 5882,
+    "total_site": 5586,
     "dia": "2026-11-30"
    },
    "localiza": {
     "cats": {
      "Hatch": {
-      "n": 10139,
-      "media": 79362,
-      "mediana": 80990,
-      "km": 33786,
+      "n": 9601,
+      "media": 78755,
+      "mediana": 80290,
+      "km": 34226,
       "ano": 2025.7
      },
      "Sedã": {
-      "n": 3264,
-      "media": 103233,
-      "mediana": 91590,
-      "km": 36533,
-      "ano": 2025.5
+      "n": 3073,
+      "media": 102785,
+      "mediana": 90890,
+      "km": 36811,
+      "ano": 2025.6
      },
      "SUV": {
-      "n": 4878,
-      "media": 140116,
-      "mediana": 136490,
-      "km": 34463,
-      "ano": 2025.1
+      "n": 4464,
+      "media": 140483,
+      "mediana": 136190,
+      "km": 34727,
+      "ano": 2025.2
      },
      "Picape": {
-      "n": 1232,
-      "media": 114984,
-      "mediana": 108690,
-      "km": 40965,
+      "n": 1189,
+      "media": 115851,
+      "mediana": 109690,
+      "km": 41421,
       "ano": 2025.2
      },
      "Outros": {
-      "n": 595,
-      "media": 148683,
-      "mediana": 117290,
-      "km": 40886,
-      "ano": 2025.4
+      "n": 568,
+      "media": 149656,
+      "mediana": 116240,
+      "km": 41763,
+      "ano": 2025.5
      },
      "Total": {
-      "n": 20108,
-      "media": 102209,
-      "mediana": 88190,
-      "km": 35046,
+      "n": 18895,
+      "media": 101712,
+      "mediana": 87090,
+      "km": 35444,
       "ano": 2025.5
      }
     },
-    "total_site": 20125,
+    "total_site": 18937,
     "dia": "2026-11-30"
    },
    "turbi": {
     "cats": {
      "Hatch": {
-      "n": 42,
-      "media": 85021,
-      "mediana": 85990,
-      "km": 24876,
+      "n": 13,
+      "media": 85452,
+      "mediana": 86990,
+      "km": 27075,
       "ano": 2025.4
      },
      "SUV": {
-      "n": 72,
-      "media": 110213,
-      "mediana": 104990,
-      "km": 32697,
-      "ano": 2024.9
+      "n": 35,
+      "media": 113247,
+      "mediana": 102990,
+      "km": 31746,
+      "ano": 2025.1
      },
      "Picape": {
       "n": 2,
@@ -4514,14 +4514,14 @@
       "ano": 2025.0
      },
      "Total": {
-      "n": 116,
-      "media": 101045,
-      "mediana": 98990,
-      "km": 29694,
-      "ano": 2025.1
+      "n": 50,
+      "media": 105790,
+      "mediana": 99490,
+      "km": 30174,
+      "ano": 2025.2
      }
     },
-    "total_site": 116,
+    "total_site": 50,
     "dia": "2026-11-30"
    }
   },
@@ -4638,162 +4638,162 @@
     "lojas": {
      "movida": {
       "Hatch": {
-       "media": 69111,
+       "media": 69116,
        "mediana": 69660,
-       "n": 2624,
-       "km": 56226,
+       "n": 2603,
+       "km": 56233,
        "ano": 2025.0,
        "dias": 5,
-       "var": -1.91,
+       "var": -1.9,
        "var_cesta": -0.99,
-       "cesta_n": 2558
+       "cesta_n": 2539
       },
       "Sedã": {
-       "media": 88563,
-       "mediana": 87540,
-       "n": 1196,
-       "km": 51547,
+       "media": 88614,
+       "mediana": 87680,
+       "n": 1184,
+       "km": 51606,
        "ano": 2025.4,
        "dias": 5,
-       "var": -1.48,
+       "var": -1.42,
        "var_cesta": -1.94,
-       "cesta_n": 1174
+       "cesta_n": 1164
       },
       "SUV": {
-       "media": 113685,
+       "media": 113716,
        "mediana": 110960,
-       "n": 1691,
-       "km": 46771,
+       "n": 1667,
+       "km": 46906,
        "ano": 2025.1,
        "dias": 5,
-       "var": -3.05,
-       "var_cesta": -2.16,
-       "cesta_n": 1588
+       "var": -3.03,
+       "var_cesta": -2.18,
+       "cesta_n": 1569
       },
       "Picape": {
-       "media": 105361,
-       "mediana": 86320,
-       "n": 352,
-       "km": 46414,
+       "media": 105445,
+       "mediana": 86400,
+       "n": 350,
+       "km": 46568,
        "ano": 2025.2,
        "dias": 5,
-       "var": 0.32,
-       "var_cesta": -0.8,
-       "cesta_n": 292
+       "var": 0.4,
+       "var_cesta": -0.56,
+       "cesta_n": 291
       },
       "Outros": {
-       "media": 115342,
+       "media": 115429,
        "mediana": 113910,
        "n": 104,
-       "km": 46617,
+       "km": 46578,
        "ano": 2025.3,
        "dias": 5,
-       "var": -3.43,
-       "var_cesta": -1.53,
-       "cesta_n": 82
+       "var": -3.35,
+       "var_cesta": -1.55,
+       "cesta_n": 83
       },
       "Total": {
-       "media": 88590,
-       "mediana": 84280,
-       "n": 5966,
-       "km": 51860,
+       "media": 88578,
+       "mediana": 84260,
+       "n": 5908,
+       "km": 51928,
        "ano": 2025.1,
        "dias": 5,
-       "var": -2.91,
-       "var_cesta": -1.51,
-       "cesta_n": 5694
+       "var": -2.93,
+       "var_cesta": -1.5,
+       "cesta_n": 5646
       }
      },
      "localiza": {
       "Hatch": {
-       "media": 79388,
-       "mediana": 80490,
-       "n": 10041,
-       "km": 33883,
+       "media": 79262,
+       "mediana": 80450,
+       "n": 9953,
+       "km": 33952,
        "ano": 2025.7,
-       "dias": 4,
-       "var": 0.65,
-       "var_cesta": -0.4,
-       "cesta_n": 8829
+       "dias": 5,
+       "var": 0.49,
+       "var_cesta": -0.66,
+       "cesta_n": 8690
       },
       "Sedã": {
-       "media": 103464,
-       "mediana": 92390,
-       "n": 3335,
-       "km": 36412,
+       "media": 103328,
+       "mediana": 92090,
+       "n": 3283,
+       "km": 36492,
        "ano": 2025.5,
-       "dias": 4,
-       "var": -1.76,
-       "var_cesta": -0.48,
-       "cesta_n": 2818
+       "dias": 5,
+       "var": -1.89,
+       "var_cesta": -0.68,
+       "cesta_n": 2762
       },
       "SUV": {
-       "media": 140145,
-       "mediana": 136315,
-       "n": 5185,
-       "km": 34340,
-       "ano": 2025.0,
-       "dias": 4,
-       "var": -0.17,
-       "var_cesta": -1.85,
-       "cesta_n": 4830
+       "media": 140212,
+       "mediana": 136290,
+       "n": 5041,
+       "km": 34417,
+       "ano": 2025.1,
+       "dias": 5,
+       "var": -0.12,
+       "var_cesta": -2.06,
+       "cesta_n": 4638
       },
       "Picape": {
-       "media": 114448,
-       "mediana": 108078,
-       "n": 1280,
-       "km": 40881,
+       "media": 114728,
+       "mediana": 108400,
+       "n": 1262,
+       "km": 40989,
        "ano": 2025.2,
-       "dias": 4,
-       "var": 1.77,
-       "var_cesta": -0.7,
-       "cesta_n": 1214
+       "dias": 5,
+       "var": 2.02,
+       "var_cesta": -1.0,
+       "cesta_n": 1195
       },
       "Outros": {
-       "media": 150917,
-       "mediana": 121628,
-       "n": 584,
-       "km": 39614,
+       "media": 150665,
+       "mediana": 120550,
+       "n": 581,
+       "km": 40044,
        "ano": 2025.5,
-       "dias": 4,
-       "var": 0.54,
-       "var_cesta": -2.04,
-       "cesta_n": 563
+       "dias": 5,
+       "var": 0.37,
+       "var_cesta": -2.29,
+       "cesta_n": 560
       },
       "Total": {
-       "media": 102995,
-       "mediana": 89240,
-       "n": 20426,
-       "km": 35014,
+       "media": 102738,
+       "mediana": 88810,
+       "n": 20119,
+       "km": 35100,
        "ano": 2025.5,
-       "dias": 4,
-       "var": -1.85,
-       "var_cesta": -0.87,
-       "cesta_n": 18255
+       "dias": 5,
+       "var": -2.09,
+       "var_cesta": -1.1,
+       "cesta_n": 17845
       }
      },
      "turbi": {
       "Hatch": {
-       "media": 84718,
-       "mediana": 85290,
-       "n": 54,
-       "km": 25231,
+       "media": 84804,
+       "mediana": 85490,
+       "n": 48,
+       "km": 25671,
        "ano": 2025.3,
        "dias": 5
       },
       "SUV": {
-       "media": 111765,
-       "mediana": 111090,
-       "n": 82,
-       "km": 32865,
+       "media": 112372,
+       "mediana": 110690,
+       "n": 74,
+       "km": 32675,
        "ano": 2024.9,
        "dias": 5
       },
       "Total": {
-       "media": 101097,
-       "mediana": 99590,
-       "n": 136,
-       "km": 29795,
+       "media": 102046,
+       "mediana": 99690,
+       "n": 123,
+       "km": 29891,
        "ano": 2025.1,
        "dias": 5
       },
@@ -4814,46 +4814,32 @@
     "modelo": "Volkswagen Polo (Hatch)",
     "cat": "Hatch",
     "movida": {
-     "n": 670,
-     "preco": 74922,
-     "var": -0.84
+     "n": 661,
+     "preco": 74928,
+     "var": -0.86
     },
     "localiza": {
-     "n": 1769,
-     "preco": 85458,
-     "var": 0.57
+     "n": 1768,
+     "preco": 85152,
+     "var": 0.23
     },
     "turbi": {
-     "n": 8,
-     "preco": 89619
+     "n": 9,
+     "preco": 89444
     }
    },
    {
     "modelo": "Fiat Argo (Hatch)",
     "cat": "Hatch",
     "movida": {
-     "n": 508,
-     "preco": 72235,
-     "var": -0.55
+     "n": 505,
+     "preco": 72237,
+     "var": -0.54
     },
     "localiza": {
-     "n": 1856,
-     "preco": 77866,
-     "var": -1.8
-    }
-   },
-   {
-    "modelo": "Fiat Mobi (Hatch)",
-    "cat": "Hatch",
-    "movida": {
-     "n": 352,
-     "preco": 61773,
-     "var": -0.68
-    },
-    "localiza": {
-     "n": 1758,
-     "preco": 67535,
-     "var": -0.52
+     "n": 1864,
+     "preco": 77734,
+     "var": -2.01
     }
    },
    {
@@ -4861,31 +4847,45 @@
     "cat": "Hatch",
     "movida": {
      "n": 284,
-     "preco": 76850,
+     "preco": 76859,
      "var": -1.12
     },
     "localiza": {
-     "n": 1760,
-     "preco": 83247,
-     "var": -0.12
+     "n": 1789,
+     "preco": 82943,
+     "var": -0.48
     },
     "turbi": {
-     "n": 31,
-     "preco": 86613
+     "n": 28,
+     "preco": 86597
+    }
+   },
+   {
+    "modelo": "Fiat Mobi (Hatch)",
+    "cat": "Hatch",
+    "movida": {
+     "n": 350,
+     "preco": 61769,
+     "var": -0.68
+    },
+    "localiza": {
+     "n": 1736,
+     "preco": 67436,
+     "var": -0.81
     }
    },
    {
     "modelo": "Renault Kwid (Hatch)",
     "cat": "Hatch",
     "movida": {
-     "n": 673,
-     "preco": 55435,
+     "n": 667,
+     "preco": 55449,
      "var": -1.31
     },
     "localiza": {
-     "n": 1196,
-     "preco": 65101,
-     "var": 0.13
+     "n": 1160,
+     "preco": 64995,
+     "var": -0.09
     }
    },
    {
@@ -4893,17 +4893,17 @@
     "cat": "Hatch",
     "movida": {
      "n": 39,
-     "preco": 73508,
-     "var": -3.84
+     "preco": 73554,
+     "var": -3.68
     },
     "localiza": {
-     "n": 1593,
-     "preco": 82549,
-     "var": -0.39
+     "n": 1532,
+     "preco": 82466,
+     "var": -0.49
     },
     "turbi": {
-     "n": 15,
-     "preco": 84582
+     "n": 14,
+     "preco": 84615
     }
    },
    {
@@ -4911,13 +4911,13 @@
     "cat": "Sedã",
     "movida": {
      "n": 9,
-     "preco": 85016,
-     "var": -2.16
+     "preco": 85188,
+     "var": -2.06
     },
     "localiza": {
-     "n": 1454,
-     "preco": 91563,
-     "var": -0.43
+     "n": 1424,
+     "preco": 91328,
+     "var": -0.61
     }
    },
    {
@@ -4925,31 +4925,31 @@
     "cat": "Sedã",
     "movida": {
      "n": 345,
-     "preco": 88792,
-     "var": -1.9
+     "preco": 88824,
+     "var": -1.89
     },
     "localiza": {
-     "n": 829,
-     "preco": 90574,
-     "var": -0.24
+     "n": 815,
+     "preco": 90313,
+     "var": -0.47
     }
    },
    {
     "modelo": "Volkswagen Tcross (SUV)",
     "cat": "SUV",
     "movida": {
-     "n": 357,
-     "preco": 115527,
-     "var": -0.86
+     "n": 354,
+     "preco": 115621,
+     "var": -0.78
     },
     "localiza": {
-     "n": 768,
-     "preco": 139670,
-     "var": -1.5
+     "n": 721,
+     "preco": 139197,
+     "var": -1.89
     },
     "turbi": {
-     "n": 34,
-     "preco": 115990
+     "n": 29,
+     "preco": 115390
     }
    },
    {
@@ -4957,30 +4957,30 @@
     "cat": "Picape",
     "movida": {
      "n": 116,
-     "preco": 86896,
-     "var": 2.1
+     "preco": 87349,
+     "var": 2.78
     },
     "localiza": {
-     "n": 676,
-     "preco": 98725,
-     "var": -0.65
+     "n": 663,
+     "preco": 98623,
+     "var": -0.97
     }
    },
    {
     "modelo": "Jeep Compass (SUV)",
     "cat": "SUV",
     "movida": {
-     "n": 88,
-     "preco": 132105,
-     "var": -2.07
+     "n": 87,
+     "preco": 132185,
+     "var": -2.02
     },
     "localiza": {
-     "n": 666,
-     "preco": 143866,
-     "var": -0.8
+     "n": 648,
+     "preco": 144138,
+     "var": -0.84
     },
     "turbi": {
-     "n": 8,
+     "n": 7,
      "preco": 125512
     }
    },
@@ -4988,96 +4988,96 @@
     "modelo": "Volkswagen Virtus (Sedã)",
     "cat": "Sedã",
     "movida": {
-     "n": 311,
-     "preco": 99836,
-     "var": -2.62
+     "n": 308,
+     "preco": 99829,
+     "var": -2.63
     },
     "localiza": {
-     "n": 304,
-     "preco": 113548,
-     "var": -0.35
+     "n": 297,
+     "preco": 113648,
+     "var": -0.17
     }
    },
    {
     "modelo": "Nissan Kicks (SUV)",
     "cat": "SUV",
     "movida": {
-     "n": 138,
-     "preco": 104836,
-     "var": -2.02
+     "n": 137,
+     "preco": 104788,
+     "var": -2.07
     },
     "localiza": {
-     "n": 449,
-     "preco": 129033,
-     "var": -1.68
+     "n": 453,
+     "preco": 129049,
+     "var": -1.73
     }
    },
    {
     "modelo": "Fiat Cronos (Sedã)",
     "cat": "Sedã",
     "movida": {
-     "n": 222,
-     "preco": 79153,
-     "var": -2.11
+     "n": 219,
+     "preco": 79147,
+     "var": -2.13
     },
     "localiza": {
-     "n": 347,
-     "preco": 90251,
-     "var": -0.57
+     "n": 346,
+     "preco": 89743,
+     "var": -1.18
     }
    },
    {
     "modelo": "Hyundai Creta (SUV)",
     "cat": "SUV",
     "movida": {
-     "n": 132,
-     "preco": 121302,
-     "var": -0.76
+     "n": 128,
+     "preco": 121366,
+     "var": -0.7
     },
     "localiza": {
-     "n": 342,
-     "preco": 137567,
-     "var": -1.6
+     "n": 344,
+     "preco": 137288,
+     "var": -1.9
     },
     "turbi": {
      "n": 4,
-     "preco": 139870
+     "preco": 140610
     }
    },
    {
     "modelo": "Volkswagen Nivus (SUV)",
     "cat": "SUV",
     "movida": {
-     "n": 234,
-     "preco": 107859,
-     "var": -2.93
+     "n": 232,
+     "preco": 107860,
+     "var": -2.94
     },
     "localiza": {
-     "n": 218,
-     "preco": 123964,
-     "var": -0.88
+     "n": 206,
+     "preco": 123791,
+     "var": -0.98
     },
     "turbi": {
-     "n": 11,
-     "preco": 96990
+     "n": 10,
+     "preco": 96290
     }
    },
    {
     "modelo": "Jeep Renegade (SUV)",
     "cat": "SUV",
     "movida": {
-     "n": 37,
-     "preco": 115685,
-     "var": -0.33
+     "n": 36,
+     "preco": 115675,
+     "var": -0.36
     },
     "localiza": {
-     "n": 375,
-     "preco": 123782,
-     "var": -2.84
+     "n": 357,
+     "preco": 124077,
+     "var": -2.9
     },
     "turbi": {
      "n": 15,
-     "preco": 103540
+     "preco": 103350
     }
    },
    {
@@ -5085,13 +5085,13 @@
     "cat": "SUV",
     "movida": {
      "n": 34,
-     "preco": 152839,
-     "var": -2.64
+     "preco": 152632,
+     "var": -2.76
     },
     "localiza": {
-     "n": 368,
-     "preco": 161935,
-     "var": -3.14
+     "n": 353,
+     "preco": 162147,
+     "var": -3.28
     }
    },
    {
@@ -5099,59 +5099,59 @@
     "cat": "SUV",
     "movida": {
      "n": 10,
-     "preco": 106330,
-     "var": -1.99
+     "preco": 106208,
+     "var": -2.11
     },
     "localiza": {
-     "n": 369,
-     "preco": 120249,
-     "var": -1.12
+     "n": 363,
+     "preco": 120425,
+     "var": -0.96
     },
     "turbi": {
      "n": 9,
-     "preco": 102390
+     "preco": 101990
     }
    },
    {
     "modelo": "Volkswagen Taos (SUV)",
     "cat": "SUV",
     "movida": {
-     "n": 79,
-     "preco": 135449,
-     "var": -4.03
+     "n": 77,
+     "preco": 135372,
+     "var": -4.11
     },
     "localiza": {
-     "n": 286,
-     "preco": 148611,
-     "var": -1.82
+     "n": 272,
+     "preco": 148565,
+     "var": -1.89
     }
    },
    {
     "modelo": "Volkswagen Saveiro (Picape)",
     "cat": "Picape",
     "movida": {
-     "n": 131,
-     "preco": 82602,
+     "n": 130,
+     "preco": 82612,
      "var": -1.9
     },
     "localiza": {
-     "n": 196,
-     "preco": 84658,
-     "var": -0.0
+     "n": 187,
+     "preco": 84551,
+     "var": -0.16
     }
    },
    {
     "modelo": "Volkswagen Tera (SUV)",
     "cat": "SUV",
     "movida": {
-     "n": 84,
-     "preco": 106330,
-     "var": -5.88
+     "n": 82,
+     "preco": 105520,
+     "var": -6.6
     },
     "localiza": {
-     "n": 216,
-     "preco": 124915,
-     "var": -6.98
+     "n": 219,
+     "preco": 123650,
+     "var": -7.92
     }
    },
    {
@@ -5163,9 +5163,9 @@
      "var": -2.26
     },
     "localiza": {
-     "n": 284,
-     "preco": 123504,
-     "var": -0.22
+     "n": 269,
+     "preco": 122918,
+     "var": -0.72
     }
    },
    {
@@ -5173,27 +5173,13 @@
     "cat": "Outros",
     "movida": {
      "n": 24,
-     "preco": 94703,
-     "var": -1.19
+     "preco": 94901,
+     "var": -1.21
     },
     "localiza": {
-     "n": 235,
-     "preco": 104491,
-     "var": -0.27
-    }
-   },
-   {
-    "modelo": "Fiat Pulse (SUV)",
-    "cat": "SUV",
-    "movida": {
-     "n": 100,
-     "preco": 94908,
-     "var": -2.6
-    },
-    "localiza": {
-     "n": 156,
-     "preco": 112516,
-     "var": 0.8
+     "n": 232,
+     "preco": 104564,
+     "var": -0.21
     }
    },
    {
@@ -5205,32 +5191,46 @@
      "var": -1.95
     },
     "localiza": {
-     "n": 231,
-     "preco": 152532,
-     "var": -2.09
+     "n": 251,
+     "preco": 152521,
+     "var": -2.15
+    }
+   },
+   {
+    "modelo": "Fiat Pulse (SUV)",
+    "cat": "SUV",
+    "movida": {
+     "n": 98,
+     "preco": 94897,
+     "var": -2.62
+    },
+    "localiza": {
+     "n": 148,
+     "preco": 112595,
+     "var": 0.71
     }
    },
    {
     "modelo": "Chevrolet Spin (Outros)",
     "cat": "Outros",
     "movida": {
-     "n": 59,
-     "preco": 122265,
-     "var": -1.42
+     "n": 60,
+     "preco": 122078,
+     "var": -1.47
     },
     "localiza": {
      "n": 168,
-     "preco": 127277,
-     "var": -2.36
+     "preco": 126265,
+     "var": -3.05
     }
    },
    {
     "modelo": "Renault Logan (Sedã)",
     "cat": "Sedã",
     "movida": {
-     "n": 213,
-     "preco": 69055,
-     "var": -1.24
+     "n": 209,
+     "preco": 69121,
+     "var": -1.15
     },
     "localiza": {
      "n": 3,
@@ -5242,14 +5242,14 @@
     "modelo": "Renault Kardian (SUV)",
     "cat": "SUV",
     "movida": {
-     "n": 151,
-     "preco": 88910,
-     "var": -1.54
+     "n": 149,
+     "preco": 88930,
+     "var": -1.52
     },
     "localiza": {
-     "n": 60,
-     "preco": 99502,
-     "var": -2.8
+     "n": 54,
+     "preco": 99550,
+     "var": -2.75
     }
    },
    {
@@ -5257,46 +5257,46 @@
     "cat": "Picape",
     "movida": {
      "n": 27,
-     "preco": 123308,
-     "var": -3.75
+     "preco": 123411,
+     "var": -3.73
     },
     "localiza": {
-     "n": 146,
-     "preco": 138502,
-     "var": -0.43
+     "n": 145,
+     "preco": 138295,
+     "var": -0.73
     }
    }
   ],
   "comparacao": [
    {
     "cat": "Hatch",
-    "dif": -6.01,
-    "carros": 1625
+    "dif": -5.69,
+    "carros": 1606
    },
    {
     "cat": "Sedã",
-    "dif": -8.79,
-    "carros": 802
+    "dif": -8.41,
+    "carros": 785
    },
    {
     "cat": "SUV",
-    "dif": -12.77,
-    "carros": 1254
+    "dif": -12.53,
+    "carros": 1227
    },
    {
     "cat": "Picape",
-    "dif": -8.0,
-    "carros": 293
+    "dif": -7.59,
+    "carros": 289
    },
    {
     "cat": "Outros",
-    "dif": -4.15,
+    "dif": -3.67,
     "carros": 83
    },
    {
     "cat": "Total",
-    "dif": -8.8,
-    "carros": 4056
+    "dif": -8.47,
+    "carros": 3990
    }
   ],
   "semanal": {
@@ -5609,40 +5609,40 @@
      "dia": "2026-11-30",
      "cats": {
       "Hatch": {
-       "media": 68703,
-       "n": 2601,
-       "var": -0.46,
-       "var_cesta": -0.04
+       "media": 68728,
+       "n": 2498,
+       "var": -0.42,
+       "var_cesta": -0.03
       },
       "Sedã": {
-       "media": 88411,
-       "n": 1125,
-       "var": -0.57,
-       "var_cesta": -0.68
+       "media": 88665,
+       "n": 1066,
+       "var": -0.29,
+       "var_cesta": -0.62
       },
       "SUV": {
-       "media": 113288,
-       "n": 1639,
-       "var": -0.39,
-       "var_cesta": 0.15
+       "media": 113446,
+       "n": 1521,
+       "var": -0.25,
+       "var_cesta": -0.04
       },
       "Picape": {
-       "media": 105390,
-       "n": 388,
-       "var": 0.77,
-       "var_cesta": 1.3
+       "media": 105813,
+       "n": 377,
+       "var": 1.18,
+       "var_cesta": 2.23
       },
       "Outros": {
-       "media": 114712,
-       "n": 122,
-       "var": -1.69,
+       "media": 115146,
+       "n": 123,
+       "var": -1.32,
        "var_cesta": -0.22
       },
       "Total": {
-       "media": 88294,
-       "n": 5875,
-       "var": -0.16,
-       "var_cesta": -0.03
+       "media": 88237,
+       "n": 5585,
+       "var": -0.23,
+       "var_cesta": -0.0
       }
      }
     }
@@ -5857,6 +5857,47 @@
        "var_cesta": 0.0
       }
      }
+    },
+    {
+     "dia": "2026-11-30",
+     "cats": {
+      "Hatch": {
+       "media": 78755,
+       "n": 9601,
+       "var": -0.76,
+       "var_cesta": -1.09
+      },
+      "Sedã": {
+       "media": 102785,
+       "n": 3073,
+       "var": -0.43,
+       "var_cesta": -0.64
+      },
+      "SUV": {
+       "media": 140483,
+       "n": 4464,
+       "var": 0.26,
+       "var_cesta": -0.66
+      },
+      "Picape": {
+       "media": 115851,
+       "n": 1189,
+       "var": 0.75,
+       "var_cesta": -1.06
+      },
+      "Outros": {
+       "media": 149656,
+       "n": 568,
+       "var": 0.65,
+       "var_cesta": 0.02
+      },
+      "Total": {
+       "media": 101712,
+       "n": 18895,
+       "var": -0.49,
+       "var_cesta": -0.88
+      }
+     }
     }
    ],
    "turbi": [
@@ -5950,16 +5991,16 @@
      "dia": "2026-11-30",
      "cats": {
       "Hatch": {
-       "media": 85021,
-       "n": 42,
-       "var": 0.33,
-       "var_cesta": 0.07
+       "media": 85452,
+       "n": 13,
+       "var": 0.84,
+       "var_cesta": -0.13
       },
       "SUV": {
-       "media": 110213,
-       "n": 72,
-       "var": -1.12,
-       "var_cesta": -2.39
+       "media": 113247,
+       "n": 35,
+       "var": 1.6,
+       "var_cesta": -2.27
       },
       "Picape": {
        "media": 107490,
@@ -5968,10 +6009,10 @@
        "var_cesta": -2.27
       },
       "Total": {
-       "media": 101045,
-       "n": 116,
-       "var": -0.8,
-       "var_cesta": -1.51
+       "media": 105790,
+       "n": 50,
+       "var": 3.86,
+       "var_cesta": -1.67
       }
      }
     }
@@ -5981,45 +6022,45 @@
    "movida|localiza": [
     {
      "cat": "Hatch",
-     "dif": -6.01,
-     "carros": 1625
+     "dif": -5.69,
+     "carros": 1606
     },
     {
      "cat": "Sedã",
-     "dif": -8.79,
-     "carros": 802
+     "dif": -8.41,
+     "carros": 785
     },
     {
      "cat": "SUV",
-     "dif": -12.77,
-     "carros": 1254
+     "dif": -12.53,
+     "carros": 1227
     },
     {
      "cat": "Picape",
-     "dif": -8.0,
-     "carros": 293
+     "dif": -7.59,
+     "carros": 289
     },
     {
      "cat": "Outros",
-     "dif": -4.15,
+     "dif": -3.67,
      "carros": 83
     },
     {
      "cat": "Total",
-     "dif": -8.8,
-     "carros": 4056
+     "dif": -8.47,
+     "carros": 3990
     }
    ],
    "movida|turbi": [
     {
      "cat": "Hatch",
-     "dif": -6.93,
-     "carros": 52
+     "dif": -7.1,
+     "carros": 48
     },
     {
      "cat": "SUV",
-     "dif": 1.0,
-     "carros": 75
+     "dif": 1.44,
+     "carros": 68
     },
     {
      "cat": "Picape",
@@ -6028,34 +6069,34 @@
     },
     {
      "cat": "Total",
-     "dif": -2.34,
-     "carros": 129
+     "dif": -2.22,
+     "carros": 118
     }
    ],
    "localiza|turbi": [
     {
      "cat": "Hatch",
-     "dif": -3.52,
-     "carros": 52
+     "dif": -3.38,
+     "carros": 48
     },
     {
      "cat": "SUV",
-     "dif": 16.97,
-     "carros": 80
+     "dif": 17.33,
+     "carros": 73
     },
     {
      "cat": "Picape",
-     "dif": 11.63,
+     "dif": 11.57,
      "carros": 2
     },
     {
      "cat": "Total",
-     "dif": 8.52,
-     "carros": 134
+     "dif": 8.69,
+     "carros": 123
     }
    ]
   },
-  "resumo": "Movida: 5.966 carros anunciados, preço médio R$ 88.590, -1,51% no mês na mesma cesta de modelos. Localiza: 20.426 carros anunciados, preço médio R$ 102.995, -0,87% no mês na mesma cesta de modelos. Turbi: 136 carros anunciados, preço médio R$ 101.097.",
+  "resumo": "Movida: 5.908 carros anunciados, preço médio R$ 88.578, -1,5% no mês na mesma cesta de modelos. Localiza: 20.119 carros anunciados, preço médio R$ 102.738, -1,1% no mês na mesma cesta de modelos. Turbi: 123 carros anunciados, preço médio R$ 102.046.",
   "fipe": null
  },
  "usados": {
@@ -6262,7 +6303,7 @@
   ]
  },
  "caminhoes": {
-  "gerado_em": "2026-11-30T09:01:43-03:00",
+  "gerado_em": "2026-11-30T20:52:04-03:00",
   "dia": "2026-11-30",
   "lojas": {
    "vamos": {
