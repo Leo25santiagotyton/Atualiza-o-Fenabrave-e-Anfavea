@@ -2176,50 +2176,14 @@
    "publicado": "25/11/2026"
   }
  },
- "atualizado": "27/11/2026 18:07",
- "atualizadoAt": "2026-11-27T18:07:47-03:00",
+ "atualizado": "30/11/2026 22:50",
+ "atualizadoAt": "2026-11-30T22:50:57-03:00",
  "fontes": {
   "sgs": "https://www3.bcb.gov.br/sgspub/",
   "diaria": "https://www.bcb.gov.br/estatisticas/txjuros",
   "b3": "https://www.b3.com.br/pt_br/noticias/"
  },
  "diaria": [
-  {
-   "ini": "2026-05-11",
-   "fim": "2026-05-15",
-   "n": 39,
-   "media_am": 1.92,
-   "mediana_am": 1.82,
-   "media_aa": 25.92,
-   "mediana_aa": 24.21
-  },
-  {
-   "ini": "2026-05-12",
-   "fim": "2026-05-18",
-   "n": 38,
-   "media_am": 1.91,
-   "mediana_am": 1.81,
-   "media_aa": 25.88,
-   "mediana_aa": 24.15
-  },
-  {
-   "ini": "2026-05-13",
-   "fim": "2026-05-19",
-   "n": 38,
-   "media_am": 1.88,
-   "mediana_am": 1.81,
-   "media_aa": 25.39,
-   "mediana_aa": 23.91
-  },
-  {
-   "ini": "2026-05-14",
-   "fim": "2026-05-20",
-   "n": 38,
-   "media_am": 1.9,
-   "mediana_am": 1.77,
-   "media_aa": 25.74,
-   "mediana_aa": 23.51
-  },
   {
    "ini": "2026-05-15",
    "fim": "2026-05-21",
@@ -3317,6 +3281,15 @@
    "mediana_am": 1.76,
    "media_aa": 24.63,
    "mediana_aa": 23.23
+  },
+  {
+   "ini": "2026-11-09",
+   "fim": "2026-11-13",
+   "n": 37,
+   "media_am": 1.84,
+   "mediana_am": 1.82,
+   "media_aa": 24.8,
+   "mediana_aa": 24.09
   }
  ]
 }
