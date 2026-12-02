@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-30T22:50:57-03:00",
- "updatedLabel": "30/11/2026 22:50",
+ "updatedAt": "2026-12-02T07:44:59-03:00",
+ "updatedLabel": "02/12/2026 07:44",
  "fenabrave": {
   "url": "https://www.fenabrave.org.br/portal/files/2026_10_02 2.pdf",
   "periodo": "Outubro/2026",
@@ -262,6 +262,10 @@
    "url": "https://www.actresearch.net/resources/trends-headlines",
    "itens": [
     {
+     "text": "ACT Research: October Class 8 Orders Down 44%, Medium-Duty Up 12%",
+     "href": "https://www.fleetequipmentmag.com/october-2026-truck-orders-act-final/"
+    },
+    {
      "text": "ACT Flags Supply Constraints as Truck Orders Slow",
      "href": "https://www.aftermarketnews.com/act-research-october-2026-truck-market-outlook/"
     },
@@ -276,15 +280,27 @@
     {
      "text": "October Class 8 Orders Down 45%",
      "href": "https://www.fleetequipmentmag.com/october-2026-class-8-orders-act/"
-    },
-    {
-     "text": "ACT: Preliminary Class 8 orders down in October",
-     "href": "https://www.thetrucker.com/trucking-news/business/act-preliminary-class-8-orders-down-in-october"
     }
    ]
   }
  ],
  "eventos": [
+  {
+   "id": "2f4fa159dab7",
+   "at": "2026-12-02T07:01:52-03:00",
+   "label": "02/12 07:01",
+   "fonte": "ACT Research · pedidos (EUA)",
+   "titulo": "ACT Research: October Class 8 Orders Down 44%, Medium-Duty Up 12%",
+   "link": "https://www.fleetequipmentmag.com/october-2026-truck-orders-act-final/"
+  },
+  {
+   "id": "296b00b4475d",
+   "at": "2026-12-02T06:36:16-03:00",
+   "label": "02/12 06:36",
+   "fonte": "FIPE",
+   "titulo": "Tabela de novembro/2026 publicada — Na tabela FIPE de novembro/2026, a cesta de veículos leves caiu (-1,08%) frente a outubro/2026",
+   "link": "https://veiculos.fipe.org.br/"
+  },
   {
    "id": "bb36f17f4180",
    "at": "2026-11-27T18:07:47-03:00",
@@ -342,14 +358,6 @@
    "link": "https://www.b3.com.br/pt_br/noticias/financiamento-de-veiculos-eletricos-e-hibridos-mais-que-dobra-e-supera-392-mil-unidades-ate-outubro-aponta-trillia.htm"
   },
   {
-   "id": "9bfa552dc4bd",
-   "at": "2026-11-13T11:45:53-03:00",
-   "label": "13/11 11:45",
-   "fonte": "Chuva × Priner",
-   "titulo": "out/26 fechou com 176 mm em média nos pontos da Priner (ponderado pela relevância), +59,2% contra o normal do mês",
-   "link": "https://open-meteo.com/"
-  },
-  {
    "id": "ccf22b13dcb0",
    "at": "2026-11-11T16:12:20-03:00",
    "label": "11/11 16:12",
@@ -380,14 +388,6 @@
    "fonte": "ANFAVEA",
    "titulo": "Carta 486 — resultados de Outubro/2026",
    "link": "https://www.anfavea.com.br/cartas/carta486.pdf"
-  },
-  {
-   "id": "296b00b4475d",
-   "at": "2026-11-10T23:06:17-03:00",
-   "label": "10/11 23:06",
-   "fonte": "FIPE",
-   "titulo": "Tabela de novembro/2026 publicada — Na tabela FIPE de novembro/2026, a cesta de veículos leves caiu (-1,08%) frente a outubro/2026",
-   "link": "https://veiculos.fipe.org.br/"
   },
   {
    "id": "c60d0b1086fa",
@@ -520,7 +520,7 @@
  ],
  "act": {
   "fonte": "ACT Research (notícias de pedidos mensais; planilha ACT_Research_August.xlsx como base)",
-  "atualizado": "30/11/2026",
+  "atualizado": "02/12/2026",
   "preliminar": {
    "Classe 8": [
     "2026-10"
@@ -982,7 +982,7 @@
    "Moto": 24
   },
   "resumo": "Na tabela FIPE de novembro/2026, a cesta de veículos leves caiu (-1,08%) frente a outubro/2026. Entre os segmentos, menor queda: Moto (-0,19%); maior queda: SUV (-1,31%). Caminhões: -1,30%. Acumulado em 11 meses (leves): -6,4%.",
-  "gerado_em": "2026-11-10T23:06:17-03:00",
+  "gerado_em": "2026-12-02T06:36:16-03:00",
   "maiores_altas": [
    {
     "nome": "Honda CG 160",
@@ -3246,23 +3246,14 @@
     "publicado": "25/11/2026"
    }
   },
-  "atualizado": "30/11/2026 22:50",
-  "atualizadoAt": "2026-11-30T22:50:57-03:00",
+  "atualizado": "02/12/2026 07:44",
+  "atualizadoAt": "2026-12-02T07:44:59-03:00",
   "fontes": {
    "sgs": "https://www3.bcb.gov.br/sgspub/",
    "diaria": "https://www.bcb.gov.br/estatisticas/txjuros",
    "b3": "https://www.b3.com.br/pt_br/noticias/"
   },
   "diaria": [
-   {
-    "ini": "2026-05-15",
-    "fim": "2026-05-21",
-    "n": 39,
-    "media_am": 1.86,
-    "mediana_am": 1.8,
-    "media_aa": 25.1,
-    "mediana_aa": 23.83
-   },
    {
     "ini": "2026-05-18",
     "fim": "2026-05-22",
@@ -4360,6 +4351,24 @@
     "mediana_am": 1.82,
     "media_aa": 24.8,
     "mediana_aa": 24.09
+   },
+   {
+    "ini": "2026-11-10",
+    "fim": "2026-11-16",
+    "n": 38,
+    "media_am": 1.89,
+    "mediana_am": 1.86,
+    "media_aa": 25.49,
+    "mediana_aa": 24.73
+   },
+   {
+    "ini": "2026-11-11",
+    "fim": "2026-11-17",
+    "n": 40,
+    "media_am": 1.83,
+    "mediana_am": 1.82,
+    "media_aa": 24.74,
+    "mediana_aa": 24.17
    }
   ]
  },
@@ -6073,7 +6082,7 @@
   "fipe": null
  },
  "usados": {
-  "updatedAt": "2026-11-30T21:07:38-03:00",
+  "updatedAt": "2026-12-02T06:04:48-03:00",
   "fonte": "FENAUTO (press releases)",
   "meses": [
    {
@@ -9396,7 +9405,7 @@
     }
    ]
   },
-  "gerado_em": "2026-11-30T21:07:42-03:00",
+  "gerado_em": "2026-12-02T06:04:52-03:00",
   "share": {
    "titulo": "Market share em semirreboques · emplacamentos no Brasil",
    "fonte": "Randoncorp, Apresentação Institucional / Videoconferência de Resultados 2T26, slide \"Histórico Market Share\" (p. 45) e \"Market Share Trimestral\" (p. 44)",

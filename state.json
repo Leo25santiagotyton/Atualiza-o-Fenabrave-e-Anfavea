@@ -35,6 +35,14 @@
   },
   "_eventos": [
     {
+      "id": "2f4fa159dab7",
+      "at": "2026-12-02T07:01:52-03:00",
+      "label": "02/12 07:01",
+      "fonte": "ACT Research · pedidos (EUA)",
+      "titulo": "ACT Research: October Class 8 Orders Down 44%, Medium-Duty Up 12%",
+      "link": "https://www.fleetequipmentmag.com/october-2026-truck-orders-act-final/"
+    },
+    {
       "id": "da145a59584c",
       "at": "2026-11-25T17:59:34-03:00",
       "label": "25/11 17:59",
@@ -188,8 +196,12 @@
     }
   ],
   "ACT Research - pedidos de caminhões (EUA)": {
-    "hash": "d8b5d37d6f6b52dcc68f47e39d4d9109334d6bc7c0e655699b816ad4689ef1c0",
+    "hash": "9c2c36728a85c0b30f0738ab7d523c327cacfa162f1dbcd47cc4d4b163e0902d",
     "items": [
+      {
+        "text": "ACT Research: October Class 8 Orders Down 44%, Medium-Duty Up 12%",
+        "href": "https://www.fleetequipmentmag.com/october-2026-truck-orders-act-final/"
+      },
       {
         "text": "ACT Flags Supply Constraints as Truck Orders Slow",
         "href": "https://www.aftermarketnews.com/act-research-october-2026-truck-market-outlook/"
@@ -205,10 +217,6 @@
       {
         "text": "October Class 8 Orders Down 45%",
         "href": "https://www.fleetequipmentmag.com/october-2026-class-8-orders-act/"
-      },
-      {
-        "text": "ACT: Preliminary Class 8 orders down in October",
-        "href": "https://www.thetrucker.com/trucking-news/business/act-preliminary-class-8-orders-down-in-october"
       }
     ]
   },
