@@ -2170,14 +2170,15 @@
    "motos": 176000
   },
   "2026-10": {
-   "total": 392111,
-   "fonte": "relatório mensal Trillia/B3 (mil unidades)",
-   "url": "https://www.b3.com.br/pt_br/noticias/financiamento-de-veiculos-eletricos-e-hibridos-mais-que-dobra-e-supera-392-mil-unidades-ate-outubro-aponta-trillia.htm",
-   "publicado": "25/11/2026"
+   "total": 671000,
+   "leves": 466000,
+   "motos": 181000,
+   "pesados": 23000,
+   "fonte": "relatório mensal Trillia/B3 (mil unidades)"
   }
  },
- "atualizado": "02/12/2026 07:44",
- "atualizadoAt": "2026-12-02T07:44:59-03:00",
+ "atualizado": "02/12/2026 17:06",
+ "atualizadoAt": "2026-12-02T17:06:27-03:00",
  "fontes": {
   "sgs": "https://www3.bcb.gov.br/sgspub/",
   "diaria": "https://www.bcb.gov.br/estatisticas/txjuros",

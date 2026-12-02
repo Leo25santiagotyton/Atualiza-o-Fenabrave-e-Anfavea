@@ -136,6 +136,7 @@ def mensal(sites, prev_sites):
     # sazonal (SEAS5): média do ensemble e anomalia, mês a mês
     saz = consulta(SAZ, [(s["lat"], s["lon"]) for s in sites], {"monthly": "precipitation_mean,precipitation_anomaly"}, n=50, desc="SEAS5")
     out_sites = []
+    estimados = set()
     meses_hist = []
     y, m = hoje.year, hoje.month
     for _ in range(MESES_PAINEL):
@@ -151,6 +152,21 @@ def mensal(sites, prev_sites):
             vals = [c[f"{a}-{mes:02d}"][0] for a in NORMAL_ANOS if f"{a}-{mes:02d}" in c and c[f"{a}-{mes:02d}"][1] >= 28]
             normal.append(round(sum(vals) / len(vals), 1) if vals else None)
         hist = [(c.get(ym) or [None, 0])[0] if (c.get(ym) or [None, 0])[1] >= 28 else None for ym in meses_hist]
+        # mês recém-fechado que a reanálise ainda não cobre inteiro (ERA5 sai com ~5 dias de atraso):
+        # completa os últimos dias com a chuva observada pelos modelos (past_days da previsão diária)
+        for i, ym in enumerate(meses_hist):
+            if hist[i] is not None or ym != meses_hist[-1]:
+                continue
+            ano, mes = int(ym[:4]), int(ym[5:])
+            dias_ym = calendar.monthrange(ano, mes)[1]
+            base, n_base = (c.get(ym) or [0.0, 0])
+            if not n_base or fim_arq.strftime("%Y-%m") != ym:
+                continue
+            ate = date(ano, mes, n_base).isoformat()  # a reanálise cobre do dia 1 ao dia n_base
+            extra = {t: v for t, v in zip(pv["dias"], pv["mm"]) if t.startswith(ym) and t > ate and v is not None}
+            if n_base + len(extra) == dias_ym:
+                hist[i] = round(base + sum(extra.values()), 1)
+                estimados.add(ym)
         # mês corrente: ERA5 até fim_arq + diária do forecast (past_days) para o resto do realizado + previsão até o fim
         real = 0.0
         dias_ok = set()
@@ -173,6 +189,7 @@ def mensal(sites, prev_sites):
         out_sites.append({"hist": hist, "normal": normal, "atual": {"mes": ym_hoje, "realizado": round(real, 1), "previsto": round(prev, 1),
                                                                      "ate": ult_prev, "dias_mes": n_dias_mes}, "sazonal": sazonal})
     return {"meses": meses_hist, "normal_anos": f"{NORMAL_ANOS[0]}–{NORMAL_ANOS[-1]}", "era5_ate": fim_arq.isoformat(), "sites": out_sites,
+            "estimado": sorted(estimados),
             "fonte": "Histórico: reanálise ERA5 (Copernicus/ECMWF) via Open-Meteo; normal = média " + f"{NORMAL_ANOS[0]}–{NORMAL_ANOS[-1]}"
                      + "; próximos meses: previsão sazonal ECMWF SEAS5 (média do ensemble) via Open-Meteo."}
 
