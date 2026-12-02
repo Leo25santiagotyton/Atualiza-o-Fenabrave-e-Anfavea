@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-02T17:06:27-03:00",
- "updatedLabel": "02/12/2026 17:06",
+ "updatedAt": "2026-12-02T17:13:31-03:00",
+ "updatedLabel": "02/12/2026 17:13",
  "fenabrave": {
   "url": "https://www.fenabrave.org.br/portal/files/2026_10_02 2.pdf",
   "periodo": "Outubro/2026",
@@ -285,6 +285,14 @@
   }
  ],
  "eventos": [
+  {
+   "id": "f4c6d9873728",
+   "at": "2026-12-02T17:13:31-03:00",
+   "label": "02/12 17:13",
+   "fonte": "Chuva × Priner",
+   "titulo": "nov/26 fechou com 193 mm em média nos pontos da Priner (ponderado pela relevância), +26,3% contra o normal do mês",
+   "link": "https://open-meteo.com/"
+  },
   {
    "id": "296b00b4475d",
    "at": "2026-12-02T14:39:44-03:00",
@@ -9550,6 +9558,7 @@
   "c36a4cf6b7c3": "2026-11-13T11:45:53-03:00",
   "f1cd69bb100c": "2026-11-13T11:45:53-03:00",
   "9bfa552dc4bd": "2026-11-13T11:45:53-03:00",
-  "bb36f17f4180": "2026-11-27T18:07:47-03:00"
+  "bb36f17f4180": "2026-11-27T18:07:47-03:00",
+  "f4c6d9873728": "2026-12-02T17:13:31-03:00"
  }
 }
