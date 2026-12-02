@@ -117,6 +117,9 @@ def _mil(txt):
     return int(round(v * (1000 if m.group(2) == "mil" else 1_000_000 if m.group(2) == "milh" else 1)))
 
 
+TOTAL_OK = (150000, 1200000)  # faixa plausível do total mensal de veículos financiados
+
+
 def b3_financiados():
     """Lê a notícia mensal de financiamentos (Trillia/B3). Devolve ('AAAA-MM', dados) ou None."""
     s = requests.Session()
@@ -135,6 +138,10 @@ def b3_financiados():
             re.search(r"\bem (" + "|".join(MESES) + r")\b", t)
         md = re.search(r"(\d{2})/(\d{2})/(\d{4})", t)
         if not (mt and mm and md):
+            continue
+        # notícias temáticas (ex.: "elétricos e híbridos ... até outubro") também dizem "foram
+        # financiados N unidades", mas com outro recorte: só vale o total mensal do mercado
+        if re.search(r"el[eé]tric|h[ií]brid", url, re.I) or not TOTAL_OK[0] <= _mil(mt.group(1)) <= TOTAL_OK[1]:
             continue
         mes = MESES.index(mm.group(1)) + 1
         ano = int(md.group(3)) - (1 if mes > int(md.group(2)) else 0)
@@ -282,6 +289,11 @@ def junta_b3(d, rel, refazer=False):
     b3 = d.setdefault("b3", {})
     if refazer:  # recarga completa: fica só o que veio de notícia, o resto é relido dos PDFs
         b3 = d["b3"] = {k: v for k, v in b3.items() if "url" in v}
+    # números tirados de notícias temáticas (elétricos/híbridos, acumulado) não são o total do mês
+    for ym in [ym for ym, v in b3.items() if re.search(r"el[eé]tric|h[ií]brid", v.get("url", ""), re.I)
+               or (v.get("total") is not None and not TOTAL_OK[0] <= v["total"] <= TOTAL_OK[1])]:
+        print(f"[AVISO] B3 {ym}: total {b3[ym].get('total')} não é o total mensal ({b3[ym].get('url', '')}); descartado")
+        del b3[ym]
     for ym, vs in NOTICIAS_B3.items():
         b3.setdefault(ym, {}).update(vs)
     for ym, vs in rel.items():
