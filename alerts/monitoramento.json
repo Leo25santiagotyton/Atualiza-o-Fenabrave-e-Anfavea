@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-30T22:50:57-03:00",
- "updatedLabel": "30/11/2026 22:50",
+ "updatedAt": "2026-12-02T03:30:03-03:00",
+ "updatedLabel": "02/12/2026 03:30",
  "fenabrave": {
   "url": "https://www.fenabrave.org.br/portal/files/2026_10_02 2.pdf",
   "periodo": "Outubro/2026",
@@ -340,14 +340,6 @@
    "fonte": "Crédito auto · B3/Trillia",
    "titulo": "out/26: 392 mil veículos financiados (-43,7% a/a)",
    "link": "https://www.b3.com.br/pt_br/noticias/financiamento-de-veiculos-eletricos-e-hibridos-mais-que-dobra-e-supera-392-mil-unidades-ate-outubro-aponta-trillia.htm"
-  },
-  {
-   "id": "9bfa552dc4bd",
-   "at": "2026-11-13T11:45:53-03:00",
-   "label": "13/11 11:45",
-   "fonte": "Chuva × Priner",
-   "titulo": "out/26 fechou com 176 mm em média nos pontos da Priner (ponderado pela relevância), +59,2% contra o normal do mês",
-   "link": "https://open-meteo.com/"
   },
   {
    "id": "ccf22b13dcb0",
