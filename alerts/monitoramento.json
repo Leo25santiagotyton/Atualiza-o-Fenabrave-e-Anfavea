@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-03T10:31:54-03:00",
- "updatedLabel": "03/12/2026 10:31",
+ "updatedAt": "2026-12-03T11:24:24-03:00",
+ "updatedLabel": "03/12/2026 11:24",
  "fenabrave": {
   "url": "https://www.fenabrave.org.br/portal/files/2026_10_02 2.pdf",
   "periodo": "Outubro/2026",
@@ -286,20 +286,20 @@
  ],
  "eventos": [
   {
+   "id": "296b00b4475d",
+   "at": "2026-12-03T11:02:56-03:00",
+   "label": "03/12 11:02",
+   "fonte": "FIPE",
+   "titulo": "Tabela de novembro/2026 publicada — Na tabela FIPE de novembro/2026, a cesta de veículos leves caiu (-1,08%) frente a outubro/2026",
+   "link": "https://veiculos.fipe.org.br/"
+  },
+  {
    "id": "f4c6d9873728",
    "at": "2026-12-02T17:13:31-03:00",
    "label": "02/12 17:13",
    "fonte": "Chuva × Priner",
    "titulo": "nov/26 fechou com 193 mm em média nos pontos da Priner (ponderado pela relevância), +26,3% contra o normal do mês",
    "link": "https://open-meteo.com/"
-  },
-  {
-   "id": "296b00b4475d",
-   "at": "2026-12-02T14:39:44-03:00",
-   "label": "02/12 14:39",
-   "fonte": "FIPE",
-   "titulo": "Tabela de novembro/2026 publicada — Na tabela FIPE de novembro/2026, a cesta de veículos leves caiu (-1,08%) frente a outubro/2026",
-   "link": "https://veiculos.fipe.org.br/"
   },
   {
    "id": "2f4fa159dab7",
@@ -528,7 +528,7 @@
  ],
  "act": {
   "fonte": "ACT Research (notícias de pedidos mensais; planilha ACT_Research_August.xlsx como base)",
-  "atualizado": "02/12/2026",
+  "atualizado": "03/12/2026",
   "preliminar": {
    "Classe 8": [
     "2026-10"
@@ -990,7 +990,7 @@
    "Moto": 24
   },
   "resumo": "Na tabela FIPE de novembro/2026, a cesta de veículos leves caiu (-1,08%) frente a outubro/2026. Entre os segmentos, menor queda: Moto (-0,19%); maior queda: SUV (-1,31%). Caminhões: -1,30%. Acumulado em 11 meses (leves): -6,4%.",
-  "gerado_em": "2026-12-02T14:39:44-03:00",
+  "gerado_em": "2026-12-03T11:02:56-03:00",
   "maiores_altas": [
    {
     "nome": "Honda CG 160",
