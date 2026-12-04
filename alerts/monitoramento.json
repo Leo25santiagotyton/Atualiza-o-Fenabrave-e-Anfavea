@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-04T05:44:49-03:00",
- "updatedLabel": "04/12/2026 05:44",
+ "updatedAt": "2026-12-04T06:27:53-03:00",
+ "updatedLabel": "04/12/2026 06:27",
  "fenabrave": {
   "url": "https://www.fenabrave.org.br/portal/files/2026_11_02.pdf",
   "periodo": "Novembro/2026",
@@ -210,6 +210,10 @@
    "url": "https://www.fenabrave.org.br/portalv2/home/imprensa",
    "itens": [
     {
+     "text": "Emplacamentos de veículos superam 5,2 milhões de unidades até novembro e resultado é o 2º. · 03/12/2026",
+     "href": "https://www.fenabrave.org.br/portalv2/Noticia/17492"
+    },
+    {
      "text": "Emplacamentos de veículos alcançam 2º. maior acumulado da série histórica e Fenabrave reav · 04/11/2026",
      "href": "https://www.fenabrave.org.br/portalv2/Noticia/17491"
     },
@@ -224,10 +228,6 @@
     {
      "text": "Emplacamentos de veículos alcançam 3º. melhor mês de julho da história e registram 2º. mai · 04/08/2026",
      "href": "https://www.fenabrave.org.br/portalv2/Noticia/17488"
-    },
-    {
-     "text": "Emplacamentos de veículos fecham 1º semestre com alta acima de 16% · 02/07/2026",
-     "href": "https://www.fenabrave.org.br/portalv2/Noticia/17486"
     }
    ]
   },
@@ -285,6 +285,14 @@
   }
  ],
  "eventos": [
+  {
+   "id": "6150122af6a9",
+   "at": "2026-12-04T06:27:44-03:00",
+   "label": "04/12 06:27",
+   "fonte": "FENABRAVE",
+   "titulo": "Emplacamentos de veículos superam 5,2 milhões de unidades até novembro e resultado é o 2º. · 03/12/2026",
+   "link": "https://www.fenabrave.org.br/portalv2/Noticia/17492"
+  },
   {
    "id": "956846b771a7",
    "at": "2026-12-04T05:44:43-03:00",
@@ -536,7 +544,7 @@
  ],
  "act": {
   "fonte": "ACT Research (notícias de pedidos mensais; planilha ACT_Research_August.xlsx como base)",
-  "atualizado": "03/12/2026",
+  "atualizado": "04/12/2026",
   "preliminar": {
    "Classe 8": [
     "2026-10"
