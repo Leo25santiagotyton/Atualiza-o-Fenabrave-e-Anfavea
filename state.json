@@ -35,6 +35,22 @@
   },
   "_eventos": [
     {
+      "id": "589755162ccf",
+      "at": "2026-12-04T17:15:31-03:00",
+      "label": "04/12 17:15",
+      "fonte": "ACT Research · pedidos (EUA)",
+      "titulo": "Industry data: North American orders for heavy trucks rose sharply in November - ACT Research",
+      "link": "https://www.marketscreener.com/news/industry-data-north-american-orders-for-heavy-trucks-rose-sharply-in-november-act-research-ce7851ddd88bf126"
+    },
+    {
+      "id": "03d7a7134896",
+      "at": "2026-12-04T17:15:30-03:00",
+      "label": "04/12 17:15",
+      "fonte": "FRED · vendas heavy trucks (EUA)",
+      "titulo": "Nov/2026 · 503,0 mil (anualizado) · m/m -1,9% · a/a +45,8%",
+      "link": "https://fred.stlouisfed.org/series/HTRUCKSSAAR#2026-11"
+    },
+    {
       "id": "6150122af6a9",
       "at": "2026-12-04T06:27:44-03:00",
       "label": "04/12 06:27",
@@ -204,8 +220,12 @@
     }
   ],
   "ACT Research - pedidos de caminhões (EUA)": {
-    "hash": "9c2c36728a85c0b30f0738ab7d523c327cacfa162f1dbcd47cc4d4b163e0902d",
+    "hash": "c1d58e82b4b9245a919e54229c2a2ae5f0f2070ce684ccea3846fa066a122a18",
     "items": [
+      {
+        "text": "Industry data: North American orders for heavy trucks rose sharply in November - ACT Research",
+        "href": "https://www.marketscreener.com/news/industry-data-north-american-orders-for-heavy-trucks-rose-sharply-in-november-act-research-ce7851ddd88bf126"
+      },
       {
         "text": "ACT Research: October Class 8 Orders Down 44%, Medium-Duty Up 12%",
         "href": "https://www.fleetequipmentmag.com/october-2026-truck-orders-act-final/"
@@ -221,16 +241,16 @@
       {
         "text": "ACT Research Flags Supply Constraints as Truck Orders Slow, Trailer Demand Rises",
         "href": "https://www.fleetequipmentmag.com/act-research-october-2026-truck-market-outlook/"
-      },
-      {
-        "text": "October Class 8 Orders Down 45%",
-        "href": "https://www.fleetequipmentmag.com/october-2026-class-8-orders-act/"
       }
     ]
   },
   "FRED - vendas de caminhões pesados (EUA)": {
-    "hash": "97a61bef960f0a3f22a6890b5def111e7033ba43b8e04617f4e7cc8494ceec25",
+    "hash": "55ba1b0ef9edce5b6629f371a49f1833825da9abc9d5db12e50c7b49833b25a7",
     "items": [
+      {
+        "text": "Nov/2026 · 503,0 mil (anualizado) · m/m -1,9% · a/a +45,8%",
+        "href": "https://fred.stlouisfed.org/series/HTRUCKSSAAR#2026-11"
+      },
       {
         "text": "Out/2026 · 513,0 mil (anualizado) · m/m +17,1% · a/a +47,4%",
         "href": "https://fred.stlouisfed.org/series/HTRUCKSSAAR#2026-10"
@@ -246,10 +266,6 @@
       {
         "text": "Jul/2026 · 434,0 mil (anualizado) · m/m -5,0% · a/a +3,6%",
         "href": "https://fred.stlouisfed.org/series/HTRUCKSSAAR#2026-07"
-      },
-      {
-        "text": "Jun/2026 · 457,0 mil (anualizado) · m/m +5,8% · a/a +3,2%",
-        "href": "https://fred.stlouisfed.org/series/HTRUCKSSAAR#2026-06"
       }
     ]
   }

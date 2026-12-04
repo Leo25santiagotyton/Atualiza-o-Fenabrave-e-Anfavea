@@ -4056,8 +4056,8 @@
   "novo_em": "2026-11-18T16:25:18-03:00"
  },
  "comex": {
-  "atualizado": "2026-11-06",
-  "ultimo": "2026-10",
+  "atualizado": "2026-12-04",
+  "ultimo": "2026-11",
   "ncms": {
    "87162000": "Agrícolas (autocarregáveis etc.)",
    "87163100": "Reboques-cisterna (tanque)",
@@ -5214,10 +5214,35 @@
       "imp_fob": 105233.0
      }
     }
+   },
+   {
+    "mes": "2026-11",
+    "exp_fob": 16010016.0,
+    "exp_kg": 4835185.0,
+    "imp_fob": 729094.0,
+    "imp_kg": 157283.0,
+    "ncm": {
+     "87163900": {
+      "exp_fob": 14132047.0,
+      "imp_fob": 449159.0
+     },
+     "87163100": {
+      "exp_fob": 1573073.0,
+      "imp_fob": 0
+     },
+     "87162000": {
+      "exp_fob": 232581.0,
+      "imp_fob": 108470.0
+     },
+     "87164000": {
+      "exp_fob": 72315.0,
+      "imp_fob": 171465.0
+     }
+    }
    }
   ]
  },
- "gerado_em": "2026-12-04T05:44:49-03:00",
+ "gerado_em": "2026-12-04T16:44:54-03:00",
  "share": {
   "titulo": "Market share em semirreboques · emplacamentos no Brasil",
   "fonte": "Randoncorp, Apresentação Institucional / Videoconferência de Resultados 2T26, slide \"Histórico Market Share\" (p. 45) e \"Market Share Trimestral\" (p. 44)",
