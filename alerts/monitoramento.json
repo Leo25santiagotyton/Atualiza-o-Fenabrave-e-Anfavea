@@ -1,130 +1,130 @@
 {
- "updatedAt": "2026-12-03T12:00:06-03:00",
- "updatedLabel": "03/12/2026 12:00",
+ "updatedAt": "2026-12-04T07:34:17-03:00",
+ "updatedLabel": "04/12/2026 07:34",
  "fenabrave": {
-  "url": "https://www.fenabrave.org.br/portal/files/2026_10_02 2.pdf",
-  "periodo": "Outubro/2026",
+  "url": "https://www.fenabrave.org.br/portal/files/2026_11_02.pdf",
+  "periodo": "Novembro/2026",
   "linhas": [
    {
     "segmento": "Automóveis",
-    "mes": 205964,
-    "mes_ant": 216381,
-    "acum": 1934322,
-    "mes_aa": 192710,
-    "acum_aa": 1603714,
-    "mm": -4.81,
-    "aa": 6.88,
+    "mes": 219616,
+    "mes_ant": 205940,
+    "acum": 2153878,
+    "mes_aa": 182008,
+    "acum_aa": 1785722,
+    "mm": 6.64,
+    "aa": 20.66,
     "acum_var": 20.62
    },
    {
     "segmento": "Comerciais leves",
-    "mes": 48066,
-    "mes_ant": 52377,
-    "acum": 476183,
-    "mes_aa": 55119,
-    "acum_aa": 451430,
-    "mm": -8.23,
-    "aa": -12.8,
-    "acum_var": 5.48
+    "mes": 43260,
+    "mes_ant": 48064,
+    "acum": 519432,
+    "mes_aa": 45121,
+    "acum_aa": 496551,
+    "mm": -10.0,
+    "aa": -4.12,
+    "acum_var": 4.61
    },
    {
     "segmento": "Autos + comerciais leves",
-    "mes": 254030,
-    "mes_ant": 268758,
-    "acum": 2410505,
-    "mes_aa": 247829,
-    "acum_aa": 2055144,
-    "mm": -5.48,
-    "aa": 2.5,
-    "acum_var": 17.29
+    "mes": 262876,
+    "mes_ant": 254004,
+    "acum": 2673310,
+    "mes_aa": 227129,
+    "acum_aa": 2282273,
+    "mm": 3.49,
+    "aa": 15.74,
+    "acum_var": 17.13
    },
    {
     "segmento": "Caminhões",
-    "mes": 9498,
-    "mes_ant": 9851,
-    "acum": 88170,
-    "mes_aa": 10461,
-    "acum_aa": 92311,
-    "mm": -3.58,
-    "aa": -9.21,
-    "acum_var": -4.49
+    "mes": 8137,
+    "mes_ant": 9498,
+    "acum": 96307,
+    "mes_aa": 8790,
+    "acum_aa": 101101,
+    "mm": -14.33,
+    "aa": -7.43,
+    "acum_var": -4.74
    },
    {
     "segmento": "Ônibus",
-    "mes": 2061,
-    "mes_ant": 2762,
-    "acum": 22952,
-    "mes_aa": 2420,
-    "acum_aa": 23660,
-    "mm": -25.38,
-    "aa": -14.83,
-    "acum_var": -2.99
+    "mes": 1793,
+    "mes_ant": 2061,
+    "acum": 24744,
+    "mes_aa": 2644,
+    "acum_aa": 26304,
+    "mm": -13.0,
+    "aa": -32.19,
+    "acum_var": -5.93
    },
    {
     "segmento": "Caminhões + ônibus",
-    "mes": 11559,
-    "mes_ant": 12613,
-    "acum": 111122,
-    "mes_aa": 12881,
-    "acum_aa": 115971,
-    "mm": -8.36,
-    "aa": -10.26,
-    "acum_var": -4.18
+    "mes": 9930,
+    "mes_ant": 11559,
+    "acum": 121051,
+    "mes_aa": 11434,
+    "acum_aa": 127405,
+    "mm": -14.09,
+    "aa": -13.15,
+    "acum_var": -4.99
    },
    {
     "segmento": "Subtotal (autoveículos)",
-    "mes": 265589,
-    "mes_ant": 281371,
-    "acum": 2521627,
-    "mes_aa": 260710,
-    "acum_aa": 2171115,
-    "mm": -5.61,
-    "aa": 1.87,
-    "acum_var": 16.14
+    "mes": 272806,
+    "mes_ant": 265563,
+    "acum": 2794361,
+    "mes_aa": 238563,
+    "acum_aa": 2409678,
+    "mm": 2.73,
+    "aa": 14.35,
+    "acum_var": 15.96
    },
    {
     "segmento": "Motos",
-    "mes": 201821,
-    "mes_ant": 205060,
-    "acum": 1985816,
-    "mes_aa": 209771,
-    "acum_aa": 1823589,
-    "mm": -1.58,
-    "aa": -3.79,
-    "acum_var": 8.9
+    "mes": 192795,
+    "mes_ant": 201821,
+    "acum": 2178608,
+    "mes_aa": 180608,
+    "acum_aa": 2004197,
+    "mm": -4.47,
+    "aa": 6.75,
+    "acum_var": 8.7
    },
    {
     "segmento": "Implementos rodoviários",
-    "mes": 6049,
-    "mes_ant": 6839,
-    "acum": 59945,
-    "mes_aa": 6470,
-    "acum_aa": 60165,
-    "mm": -11.55,
-    "aa": -6.51,
-    "acum_var": -0.37
+    "mes": 5201,
+    "mes_ant": 6048,
+    "acum": 65147,
+    "mes_aa": 5467,
+    "acum_aa": 65632,
+    "mm": -14.0,
+    "aa": -4.87,
+    "acum_var": -0.74
    },
    {
     "segmento": "Outros",
-    "mes": 15660,
-    "mes_ant": 16543,
-    "acum": 155262,
-    "mes_aa": 16353,
-    "acum_aa": 138604,
-    "mm": -5.34,
-    "aa": -4.24,
-    "acum_var": 12.02
+    "mes": 15164,
+    "mes_ant": 15660,
+    "acum": 170426,
+    "mes_aa": 13941,
+    "acum_aa": 152545,
+    "mm": -3.17,
+    "aa": 8.77,
+    "acum_var": 11.72
    },
    {
-    "mes": 489119,
-    "mes_ant": 509813,
-    "acum": 4722650,
-    "mes_aa": 493304,
-    "acum_aa": 4193473,
+    "mes": 485966,
+    "mes_ant": 489092,
+    "acum": 5208542,
+    "mes_aa": 438579,
+    "acum_aa": 4632052,
     "segmento": "Total geral",
-    "mm": -4.059135408473303,
-    "aa": -0.8483612539123997,
-    "acum_var": 12.619063005771114
+    "mm": -0.639143555813626,
+    "aa": 10.804666890115588,
+    "acum_var": 12.445672026134424
    }
   ]
  },
@@ -210,6 +210,10 @@
    "url": "https://www.fenabrave.org.br/portalv2/home/imprensa",
    "itens": [
     {
+     "text": "Emplacamentos de veículos superam 5,2 milhões de unidades até novembro e resultado é o 2º. · 03/12/2026",
+     "href": "https://www.fenabrave.org.br/portalv2/Noticia/17492"
+    },
+    {
      "text": "Emplacamentos de veículos alcançam 2º. maior acumulado da série histórica e Fenabrave reav · 04/11/2026",
      "href": "https://www.fenabrave.org.br/portalv2/Noticia/17491"
     },
@@ -224,10 +228,6 @@
     {
      "text": "Emplacamentos de veículos alcançam 3º. melhor mês de julho da história e registram 2º. mai · 04/08/2026",
      "href": "https://www.fenabrave.org.br/portalv2/Noticia/17488"
-    },
-    {
-     "text": "Emplacamentos de veículos fecham 1º semestre com alta acima de 16% · 02/07/2026",
-     "href": "https://www.fenabrave.org.br/portalv2/Noticia/17486"
     }
    ]
   },
@@ -286,9 +286,25 @@
  ],
  "eventos": [
   {
+   "id": "6150122af6a9",
+   "at": "2026-12-04T06:27:44-03:00",
+   "label": "04/12 06:27",
+   "fonte": "FENABRAVE",
+   "titulo": "Emplacamentos de veículos superam 5,2 milhões de unidades até novembro e resultado é o 2º. · 03/12/2026",
+   "link": "https://www.fenabrave.org.br/portalv2/Noticia/17492"
+  },
+  {
+   "id": "956846b771a7",
+   "at": "2026-12-04T05:44:43-03:00",
+   "label": "04/12 05:44",
+   "fonte": "FENABRAVE",
+   "titulo": "Emplacamentos de Novembro/2026 — tabela por segmento",
+   "link": "https://www.fenabrave.org.br/portal/files/2026_11_02.pdf"
+  },
+  {
    "id": "296b00b4475d",
-   "at": "2026-12-03T11:02:56-03:00",
-   "label": "03/12 11:02",
+   "at": "2026-12-03T18:43:33-03:00",
+   "label": "03/12 18:43",
    "fonte": "FIPE",
    "titulo": "Tabela de novembro/2026 publicada — Na tabela FIPE de novembro/2026, a cesta de veículos leves caiu (-1,08%) frente a outubro/2026",
    "link": "https://veiculos.fipe.org.br/"
@@ -298,7 +314,7 @@
    "at": "2026-12-02T17:13:31-03:00",
    "label": "02/12 17:13",
    "fonte": "Chuva × Priner",
-   "titulo": "nov/26 fechou com 193 mm em média nos pontos da Priner (ponderado pela relevância), +26,3% contra o normal do mês",
+   "titulo": "nov/26 fechou com 178 mm em média nos pontos da Priner (ponderado pela relevância), +16,1% contra o normal do mês",
    "link": "https://open-meteo.com/"
   },
   {
@@ -528,7 +544,7 @@
  ],
  "act": {
   "fonte": "ACT Research (notícias de pedidos mensais; planilha ACT_Research_August.xlsx como base)",
-  "atualizado": "03/12/2026",
+  "atualizado": "04/12/2026",
   "preliminar": {
    "Classe 8": [
     "2026-10"
@@ -990,7 +1006,7 @@
    "Moto": 24
   },
   "resumo": "Na tabela FIPE de novembro/2026, a cesta de veículos leves caiu (-1,08%) frente a outubro/2026. Entre os segmentos, menor queda: Moto (-0,19%); maior queda: SUV (-1,31%). Caminhões: -1,30%. Acumulado em 11 meses (leves): -6,4%.",
-  "gerado_em": "2026-12-03T11:02:56-03:00",
+  "gerado_em": "2026-12-03T18:43:33-03:00",
   "maiores_altas": [
    {
     "nome": "Honda CG 160",
@@ -3255,8 +3271,8 @@
     "fonte": "relatório mensal Trillia/B3 (mil unidades)"
    }
   },
-  "atualizado": "03/12/2026 12:00",
-  "atualizadoAt": "2026-12-03T12:00:06-03:00",
+  "atualizado": "04/12/2026 07:14",
+  "atualizadoAt": "2026-12-04T07:14:07-03:00",
   "fontes": {
    "sgs": "https://www3.bcb.gov.br/sgspub/",
    "diaria": "https://www.bcb.gov.br/estatisticas/txjuros",
@@ -6100,7 +6116,7 @@
   "fipe": null
  },
  "usados": {
-  "updatedAt": "2026-12-03T10:31:48-03:00",
+  "updatedAt": "2026-12-04T05:44:46-03:00",
   "fonte": "FENAUTO (press releases)",
   "meses": [
    {
@@ -9423,7 +9439,7 @@
     }
    ]
   },
-  "gerado_em": "2026-12-03T10:31:54-03:00",
+  "gerado_em": "2026-12-04T05:44:49-03:00",
   "share": {
    "titulo": "Market share em semirreboques · emplacamentos no Brasil",
    "fonte": "Randoncorp, Apresentação Institucional / Videoconferência de Resultados 2T26, slide \"Histórico Market Share\" (p. 45) e \"Market Share Trimestral\" (p. 44)",
