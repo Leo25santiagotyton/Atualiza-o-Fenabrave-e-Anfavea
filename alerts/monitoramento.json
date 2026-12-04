@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-04T07:34:17-03:00",
- "updatedLabel": "04/12/2026 07:34",
+ "updatedAt": "2026-12-04T16:44:54-03:00",
+ "updatedLabel": "04/12/2026 16:44",
  "fenabrave": {
   "url": "https://www.fenabrave.org.br/portal/files/2026_11_02.pdf",
   "periodo": "Novembro/2026",
@@ -286,6 +286,14 @@
  ],
  "eventos": [
   {
+   "id": "296b00b4475d",
+   "at": "2026-12-04T08:20:04-03:00",
+   "label": "04/12 08:20",
+   "fonte": "FIPE",
+   "titulo": "Tabela de novembro/2026 publicada — Na tabela FIPE de novembro/2026, a cesta de veículos leves caiu (-1,08%) frente a outubro/2026",
+   "link": "https://veiculos.fipe.org.br/"
+  },
+  {
    "id": "6150122af6a9",
    "at": "2026-12-04T06:27:44-03:00",
    "label": "04/12 06:27",
@@ -300,14 +308,6 @@
    "fonte": "FENABRAVE",
    "titulo": "Emplacamentos de Novembro/2026 — tabela por segmento",
    "link": "https://www.fenabrave.org.br/portal/files/2026_11_02.pdf"
-  },
-  {
-   "id": "296b00b4475d",
-   "at": "2026-12-03T18:43:33-03:00",
-   "label": "03/12 18:43",
-   "fonte": "FIPE",
-   "titulo": "Tabela de novembro/2026 publicada — Na tabela FIPE de novembro/2026, a cesta de veículos leves caiu (-1,08%) frente a outubro/2026",
-   "link": "https://veiculos.fipe.org.br/"
   },
   {
    "id": "f4c6d9873728",
@@ -1006,7 +1006,7 @@
    "Moto": 24
   },
   "resumo": "Na tabela FIPE de novembro/2026, a cesta de veículos leves caiu (-1,08%) frente a outubro/2026. Entre os segmentos, menor queda: Moto (-0,19%); maior queda: SUV (-1,31%). Caminhões: -1,30%. Acumulado em 11 meses (leves): -6,4%.",
-  "gerado_em": "2026-12-03T18:43:33-03:00",
+  "gerado_em": "2026-12-04T08:20:04-03:00",
   "maiores_altas": [
    {
     "nome": "Honda CG 160",
@@ -6116,7 +6116,7 @@
   "fipe": null
  },
  "usados": {
-  "updatedAt": "2026-12-04T05:44:46-03:00",
+  "updatedAt": "2026-12-04T16:44:50-03:00",
   "fonte": "FENAUTO (press releases)",
   "meses": [
    {
@@ -8278,8 +8278,8 @@
    }
   },
   "comex": {
-   "atualizado": "2026-11-06",
-   "ultimo": "2026-10",
+   "atualizado": "2026-12-04",
+   "ultimo": "2026-11",
    "ncms": {
     "87162000": "Agrícolas (autocarregáveis etc.)",
     "87163100": "Reboques-cisterna (tanque)",
@@ -9436,10 +9436,35 @@
        "imp_fob": 105233.0
       }
      }
+    },
+    {
+     "mes": "2026-11",
+     "exp_fob": 16010016.0,
+     "exp_kg": 4835185.0,
+     "imp_fob": 729094.0,
+     "imp_kg": 157283.0,
+     "ncm": {
+      "87163900": {
+       "exp_fob": 14132047.0,
+       "imp_fob": 449159.0
+      },
+      "87163100": {
+       "exp_fob": 1573073.0,
+       "imp_fob": 0
+      },
+      "87162000": {
+       "exp_fob": 232581.0,
+       "imp_fob": 108470.0
+      },
+      "87164000": {
+       "exp_fob": 72315.0,
+       "imp_fob": 171465.0
+      }
+     }
     }
    ]
   },
-  "gerado_em": "2026-12-04T05:44:49-03:00",
+  "gerado_em": "2026-12-04T16:44:54-03:00",
   "share": {
    "titulo": "Market share em semirreboques · emplacamentos no Brasil",
    "fonte": "Randoncorp, Apresentação Institucional / Videoconferência de Resultados 2T26, slide \"Histórico Market Share\" (p. 45) e \"Market Share Trimestral\" (p. 44)",
