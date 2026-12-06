@@ -230,7 +230,7 @@
     "Picape": -0.4079293425212738,
     "Leves": -0.45888081021793203,
     "Caminhão": -2.293525353663939,
-    "Moto": -0.6086938442626533
+    "Moto": -0.5677730467271269
    },
    "n": {
     "Hatch": 10,
@@ -239,7 +239,7 @@
     "Picape": 14,
     "Leves": 49,
     "Caminhão": 6,
-    "Moto": 11
+    "Moto": 13
    }
   },
   {
@@ -247,20 +247,20 @@
    "mes": "janeiro/2026",
    "curto": "jan/26",
    "var": {
-    "Hatch": -1.132275934173188,
+    "Hatch": -1.0496658203250298,
     "Sedã": 0.09350763774176318,
     "SUV": -0.31085230160109445,
     "Picape": -0.726358311316655,
-    "Leves": -0.6223479688920786,
+    "Leves": -0.6095961726725774,
     "Caminhão": -2.353537767608771,
     "Moto": 0.31147082609124244
    },
    "n": {
-    "Hatch": 9,
+    "Hatch": 10,
     "Sedã": 5,
     "SUV": 5,
     "Picape": 5,
-    "Leves": 24,
+    "Leves": 25,
     "Caminhão": 1,
     "Moto": 9
    }
@@ -291,7 +291,7 @@
  ],
  "acumulado": {
   "Hatch": {
-   "var": -5.399493520235554,
+   "var": -5.320448931273603,
    "meses": 11
   },
   "Sedã": {
@@ -307,7 +307,7 @@
    "meses": 11
   },
   "Leves": {
-   "var": -6.403706233085559,
+   "var": -6.391696280740922,
    "meses": 11
   },
   "Caminhão": {
@@ -315,7 +315,7 @@
    "meses": 11
   },
   "Moto": {
-   "var": -2.3922627331129154,
+   "var": -2.3520762559542385,
    "meses": 11
   }
  },
@@ -338,7 +338,7 @@
   "Moto": 24
  },
  "resumo": "Na tabela FIPE de novembro/2026, a cesta de veículos leves caiu (-1,08%) frente a outubro/2026. Entre os segmentos, menor queda: Moto (-0,19%); maior queda: SUV (-1,31%). Caminhões: -1,30%. Acumulado em 11 meses (leves): -6,4%.",
- "gerado_em": "2026-12-06T00:21:43-03:00",
+ "gerado_em": "2026-12-06T16:49:17-03:00",
  "maiores_altas": [
   {
    "nome": "Honda CG 160",
