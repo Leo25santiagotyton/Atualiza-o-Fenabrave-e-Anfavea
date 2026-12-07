@@ -1638,6 +1638,18 @@
       "tipo": "outro"
     },
     {
+      "data": "2026-12-02",
+      "empresa": "Armac",
+      "evento": "Assembleia Geral Extraordinária · prorrogação do pagamento de R$ 126,7 mi em JCP e dividendos",
+      "fonte": "https://visnoinvest.com.br/news/16864/armac-arml3-prorroga-prazo-de-pagamento-de-r-1267-mi-em-jcp-e-dividendos",
+      "grupo": "Ações",
+      "obs": "Aprovada a prorrogação dos JCP de R$ 85,2 mi brutos e do saldo de ~R$ 41,6 mi de dividendos declarados em 2025 (parcelas ainda não pagas) para até 29/12/2028, sem alteração de valores; mantido o pagamento de R$ 63,6 mi até 30/12/2026.",
+      "short": "Assembleia",
+      "status": "realizado",
+      "ticker": "ARML3",
+      "tipo": "assembleia"
+    },
+    {
       "data": "2026-12-03",
       "empresa": "OHI Group",
       "evento": "Resultados 3T26",
@@ -1703,7 +1715,7 @@
       "evento": "Pagamento de dividendos intermediários · parcela R$ 63,6 mi (até 30/12)",
       "fonte": "https://visnoinvest.com.br/news/16407/armac-arml3-aprova-nova-recompra-de-ate-155-mi-de-acoes",
       "grupo": "Ações",
-      "obs": "Prazo-limite de pagamento aprovado pelo conselho em 10/11/2026. AGE (data ainda não divulgada) vai deliberar a prorrogação do pagamento dos JCP de R$ 85,2 mi brutos e do saldo dos dividendos.",
+      "obs": "Parcela não abrangida pela prorrogação; prazo-limite mantido em 30/12/2026 pela AGE de 02/12/2026 (https://visnoinvest.com.br/news/16864/armac-arml3-prorroga-prazo-de-pagamento-de-r-1267-mi-em-jcp-e-dividendos).",
       "short": "Proventos",
       "status": "confirmado",
       "ticker": "ARML3",
@@ -2036,6 +2048,6 @@
       "tipo": "resultado"
     }
   ],
-  "updatedAt": "2026-12-03T22:47:17Z",
-  "updatedLabel": "03/12/2026 19:47"
+  "updatedAt": "2026-12-07T22:46:32Z",
+  "updatedLabel": "07/12/2026 19:46"
 }
