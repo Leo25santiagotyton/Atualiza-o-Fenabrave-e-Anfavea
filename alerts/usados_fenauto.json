@@ -1,7 +1,120 @@
 {
- "updatedAt": "2026-12-07T21:33:44-03:00",
+ "updatedAt": "2026-12-08T14:29:14-03:00",
  "fonte": "FENAUTO (press releases)",
  "meses": [
+  {
+   "ref": "2026-11",
+   "mes": "novembro/2026",
+   "total": 1553167,
+   "acum": 17364986,
+   "acum_var": 3.8,
+   "seminovos": {
+    "aa": 12.1,
+    "unidades": 314216,
+    "mm": -0.15
+   },
+   "segmentos": {
+    "Automóveis": {
+     "unidades": 965441,
+     "mm": -3.17
+    },
+    "Motos": {
+     "unidades": 342323,
+     "mm": -2.01
+    },
+    "Comerciais leves": {
+     "unidades": 179540,
+     "mm": -4.68
+    },
+    "Comerciais pesados": {
+     "unidades": 35205
+    }
+   },
+   "velhinhos": {
+    "unidades": 621468,
+    "mm": -4.68
+   },
+   "modelos": {
+    "Automóveis": [
+     {
+      "modelo": "VW GOL",
+      "unidades": 59614,
+      "ant": 62635,
+      "mm": -4.82
+     },
+     {
+      "modelo": "GM ONIX",
+      "unidades": 38988,
+      "ant": 39719,
+      "mm": -1.84
+     },
+     {
+      "modelo": "HYUNDAI HB20",
+      "unidades": 37403,
+      "ant": 38432,
+      "mm": -2.68
+     }
+    ],
+    "Comerciais leves": [
+     {
+      "modelo": "FIAT STRADA",
+      "unidades": 37485,
+      "ant": 39023,
+      "mm": -3.94
+     },
+     {
+      "modelo": "VW SAVEIRO",
+      "unidades": 22042,
+      "ant": 23252,
+      "mm": -5.2
+     },
+     {
+      "modelo": "TOYOTA HILUX",
+      "unidades": 18173,
+      "ant": 18770,
+      "mm": -3.18
+     }
+    ],
+    "Comerciais pesados": [
+     {
+      "modelo": "VOLVO FH",
+      "unidades": 2603,
+      "ant": 2915,
+      "mm": -10.7
+     },
+     {
+      "modelo": "FORD CARGO",
+      "unidades": 2183,
+      "ant": 2462,
+      "mm": -11.33
+     },
+     {
+      "modelo": "M.BENZ ATEGO",
+      "unidades": 1373
+     }
+    ],
+    "Motos": [
+     {
+      "modelo": "HONDA CG150",
+      "unidades": 81687,
+      "ant": 83269,
+      "mm": -1.9
+     },
+     {
+      "modelo": "HONDA BIZ",
+      "unidades": 36104,
+      "ant": 37218,
+      "mm": -2.99
+     },
+     {
+      "modelo": "HONDA NXR150",
+      "unidades": 25575
+     }
+    ]
+   },
+   "fonte": "https://www.fenauto.org.br/news/venda-de-usados-supera-173-milhoes-e-se-aproxima-de-novo-recorde",
+   "mm": -3.31
+  },
   {
    "ref": "2026-10",
    "mes": "outubro/2026",
@@ -27,7 +140,94 @@
     }
    },
    "fonte": "https://www.fenauto.org.br/news/mercado-de-veiculos-usados-registra-oscilacao-em-outubro",
-   "mm": -3.99
+   "mm": -3.99,
+   "segmentos": {
+    "Automóveis": {
+     "unidades": 997008,
+     "mm": -3.35
+    },
+    "Motos": {
+     "unidades": 349347,
+     "mm": -5.44
+    },
+    "Comerciais leves": {
+     "unidades": 188364,
+     "mm": -4.28
+    }
+   },
+   "seminovos": {
+    "unidades": 314686,
+    "mm": -1.21
+   },
+   "velhinhos": {
+    "unidades": 651970
+   },
+   "modelos": {
+    "Automóveis": [
+     {
+      "modelo": "VW GOL",
+      "unidades": 62635,
+      "ant": 66789,
+      "mm": -6.22
+     },
+     {
+      "modelo": "GM ONIX",
+      "unidades": 39719
+     },
+     {
+      "modelo": "HYUNDAI HB20",
+      "unidades": 38432
+     }
+    ],
+    "Comerciais leves": [
+     {
+      "modelo": "FIAT STRADA",
+      "unidades": 39023,
+      "ant": 41761,
+      "mm": -6.56
+     },
+     {
+      "modelo": "VW SAVEIRO",
+      "unidades": 23252
+     },
+     {
+      "modelo": "TOYOTA HILUX",
+      "unidades": 18770
+     }
+    ],
+    "Comerciais pesados": [
+     {
+      "modelo": "VOLVO FH",
+      "unidades": 2915,
+      "ant": 3229,
+      "mm": -9.72
+     },
+     {
+      "modelo": "FORD CARGO",
+      "unidades": 2462
+     },
+     {
+      "modelo": "M.BENZ AXOR",
+      "unidades": 1486
+     }
+    ],
+    "Motos": [
+     {
+      "modelo": "HONDA CG150",
+      "unidades": 83269,
+      "ant": 87627,
+      "mm": -4.97
+     },
+     {
+      "modelo": "HONDA BIZ",
+      "unidades": 37218
+     },
+     {
+      "modelo": "HONDA CG125",
+      "unidades": 26865
+     }
+    ]
+   }
   },
   {
    "ref": "2026-09",
@@ -79,7 +279,41 @@
      "unidades": 3229
     }
    },
-   "fonte": "https://www.fenauto.org.br/news/segmento-de-veiculos-usados-registra-pequena-retracao-em-setembro"
+   "fonte": "https://www.fenauto.org.br/news/segmento-de-veiculos-usados-registra-pequena-retracao-em-setembro",
+   "modelos": {
+    "Automóveis": [
+     {
+      "modelo": "VW GOL",
+      "unidades": 66789,
+      "ant": 67461,
+      "mm": -1.0
+     }
+    ],
+    "Comerciais leves": [
+     {
+      "modelo": "FIAT STRADA",
+      "unidades": 41761,
+      "ant": 41851,
+      "mm": -0.22
+     }
+    ],
+    "Motos": [
+     {
+      "modelo": "HONDA CG150",
+      "unidades": 87627,
+      "ant": 89790,
+      "mm": -2.41
+     }
+    ],
+    "Comerciais pesados": [
+     {
+      "modelo": "VOLVO FH",
+      "unidades": 3229,
+      "ant": 3039,
+      "mm": 6.25
+     }
+    ]
+   }
   },
   {
    "ref": "2026-08",
@@ -111,7 +345,87 @@
      "unidades": 3039
     }
    },
-   "fonte": "https://www.fenauto.org.br/news/mercado-de-veiculos-usados-cresce-64-no-ano-fenauto-espera"
+   "fonte": "https://www.fenauto.org.br/news/mercado-de-veiculos-usados-cresce-64-no-ano-fenauto-espera",
+   "modelos": {
+    "Automóveis": [
+     {
+      "modelo": "VW GOL",
+      "unidades": 67461,
+      "ant": 70874,
+      "mm": -4.82
+     },
+     {
+      "modelo": "GM ONIX",
+      "unidades": 41591,
+      "ant": 43180,
+      "mm": -3.68
+     },
+     {
+      "modelo": "HYUNDAI HB20",
+      "unidades": 40404,
+      "ant": 42312,
+      "mm": -4.51
+     }
+    ],
+    "Comerciais leves": [
+     {
+      "modelo": "FIAT STRADA",
+      "unidades": 41851,
+      "ant": 43193,
+      "mm": -3.11
+     },
+     {
+      "modelo": "VW SAVEIRO",
+      "unidades": 24652,
+      "ant": 25280,
+      "mm": -2.48
+     },
+     {
+      "modelo": "TOYOTA HILUX",
+      "unidades": 20440,
+      "ant": 21550,
+      "mm": -5.15
+     }
+    ],
+    "Motos": [
+     {
+      "modelo": "HONDA CG150",
+      "unidades": 89790,
+      "ant": 93041,
+      "mm": -3.49
+     },
+     {
+      "modelo": "HONDA BIZ",
+      "unidades": 40002,
+      "ant": 42220,
+      "mm": -5.25
+     },
+     {
+      "modelo": "HONDA NXR150",
+      "unidades": 30192,
+      "ant": 32082,
+      "mm": -5.89
+     }
+    ],
+    "Comerciais pesados": [
+     {
+      "modelo": "VOLVO FH",
+      "unidades": 3039,
+      "ant": 3341,
+      "mm": -9.04
+     },
+     {
+      "modelo": "FORD CARGO",
+      "unidades": 2465
+     },
+     {
+      "modelo": "M.BENZ ATEGO",
+      "unidades": 1584,
+      "ant": 1557,
+      "mm": 1.73
+     }
+    ]
+   }
   },
   {
    "ref": "2026-07",
@@ -140,7 +454,61 @@
      "unidades": 3341
     }
    },
-   "fonte": "https://www.fenauto.org.br/news/mercado-de-carros-usados-cresce-107-em-julho"
+   "fonte": "https://www.fenauto.org.br/news/mercado-de-carros-usados-cresce-107-em-julho",
+   "modelos": {
+    "Automóveis": [
+     {
+      "modelo": "VW GOL",
+      "unidades": 70874
+     },
+     {
+      "modelo": "GM ONIX",
+      "unidades": 43180
+     },
+     {
+      "modelo": "HYUNDAI HB20",
+      "unidades": 42312
+     }
+    ],
+    "Comerciais leves": [
+     {
+      "modelo": "FIAT STRADA",
+      "unidades": 43193
+     },
+     {
+      "modelo": "VW SAVEIRO",
+      "unidades": 25280
+     },
+     {
+      "modelo": "TOYOTA HILUX",
+      "unidades": 21550
+     }
+    ],
+    "Motos": [
+     {
+      "modelo": "HONDA CG150",
+      "unidades": 93041
+     },
+     {
+      "modelo": "HONDA BIZ",
+      "unidades": 42220
+     },
+     {
+      "modelo": "HONDA NXR150",
+      "unidades": 32082
+     }
+    ],
+    "Comerciais pesados": [
+     {
+      "modelo": "VOLVO FH",
+      "unidades": 3341
+     },
+     {
+      "modelo": "M.BENZ ATEGO",
+      "unidades": 1557
+     }
+    ]
+   }
   },
   {
    "ref": "2026-06",
