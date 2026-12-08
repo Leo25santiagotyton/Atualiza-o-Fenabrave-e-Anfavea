@@ -88,6 +88,9 @@ def parse(texto):
         m = re.search(r"\(\s*" + NUM + r"\s*\)", frase)
         if m and "total_ant" not in d and re.search(r"em relação|recuo|sobre", frase, re.I):
             d["total_ant"] = _n(m.group(1))
+    m = re.search(r"Total de unidades \(Nominal\):\s" + NUM, t)
+    if m:
+        d["total"] = _n(m.group(1))
     m = re.search(r"(?:acumul\w*|janeiro (?:e|a) \w+|primeiros \w+ meses)[^.]*?" + NUM + r"\s(?:de\s)?(?:unidades|veículos)", t, re.I)
     if m:
         d["acum"] = _n(m.group(1))
@@ -112,7 +115,8 @@ def parse(texto):
         d["segmentos"] = seg
     m = re.search(r"Seminovos\s\(0 a 3 anos\)[^.]*?" + PCT + r"[^.]*?" + NUM + r"\sunidades", t, re.I)
     if m:
-        d["seminovos"] = {"mm": _p(m.group(1)), "unidades": _n(m.group(2))}
+        aa = re.search(r"em relação a \w+ de 20\d\d|vs\.\s?\w{3}/\d\d", t[m.start():m.end()])
+        d["seminovos"] = {"aa" if aa else "mm": _p(m.group(1)), "unidades": _n(m.group(2))}
     m = re.search(r"(?:acumulado desse grupo|seminovos \(0 a 3 anos de uso\))[^.]*?" + PCT, t, re.I)
     if m:
         d.setdefault("seminovos", {})["acum_var"] = _p(m.group(1))
@@ -131,7 +135,99 @@ def parse(texto):
                 lideres[cat] = {"modelo": m.group(1).replace(" - ", " ").strip(), "unidades": _n(m.group(2))}
     if lideres:
         d["lideres"] = lideres
+    # segmentos sem variação mensal no texto ("Automóveis: 965.441 unidades em novembro (+3,4% vs. nov/25)";
+    # "Automóveis liderou ... com 997.008 unidades, seguida por Motos (349.347)"): só unidades; a m/m sai do histórico
+    for m in re.finditer(r"(Automóveis|Autos|Comerciais Leves|Motos|Comerciais Pesados):\s" + NUM + r"\sunidades\sem\s\w+", t):
+        seg.setdefault(SEGMENTOS[m.group(1).lower()], {"unidades": _n(m.group(2))})
+    m = re.search(r"categoria de (Automóveis|Motos|Comerciais Leves|Comerciais Pesados) liderou[^.]*?" + NUM + r"\sunidades(.{0,140})", t)
+    if m:
+        seg.setdefault(SEGMENTOS[m.group(1).lower()], {"unidades": _n(m.group(2))})
+        for m2 in re.finditer(r"(Automóveis|Motos|Comerciais Leves|Comerciais Pesados)\s\(\s?" + NUM + r"\s?\)", m.group(3)):
+            seg.setdefault(SEGMENTOS[m2.group(1).lower()], {"unidades": _n(m2.group(2))})
+    if seg:
+        d["segmentos"] = seg
+    if "unidades" not in d.get("seminovos", {}):
+        m = re.search(r"Seminovos\s\(0 a 3 anos\)[^.]*?" + NUM + r"\sunidades", t, re.I)
+        if m:
+            sm = d.setdefault("seminovos", {})
+            sm["unidades"] = _n(m.group(1))
+            if re.search(r"em relação a \w+ de 20\d\d|vs\.\s?\w{3}/\d\d", t[m.start():m.end()]):
+                sm.pop("mm", None)  # a % do texto é contra o mesmo mês do ano anterior; a m/m sai do histórico
+    m = re.search(r"Velhinhos[^.]*?(?:\(\s?|totalizando\s)" + NUM + r"\s(?:unidades|transfer)", t, re.I)
+    if m:
+        d["velhinhos"] = {"unidades": _n(m.group(1))}
+    mods = modelos(t)
+    if mods:
+        d["modelos"] = mods
+    elif lideres:
+        d["modelos"] = {k: [{"modelo": nome_modelo(v["modelo"]), "unidades": v["unidades"]}] for k, v in lideres.items()}
     return d if d.get("total") or d.get("acum") else None
+
+
+CATS = [(r"AUTOS?|AUTOMÓVEIS", "Automóveis"), (r"COMERCIAIS LEVES", "Comerciais leves"),
+        (r"MOTOS|MOTOCICLETAS", "Motos"), (r"COMERCIAIS PESADOS", "Comerciais pesados")]
+
+
+def nome_modelo(s):
+    """Nome canônico de um modelo, para casar o mesmo carro entre releases com grafias diferentes."""
+    s = re.sub(r"\(.*?\)|unidades|•", " ", s, flags=re.I).upper().replace("–", "-")
+    s = re.sub(r"MERCEDES[\s-]*BENZ|M\.\s?BENZ|MB\b", "M.BENZ", s)
+    s = re.sub(r"\bCHEVROLET\b", "GM", s)
+    s = re.sub(r"\s+-\s+|\s+-|-\s+", " ", s)
+    s = re.sub(r"\b([A-Z]{2,3})\s(\d{3})\b", r"\1\2", s)  # CG 150 → CG150, NXR 150 → NXR150
+    return " ".join(s.replace(":", " ").split())
+
+
+def modelos(t):
+    """Os 3 modelos mais negociados de cada categoria, na lista do fim do release (vários formatos)."""
+    i = max((t.find(k) for k in ("modelos mais", "Modelos Mais", "modelos preferidos", "Ranking dos Modelos", "mais vendidos por categoria", "mais comercializados")), default=-1)
+    if i < 0:
+        return {}
+    fim = t.find("Na Imprensa", i)
+    sec = t[i:fim if fim > 0 else None]
+    pad = r"\b(" + "|".join(c for c, _ in CATS) + r")\b"
+    partes = re.split(pad, sec, flags=re.I)
+    out = {}
+    for k in range(1, len(partes) - 1, 2):
+        cat = next(n for c, n in CATS if re.fullmatch(c, partes[k], re.I))
+        corpo = re.sub(r"\(\s?\d+,\d+%[^)]*\)", " ", partes[k + 1])  # tira "(6,17% de participação)"
+        corpo = re.sub(r"\bunidades\b|•", " ", corpo)
+        lst = []
+        for m in re.finditer(r"([A-Za-z][\w.\- ]*?)\s*[:(]?\s*(\d{1,3}(?:\.\d{3})+)", corpo):
+            nome = m.group(1).strip()
+            if not nome[:1].isupper():  # frase ("... somando 66.789 unidades"), não lista
+                continue
+            ps = nome.split(" - ")
+            if len(ps) > 2:  # "FORD - CARGO M. BENZ - ATEGO 1.557": o primeiro veio sem número
+                nome = ps[-2].split(" ", 1)[-1] + " - " + ps[-1]
+            nome = nome_modelo(nome)
+            if nome and len(nome) <= 30:
+                lst.append({"modelo": nome, "unidades": _n(m.group(2))})
+        if lst and cat not in out:
+            out[cat] = lst[:5]
+    return out
+
+
+def variacoes(meses):
+    """Variação mês a mês por segmento, seminovos e modelo (mesmo nome canônico na mesma categoria)."""
+    for i, d in enumerate(meses[:-1]):
+        a = meses[i + 1]
+        if a["ref"] != (f"{int(d['ref'][:4]) - 1}-12" if d["ref"][5:] == "01" else f"{d['ref'][:4]}-{int(d['ref'][5:]) - 1:02d}"):
+            continue
+        for k, v in (d.get("segmentos") or {}).items():
+            u0 = (a.get("segmentos") or {}).get(k, {}).get("unidades")
+            if u0 and v.get("unidades") and v.get("mm") is None:
+                v["mm"] = round((v["unidades"] / u0 - 1) * 100, 2)
+        for k in ("seminovos", "velhinhos"):
+            v, u0 = d.get(k) or {}, (a.get(k) or {}).get("unidades")
+            if u0 and v.get("unidades") and v.get("mm") is None:
+                v["mm"] = round((v["unidades"] / u0 - 1) * 100, 2)
+        for cat, lst in (d.get("modelos") or {}).items():
+            ant = {x["modelo"]: x["unidades"] for x in (a.get("modelos") or {}).get(cat, [])}
+            for x in lst:
+                if ant.get(x["modelo"]):
+                    x["ant"] = ant[x["modelo"]]
+                    x["mm"] = round((x["unidades"] / ant[x["modelo"]] - 1) * 100, 2)
 
 
 def coletar(s):
@@ -190,6 +286,7 @@ def main():
     for i, d in enumerate(meses[:-1]):
         if d.get("total") and meses[i + 1].get("total") and "mm" not in d:
             d["mm"] = round((d["total"] / meses[i + 1]["total"] - 1) * 100, 2)
+    variacoes(meses)
     if not meses:
         print("[ERRO] Nenhum resultado mensal lido da FENAUTO.", file=sys.stderr)
         return 1
