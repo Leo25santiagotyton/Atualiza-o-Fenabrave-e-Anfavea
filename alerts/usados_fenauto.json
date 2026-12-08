@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T14:29:14-03:00",
+ "updatedAt": "2026-12-08T14:30:38-03:00",
  "fonte": "FENAUTO (press releases)",
  "meses": [
   {
@@ -459,49 +459,69 @@
     "Automóveis": [
      {
       "modelo": "VW GOL",
-      "unidades": 70874
+      "unidades": 70874,
+      "ant": 64289,
+      "mm": 10.24
      },
      {
       "modelo": "GM ONIX",
-      "unidades": 43180
+      "unidades": 43180,
+      "ant": 38587,
+      "mm": 11.9
      },
      {
       "modelo": "HYUNDAI HB20",
-      "unidades": 42312
+      "unidades": 42312,
+      "ant": 38128,
+      "mm": 10.97
      }
     ],
     "Comerciais leves": [
      {
       "modelo": "FIAT STRADA",
-      "unidades": 43193
+      "unidades": 43193,
+      "ant": 39450,
+      "mm": 9.49
      },
      {
       "modelo": "VW SAVEIRO",
-      "unidades": 25280
+      "unidades": 25280,
+      "ant": 22899,
+      "mm": 10.4
      },
      {
       "modelo": "TOYOTA HILUX",
-      "unidades": 21550
+      "unidades": 21550,
+      "ant": 19234,
+      "mm": 12.04
      }
     ],
     "Motos": [
      {
       "modelo": "HONDA CG150",
-      "unidades": 93041
+      "unidades": 93041,
+      "ant": 82077,
+      "mm": 13.36
      },
      {
       "modelo": "HONDA BIZ",
-      "unidades": 42220
+      "unidades": 42220,
+      "ant": 37564,
+      "mm": 12.39
      },
      {
       "modelo": "HONDA NXR150",
-      "unidades": 32082
+      "unidades": 32082,
+      "ant": 28140,
+      "mm": 14.01
      }
     ],
     "Comerciais pesados": [
      {
       "modelo": "VOLVO FH",
-      "unidades": 3341
+      "unidades": 3341,
+      "ant": 2903,
+      "mm": 15.09
      },
      {
       "modelo": "M.BENZ ATEGO",
@@ -518,7 +538,87 @@
    "acum": 9078184,
    "acum_var": 8.7,
    "fonte": "https://www.fenauto.org.br/news/mercado-de-veiculos-usados-mantem-estabilidade-em-junho",
-   "mm": 0.03
+   "mm": 0.03,
+   "modelos": {
+    "Automóveis": [
+     {
+      "modelo": "VW GOL",
+      "unidades": 64289,
+      "ant": 63317,
+      "mm": 1.54
+     },
+     {
+      "modelo": "GM ONIX",
+      "unidades": 38587,
+      "ant": 39838,
+      "mm": -3.14
+     },
+     {
+      "modelo": "HYUNDAI HB20",
+      "unidades": 38128,
+      "ant": 38154,
+      "mm": -0.07
+     }
+    ],
+    "Comerciais leves": [
+     {
+      "modelo": "FIAT STRADA",
+      "unidades": 39450,
+      "ant": 38826,
+      "mm": 1.61
+     },
+     {
+      "modelo": "VW SAVEIRO",
+      "unidades": 22899,
+      "ant": 22806,
+      "mm": 0.41
+     },
+     {
+      "modelo": "TOYOTA HILUX",
+      "unidades": 19234,
+      "ant": 18973,
+      "mm": 1.38
+     }
+    ],
+    "Motos": [
+     {
+      "modelo": "HONDA CG150",
+      "unidades": 82077,
+      "ant": 83373,
+      "mm": -1.55
+     },
+     {
+      "modelo": "HONDA BIZ",
+      "unidades": 37564,
+      "ant": 38767,
+      "mm": -3.1
+     },
+     {
+      "modelo": "HONDA NXR150",
+      "unidades": 28140
+     }
+    ],
+    "Comerciais pesados": [
+     {
+      "modelo": "VOLVO FH",
+      "unidades": 2903,
+      "ant": 2824,
+      "mm": 2.8
+     },
+     {
+      "modelo": "FORD CARGO",
+      "unidades": 2462,
+      "ant": 2430,
+      "mm": 1.32
+     },
+     {
+      "modelo": "M.BENZ AXOR",
+      "unidades": 1510,
+      "ant": 1461,
+      "mm": 3.35
+     }
+    ]
+   }
   },
   {
    "ref": "2026-05",
@@ -544,7 +644,84 @@
      "unidades": 2824
     }
    },
-   "fonte": "https://www.fenauto.org.br/news/vendas-de-carros-usados-crescem-em-maio"
+   "fonte": "https://www.fenauto.org.br/news/vendas-de-carros-usados-crescem-em-maio",
+   "modelos": {
+    "Automóveis": [
+     {
+      "modelo": "VW GOL",
+      "unidades": 63317,
+      "ant": 61175,
+      "mm": 3.5
+     },
+     {
+      "modelo": "GM ONIX",
+      "unidades": 39838,
+      "ant": 38937,
+      "mm": 2.31
+     },
+     {
+      "modelo": "HYUNDAI HB20",
+      "unidades": 38154,
+      "ant": 37388,
+      "mm": 2.05
+     }
+    ],
+    "Comerciais leves": [
+     {
+      "modelo": "FIAT STRADA",
+      "unidades": 38826,
+      "ant": 36777,
+      "mm": 5.57
+     },
+     {
+      "modelo": "VW SAVEIRO",
+      "unidades": 22806,
+      "ant": 21777,
+      "mm": 4.73
+     },
+     {
+      "modelo": "TOYOTA HILUX",
+      "unidades": 18973,
+      "ant": 17514,
+      "mm": 8.33
+     }
+    ],
+    "Comerciais pesados": [
+     {
+      "modelo": "VOLVO FH",
+      "unidades": 2824,
+      "ant": 2547,
+      "mm": 10.88
+     },
+     {
+      "modelo": "FORD CARGO",
+      "unidades": 2430,
+      "ant": 2273,
+      "mm": 6.91
+     },
+     {
+      "modelo": "M.BENZ AXOR",
+      "unidades": 1461,
+      "ant": 1382,
+      "mm": 5.72
+     }
+    ],
+    "Motos": [
+     {
+      "modelo": "HONDA CG150",
+      "unidades": 83373,
+      "ant": 81672,
+      "mm": 2.08
+     },
+     {
+      "modelo": "HONDA BIZ",
+      "unidades": 38767,
+      "ant": 39055,
+      "mm": -0.74
+     }
+    ]
+   },
+   "mm": 3.57
   },
   {
    "ref": "2026-04",
@@ -565,7 +742,66 @@
      "unidades": 2547
     }
    },
-   "fonte": "https://www.fenauto.org.br/news/vendas-de-veiculos-usados-tem-alta"
+   "fonte": "https://www.fenauto.org.br/news/vendas-de-veiculos-usados-tem-alta",
+   "total": 1530108,
+   "modelos": {
+    "Automóveis": [
+     {
+      "modelo": "VW GOL",
+      "unidades": 61175
+     },
+     {
+      "modelo": "GM ONIX",
+      "unidades": 38937
+     },
+     {
+      "modelo": "HYUNDAI HB20",
+      "unidades": 37388
+     }
+    ],
+    "Comerciais leves": [
+     {
+      "modelo": "FIAT STRADA",
+      "unidades": 36777
+     },
+     {
+      "modelo": "VW SAVEIRO",
+      "unidades": 21777
+     },
+     {
+      "modelo": "TOYOTA HILUX",
+      "unidades": 17514
+     }
+    ],
+    "Motos": [
+     {
+      "modelo": "HONDA CG150",
+      "unidades": 81672
+     },
+     {
+      "modelo": "HONDA BIZ",
+      "unidades": 39055
+     },
+     {
+      "modelo": "HONDA NXR150",
+      "unidades": 27687
+     }
+    ],
+    "Comerciais pesados": [
+     {
+      "modelo": "VOLVO FH",
+      "unidades": 2547
+     },
+     {
+      "modelo": "FORD CARGO",
+      "unidades": 2273
+     },
+     {
+      "modelo": "M.BENZ AXOR",
+      "unidades": 1382
+     }
+    ]
+   }
   }
  ]
 }
