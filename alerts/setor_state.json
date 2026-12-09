@@ -127,72 +127,80 @@
     ]
   },
   "anfavea": {
-    "carta": 486,
-    "url": "https://www.anfavea.com.br/cartas/carta486.pdf",
-    "periodo": "Outubro/2026",
-    "rotulo": "Novembro/2026",
+    "carta": 487,
+    "url": "https://www.anfavea.com.br/cartas/carta487.pdf",
+    "periodo": "Novembro/2026",
+    "rotulo": "Dezembro/2026",
     "resumo": [
       {
         "indicador": "Emplacamento",
-        "mes": 265.5,
-        "mes_ant": 281.4,
-        "mes_aa": 260.7,
-        "acum": 2520.0,
-        "acum_aa": 2170.0,
-        "mm": -5.6,
-        "aa": 1.8,
-        "acum_var": 16.1
+        "mes": 272.7,
+        "mes_ant": 265.5,
+        "mes_aa": 238.6,
+        "acum": 2790.0,
+        "acum_aa": 2410.0,
+        "mm": 2.7,
+        "aa": 14.3,
+        "acum_var": 15.9
       },
       {
         "indicador": "Exportação",
-        "mes": 29.1,
-        "mes_ant": 39.8,
-        "mes_aa": 40.6,
-        "acum": 363.1,
-        "acum_aa": 474.4,
-        "mm": -26.9,
-        "aa": -28.3,
-        "acum_var": -23.5
+        "mes": 31.1,
+        "mes_ant": 29.1,
+        "mes_aa": 35.7,
+        "acum": 394.1,
+        "acum_aa": 510.1,
+        "mm": 6.7,
+        "aa": -13.1,
+        "acum_var": -22.7
       },
       {
         "indicador": "Produção",
-        "mes": 254.5,
-        "mes_ant": 268.3,
-        "mes_aa": 247.8,
-        "acum": 2420.0,
-        "acum_aa": 2240.0,
-        "mm": -5.1,
-        "aa": 2.7,
-        "acum_var": 8.0
+        "mes": 229.7,
+        "mes_ant": 254.5,
+        "mes_aa": 219.1,
+        "acum": 2650.0,
+        "acum_aa": 2460.0,
+        "mm": -9.8,
+        "aa": 4.8,
+        "acum_var": 7.7
       }
     ],
     "segmentos": [
       {
         "segmento": "Caminhões",
-        "mes": 9915,
-        "mes_ant": 10232,
-        "acum": 90796,
-        "mes_aa": 10665,
-        "acum_aa": 94714,
-        "mm": -3.1,
-        "aa": -7.0,
-        "acum_var": -4.1
+        "mes": 8447,
+        "mes_ant": 9915,
+        "acum": 99243,
+        "mes_aa": 8916,
+        "acum_aa": 103630,
+        "mm": -14.8,
+        "aa": -5.3,
+        "acum_var": -4.2
       },
       {
         "segmento": "Ônibus",
-        "mes": 1680,
-        "mes_ant": 2369,
-        "acum": 18593,
-        "mes_aa": 1970,
-        "acum_aa": 19660,
-        "mm": -29.1,
-        "aa": -14.7,
-        "acum_var": -5.4
+        "mes": 1407,
+        "mes_ant": 1680,
+        "acum": 20000,
+        "mes_aa": 2203,
+        "acum_aa": 21863,
+        "mm": -16.3,
+        "aa": -36.1,
+        "acum_var": -8.5
       }
     ],
     "coletiva_url": "https://anfavea.com.br/site/wp-content/uploads/2026/11/Coletiva-de-Imprensa-Novembro-jornalistas.pdf"
   },
   "_eventos": [
+    {
+      "id": "e3ab5f9bea3c",
+      "at": "2026-12-09T10:09:36-03:00",
+      "label": "09/12 10:09",
+      "fonte": "ANFAVEA",
+      "titulo": "Carta 487 — resultados de Novembro/2026",
+      "link": "https://www.anfavea.com.br/cartas/carta487.pdf"
+    },
     {
       "id": "956846b771a7",
       "at": "2026-12-04T05:44:43-03:00",
