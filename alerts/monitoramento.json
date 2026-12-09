@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-08T20:29:03-03:00",
- "updatedLabel": "08/12/2026 20:29",
+ "updatedAt": "2026-12-09T04:43:12-03:00",
+ "updatedLabel": "09/12/2026 04:43",
  "fenabrave": {
   "url": "https://www.fenabrave.org.br/portal/files/2026_11_02.pdf",
   "periodo": "Novembro/2026",
@@ -287,8 +287,8 @@
  "eventos": [
   {
    "id": "bb9138ca6c28",
-   "at": "2026-12-08T19:38:55-03:00",
-   "label": "08/12 19:38",
+   "at": "2026-12-09T03:30:00-03:00",
+   "label": "09/12 03:30",
    "fonte": "FIPE",
    "titulo": "Tabela de dezembro/2026 publicada — Na tabela FIPE de dezembro/2026, a cesta de veículos leves caiu (-1,24%) frente a novembro/2026",
    "link": "https://veiculos.fipe.org.br/"
@@ -1046,7 +1046,7 @@
    "Moto": 24
   },
   "resumo": "Na tabela FIPE de dezembro/2026, a cesta de veículos leves caiu (-1,24%) frente a novembro/2026. Entre os segmentos, menor queda: Moto (-0,24%); maior queda: SUV (-1,41%). Caminhões: -0,81%. Acumulado em 12 meses (leves): -7,6%.",
-  "gerado_em": "2026-12-08T19:38:55-03:00",
+  "gerado_em": "2026-12-09T03:30:00-03:00",
   "maiores_altas": [
    {
     "nome": "Mercedes-Benz Atego",
@@ -6435,7 +6435,7 @@
   "fipe": null
  },
  "usados": {
-  "updatedAt": "2026-12-08T19:26:44-03:00",
+  "updatedAt": "2026-12-09T04:43:09-03:00",
   "fonte": "FENAUTO (press releases)",
   "meses": [
    {
@@ -10616,7 +10616,7 @@
     }
    ]
   },
-  "gerado_em": "2026-12-08T19:26:47-03:00",
+  "gerado_em": "2026-12-09T04:43:12-03:00",
   "share": {
    "titulo": "Market share em semirreboques · emplacamentos no Brasil",
    "fonte": "Randoncorp, Apresentação Institucional / Videoconferência de Resultados 2T26, slide \"Histórico Market Share\" (p. 45) e \"Market Share Trimestral\" (p. 44)",
