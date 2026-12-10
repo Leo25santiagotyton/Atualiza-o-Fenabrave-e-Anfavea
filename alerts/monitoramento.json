@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-09T20:57:39-03:00",
- "updatedLabel": "09/12/2026 20:57",
+ "updatedAt": "2026-12-09T22:32:14-03:00",
+ "updatedLabel": "09/12/2026 22:32",
  "fenabrave": {
   "url": "https://www.fenabrave.org.br/portal/files/2026_11_02.pdf",
   "periodo": "Novembro/2026",
@@ -192,7 +192,7 @@
     "acum_var": -8.5
    }
   ],
-  "coletiva_url": "https://anfavea.com.br/site/wp-content/uploads/2026/11/Coletiva-de-Imprensa-Novembro-jornalistas.pdf"
+  "coletiva_url": "https://anfavea.com.br/site/wp-content/uploads/2026/12/Coletiva-de-Imprensa-Dezembro-jornalistas_.pdf"
  },
  "fontes": [
   {
@@ -6443,7 +6443,7 @@
   "fipe": null
  },
  "usados": {
-  "updatedAt": "2026-12-09T10:09:39-03:00",
+  "updatedAt": "2026-12-09T22:32:10-03:00",
   "fonte": "FENAUTO (press releases)",
   "meses": [
    {
@@ -10624,7 +10624,7 @@
     }
    ]
   },
-  "gerado_em": "2026-12-09T10:09:43-03:00",
+  "gerado_em": "2026-12-09T22:32:14-03:00",
   "share": {
    "titulo": "Market share em semirreboques · emplacamentos no Brasil",
    "fonte": "Randoncorp, Apresentação Institucional / Videoconferência de Resultados 2T26, slide \"Histórico Market Share\" (p. 45) e \"Market Share Trimestral\" (p. 44)",
