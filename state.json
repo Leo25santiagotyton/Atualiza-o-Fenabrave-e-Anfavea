@@ -25,15 +25,31 @@
     ]
   },
   "ANFAVEA - Edições em PDF (Carta da Anfavea)": {
-    "hash": "62a2b692344ef879adeb0e57d04d90919ed69841d199948d7af9df13dd81d80b",
+    "hash": "59889d8b7e4dc20bab129cc2263d89e195a9ab478658a0ccd6d3feca4a8e569f",
     "items": [
       {
-        "text": "Novembro/2026",
-        "href": "https://www.anfavea.com.br/cartas/carta486.pdf"
+        "text": "Dezembro/2026",
+        "href": "https://www.anfavea.com.br/cartas/carta487.pdf"
       }
     ]
   },
   "_eventos": [
+    {
+      "id": "44882c80f184",
+      "at": "2026-12-09T23:19:22-03:00",
+      "label": "09/12 23:19",
+      "fonte": "ACT Research · pedidos (EUA)",
+      "titulo": "Class 8 truck orders hit a record as fleets end their wait",
+      "link": "https://tlimagazine.com/news/class-8-truck-orders-hit-a-record-as-fleets-end-their-wait/"
+    },
+    {
+      "id": "8b06db436eb5",
+      "at": "2026-12-09T23:19:21-03:00",
+      "label": "09/12 23:19",
+      "fonte": "ANFAVEA",
+      "titulo": "Dezembro/2026",
+      "link": "https://www.anfavea.com.br/cartas/carta487.pdf"
+    },
     {
       "id": "4c0347acb3e5",
       "at": "2026-12-07T22:11:29-03:00",
@@ -244,8 +260,12 @@
     }
   ],
   "ACT Research - pedidos de caminhões (EUA)": {
-    "hash": "8b76afb2097e0969e89325ee82ab4a96f0b723b8ffc16c02df9b84bc55673797",
+    "hash": "9ecc536a4f8fa2c024015080ba1de89e0b7a50d01abb5b584a904c224a40e055",
     "items": [
+      {
+        "text": "Class 8 truck orders hit a record as fleets end their wait",
+        "href": "https://tlimagazine.com/news/class-8-truck-orders-hit-a-record-as-fleets-end-their-wait/"
+      },
       {
         "text": "ACT: Preliminary November Class 8 orders surge to record high",
         "href": "https://www.thetrucker.com/trucking-news/business/act-preliminary-november-class-8-orders-surge-to-record-high"
@@ -261,10 +281,6 @@
       {
         "text": "Class 8 truck orders hit all-time high in November, ACT says",
         "href": "https://www.ttnews.com/articles/class-8-truck-orders-nov-2026"
-      },
-      {
-        "text": "Industry data: North American orders for heavy trucks rose sharply in November - ACT Research",
-        "href": "https://www.marketscreener.com/news/industry-data-north-american-orders-for-heavy-trucks-rose-sharply-in-november-act-research-ce7851ddd88bf126"
       }
     ]
   },
