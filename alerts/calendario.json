@@ -1638,6 +1638,18 @@
       "tipo": "outro"
     },
     {
+      "data": "2026-11-30",
+      "empresa": "OHI Group",
+      "evento": "Resultados 3T26",
+      "fonte": "https://wisevoter.com/world/2026/11/30/omni-helicopters-q3-2026-revenue-growth",
+      "grupo": "Bonds",
+      "obs": "Data ajustada: antes estimada em 03/12 (pelo 3T25); release do 3T26 (trimestre encerrado em 30/09/2026) publicado em 30/11/2026 via PR Newswire (https://uk.advfn.com/stock-market/share-news/Omni-Helicopters-International-Reports-Double-Digi/99804325). Teleconferência não confirmada.",
+      "short": "3T26",
+      "status": "realizado",
+      "ticker": "US67712MAB54",
+      "tipo": "resultado"
+    },
+    {
       "data": "2026-12-02",
       "empresa": "Armac",
       "evento": "Assembleia Geral Extraordinária · prorrogação do pagamento de R$ 126,7 mi em JCP e dividendos",
@@ -1650,18 +1662,6 @@
       "tipo": "assembleia"
     },
     {
-      "data": "2026-12-03",
-      "empresa": "OHI Group",
-      "evento": "Resultados 3T26",
-      "fonte": "https://www.webull.com/news/16013012592305152",
-      "grupo": "Bonds",
-      "obs": "Release do 3T26 (trimestre encerrado em 30/09/2026) já publicado via PR Newswire em novembro; dia exato e teleconferência não confirmados, data mantida pela estimativa (3T25 em 03/12/2025).",
-      "short": "3T26",
-      "status": "realizado",
-      "ticker": "US67712MAB54",
-      "tipo": "resultado"
-    },
-    {
       "data": "2026-12-07",
       "empresa": "Constellation",
       "evento": "Pagamento da 4ª tranche da distribuição em caixa + step-up (US$ 64,0 mi; US$ 0,7295/ação)",
@@ -1669,7 +1669,7 @@
       "grupo": "Bonds",
       "obs": "Anunciado em 18/11/2026: US$ 24,0 mi base + US$ 40,0 mi step-up; ex em 25/11 e record em 26/11; detentores de NDRs recebem em NOK.",
       "short": "Proventos",
-      "status": "confirmado",
+      "status": "realizado",
       "ticker": "USL1965HAH32",
       "tipo": "dividendos"
     },
@@ -1682,7 +1682,7 @@
       "hora": "10:00",
       "obs": "Substitui a AGE de 04/12, cancelada a pedido da BNDESPar para votar as alterações do estatuto item a item; às 10h, exclusivamente digital (https://acionista.com.br/tupy-tupy3-remarca-assembleia-e-muda-votacao-da-reforma-do-estatuto/).",
       "short": "Assembleia",
-      "status": "confirmado",
+      "status": "realizado",
       "ticker": "TUPY3",
       "tipo": "assembleia"
     },
@@ -1696,6 +1696,18 @@
       "status": "confirmado",
       "ticker": "US262051AA36",
       "tipo": "cupom"
+    },
+    {
+      "data": "2026-12-21",
+      "empresa": "Frasle Mobility",
+      "evento": "Última divulgação de receita líquida mensal (nov/2026); fim do reporte mensal a partir de 2027",
+      "fonte": "https://api.mziq.com/mzfilemanager/v2/d/23341a9d-be9a-4855-a251-1c1004aa997c/de3c97e1-49a7-f726-f9c5-12a31cd4314e?origin=2",
+      "grupo": "Ações",
+      "short": "Última divulgação de r",
+      "status": "confirmado",
+      "ticker": "FRAS3",
+      "tipo": "outro",
+      "obs": "Comunicado ao mercado da companhia."
     },
     {
       "data": "2026-12-28",
@@ -1795,7 +1807,7 @@
       "evento": "Resultados 4T26/FY26",
       "grupo": "Bonds",
       "hora": "após fech. NYSE",
-      "obs": "Estimado pelo 4T25 (divulgação em 18/02/2026).",
+      "obs": "Estimado pelo 4T25 (divulgação em 18/02/2026). O MarketScreener lista 24/03/2027 (provisório, não confirmado pela companhia).",
       "short": "4T26",
       "status": "estimado",
       "ticker": "US100018AC46",
@@ -1814,6 +1826,30 @@
       "tipo": "teleconferencia"
     },
     {
+      "data": "2027-02-23",
+      "empresa": "Constellation",
+      "evento": "Resultados 4T26 · calendário financeiro",
+      "grupo": "Bonds",
+      "obs": "Calendário financeiro da companhia (IR) e NewsWeb (https://newsweb.oslobors.no/message/683648). Data ajustada: antes estimada em 22/03 (pelo 4T25).",
+      "short": "4T26",
+      "status": "confirmado",
+      "ticker": "USL1965HAH32",
+      "tipo": "resultado",
+      "fonte": "https://ir.theconstellation.com/investor-services/events-calendar/"
+    },
+    {
+      "data": "2027-02-24",
+      "empresa": "Constellation",
+      "evento": "Webcast de resultados 4T26",
+      "grupo": "Bonds",
+      "obs": "Calendário financeiro da companhia (IR) e NewsWeb (https://newsweb.oslobors.no/message/683648). Data ajustada: antes estimada em 23/03 (pelo 4T25); horário ainda não informado.",
+      "short": "Call 4T26",
+      "status": "confirmado",
+      "ticker": "USL1965HAH32",
+      "tipo": "teleconferencia",
+      "fonte": "https://ir.theconstellation.com/investor-services/events-calendar/"
+    },
+    {
       "data": "2027-02-25",
       "empresa": "Localiza",
       "evento": "Divulgação de resultados 4T26",
@@ -1825,6 +1861,18 @@
       "tipo": "resultado"
     },
     {
+      "data": "2027-02-25",
+      "empresa": "Randoncorp",
+      "evento": "Divulgação resultados 4T26/DFP 2026 · calendário 2027",
+      "grupo": "Ações",
+      "obs": "Calendário anual de eventos corporativos 2027 (atualização do calendário financeiro, dez/2026). Data ajustada: antes estimada em 11/03 (pelo 4T25). A partir de 2027 a companhia reporta em dois segmentos (Bens de Capital e Reposição) (https://acionista.com.br/randoncorp-rapt4-muda-gestao-e-reporte-por-segmentos-em-2027/).",
+      "short": "4T26",
+      "status": "confirmado",
+      "ticker": "RAPT4",
+      "tipo": "resultado",
+      "fonte": "https://www.webull.com/news/16053659405419520"
+    },
+    {
       "data": "2027-02-26",
       "empresa": "Localiza",
       "evento": "Webinar de resultados 4T26",
@@ -1834,6 +1882,18 @@
       "status": "estimado",
       "ticker": "RENT3",
       "tipo": "teleconferencia"
+    },
+    {
+      "data": "2027-02-26",
+      "empresa": "Randoncorp",
+      "evento": "Videoconferência de resultados 4T26 · calendário 2027",
+      "grupo": "Ações",
+      "obs": "Calendário anual de eventos corporativos 2027 (atualização do calendário financeiro, dez/2026). Data ajustada: antes estimada em 12/03 (pelo 4T25); horário não informado.",
+      "short": "Call 4T26",
+      "status": "confirmado",
+      "ticker": "RAPT4",
+      "tipo": "teleconferencia",
+      "fonte": "https://www.webull.com/news/16053659405419520"
     },
     {
       "data": "2027-03-01",
@@ -1852,7 +1912,7 @@
       "empresa": "Frasle Mobility",
       "evento": "Divulgação resultados 4T26/2026",
       "grupo": "Ações",
-      "obs": "Estimado pelo 4T25 (divulgação em 11/03/2026).",
+      "obs": "Estimado pelo 4T25 (divulgação em 11/03/2026). Calendário 2027 ainda não localizado; a agenda do Investidor10 lista 23/02/2027 para o 4T26, sem confirmação oficial.",
       "short": "4T26",
       "status": "estimado",
       "ticker": "FRAS3",
@@ -1881,28 +1941,6 @@
       "tipo": "resultado"
     },
     {
-      "data": "2027-03-11",
-      "empresa": "Randoncorp",
-      "evento": "Divulgação resultados 4T26/DFP 2026",
-      "grupo": "Ações",
-      "obs": "Estimado pelo 4T25 (divulgação em 12/03/2026).",
-      "short": "4T26",
-      "status": "estimado",
-      "ticker": "RAPT4",
-      "tipo": "resultado"
-    },
-    {
-      "data": "2027-03-12",
-      "empresa": "Randoncorp",
-      "evento": "Videoconferência de resultados 4T26",
-      "grupo": "Ações",
-      "obs": "Estimado pelo 4T25 (videoconferência em 13/03/2026).",
-      "short": "Call 4T26",
-      "status": "estimado",
-      "ticker": "RAPT4",
-      "tipo": "teleconferencia"
-    },
-    {
       "data": "2027-03-18",
       "empresa": "Tupy",
       "evento": "Divulgação resultados 4T26/2026",
@@ -1926,17 +1964,6 @@
     },
     {
       "data": "2027-03-22",
-      "empresa": "Constellation",
-      "evento": "Resultados 4T26/FY26",
-      "grupo": "Bonds",
-      "obs": "Estimado pelo 4T25 (divulgação em 23/03/2026).",
-      "short": "4T26",
-      "status": "estimado",
-      "ticker": "USL1965HAH32",
-      "tipo": "resultado"
-    },
-    {
-      "data": "2027-03-22",
       "empresa": "Movida",
       "evento": "Divulgação de resultados 4T26",
       "grupo": "Ações",
@@ -1945,18 +1972,6 @@
       "status": "estimado",
       "ticker": "MOVI3",
       "tipo": "resultado"
-    },
-    {
-      "data": "2027-03-23",
-      "empresa": "Constellation",
-      "evento": "Teleconferência 4T26",
-      "grupo": "Bonds",
-      "hora": "10:00",
-      "obs": "Estimado pelo 4T25 (teleconferência em 24/03/2026).",
-      "short": "Call 4T26",
-      "status": "estimado",
-      "ticker": "USL1965HAH32",
-      "tipo": "teleconferencia"
     },
     {
       "data": "2027-03-23",
@@ -2036,6 +2051,30 @@
       "tipo": "cupom"
     },
     {
+      "empresa": "Constellation",
+      "grupo": "Bonds",
+      "ticker": "USL1965HAH32",
+      "status": "confirmado",
+      "fonte": "https://ir.theconstellation.com/investor-services/events-calendar/",
+      "data": "2027-04-15",
+      "evento": "Relatório anual 2026",
+      "short": "Relatório anual 2026",
+      "tipo": "outro",
+      "obs": "Calendário financeiro da companhia (IR) e NewsWeb (https://newsweb.oslobors.no/message/683648). Uma versão anterior do calendário (Inderes) indicava 25/02/2027, aparentemente substituída."
+    },
+    {
+      "empresa": "Randoncorp",
+      "grupo": "Ações",
+      "ticker": "RAPT4",
+      "status": "confirmado",
+      "fonte": "https://www.webull.com/news/16053659405419520",
+      "data": "2027-04-15",
+      "evento": "Assembleia Geral Ordinária 2027 · calendário 2027",
+      "short": "Assembleia",
+      "tipo": "assembleia",
+      "obs": "Calendário anual de eventos corporativos 2027 (atualização do calendário financeiro, dez/2026). Proposta da administração e edital até 12/03/2027."
+    },
+    {
       "data": "2027-05-04",
       "empresa": "OHI Group",
       "evento": "Apresentação de resultados 4T26/FY26",
@@ -2046,8 +2085,92 @@
       "status": "estimado",
       "ticker": "US67712MAB54",
       "tipo": "resultado"
+    },
+    {
+      "empresa": "Randoncorp",
+      "grupo": "Ações",
+      "ticker": "RAPT4",
+      "status": "confirmado",
+      "fonte": "https://www.webull.com/news/16053659405419520",
+      "data": "2027-05-06",
+      "evento": "Divulgação resultados 1T27 (ITR) · calendário 2027",
+      "short": "1T27",
+      "tipo": "resultado",
+      "obs": "Calendário anual de eventos corporativos 2027 (atualização do calendário financeiro, dez/2026). Dados pro forma de 2026 por segmento sairão junto com o ITR do 1T27."
+    },
+    {
+      "empresa": "Randoncorp",
+      "grupo": "Ações",
+      "ticker": "RAPT4",
+      "status": "confirmado",
+      "fonte": "https://www.webull.com/news/16053659405419520",
+      "data": "2027-05-07",
+      "evento": "Videoconferência de resultados 1T27 · calendário 2027",
+      "short": "Call 1T27",
+      "tipo": "teleconferencia",
+      "obs": "Calendário anual de eventos corporativos 2027 (atualização do calendário financeiro, dez/2026)."
+    },
+    {
+      "empresa": "Constellation",
+      "grupo": "Bonds",
+      "ticker": "USL1965HAH32",
+      "status": "confirmado",
+      "fonte": "https://ir.theconstellation.com/investor-services/events-calendar/",
+      "data": "2027-05-19",
+      "evento": "Assembleia Geral Ordinária 2027",
+      "short": "AGO/AGE",
+      "tipo": "assembleia",
+      "obs": "Calendário financeiro da companhia (IR) e NewsWeb (https://newsweb.oslobors.no/message/683648). Uma versão anterior do calendário (Inderes) indicava 14/04/2027, aparentemente substituída."
+    },
+    {
+      "empresa": "Randoncorp",
+      "grupo": "Ações",
+      "ticker": "RAPT4",
+      "status": "confirmado",
+      "fonte": "https://www.webull.com/news/16053659405419520",
+      "data": "2027-08-11",
+      "evento": "Divulgação resultados 2T27 (ITR) · calendário 2027",
+      "short": "2T27",
+      "tipo": "resultado",
+      "obs": "Calendário anual de eventos corporativos 2027 (atualização do calendário financeiro, dez/2026)."
+    },
+    {
+      "empresa": "Randoncorp",
+      "grupo": "Ações",
+      "ticker": "RAPT4",
+      "status": "confirmado",
+      "fonte": "https://www.webull.com/news/16053659405419520",
+      "data": "2027-08-12",
+      "evento": "Videoconferência de resultados 2T27 · calendário 2027",
+      "short": "Call 2T27",
+      "tipo": "teleconferencia",
+      "obs": "Calendário anual de eventos corporativos 2027 (atualização do calendário financeiro, dez/2026)."
+    },
+    {
+      "empresa": "Randoncorp",
+      "grupo": "Ações",
+      "ticker": "RAPT4",
+      "status": "confirmado",
+      "fonte": "https://www.webull.com/news/16053659405419520",
+      "data": "2027-11-11",
+      "evento": "Divulgação resultados 3T27 (ITR) · calendário 2027",
+      "short": "3T27",
+      "tipo": "resultado",
+      "obs": "Calendário anual de eventos corporativos 2027 (atualização do calendário financeiro, dez/2026)."
+    },
+    {
+      "empresa": "Randoncorp",
+      "grupo": "Ações",
+      "ticker": "RAPT4",
+      "status": "confirmado",
+      "fonte": "https://www.webull.com/news/16053659405419520",
+      "data": "2027-11-12",
+      "evento": "Videoconferência de resultados 3T27 · calendário 2027",
+      "short": "Call 3T27",
+      "tipo": "teleconferencia",
+      "obs": "Calendário anual de eventos corporativos 2027 (atualização do calendário financeiro, dez/2026)."
     }
   ],
-  "updatedAt": "2026-12-07T22:46:32Z",
-  "updatedLabel": "07/12/2026 19:46"
+  "updatedAt": "2026-12-10T20:28:45Z",
+  "updatedLabel": "10/12/2026 17:28"
 }
