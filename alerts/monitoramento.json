@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-09T23:19:25-03:00",
- "updatedLabel": "09/12/2026 23:19",
+ "updatedAt": "2026-12-09T23:54:35-03:00",
+ "updatedLabel": "09/12/2026 23:54",
  "fenabrave": {
   "url": "https://www.fenabrave.org.br/portal/files/2026_11_02.pdf",
   "periodo": "Novembro/2026",
@@ -3335,23 +3335,14 @@
     "fonte": "relatório mensal Trillia/B3 (mil unidades)"
    }
   },
-  "atualizado": "08/12/2026 20:29",
-  "atualizadoAt": "2026-12-08T20:29:03-03:00",
+  "atualizado": "09/12/2026 23:54",
+  "atualizadoAt": "2026-12-09T23:54:35-03:00",
   "fontes": {
    "sgs": "https://www3.bcb.gov.br/sgspub/",
    "diaria": "https://www.bcb.gov.br/estatisticas/txjuros",
    "b3": "https://www.b3.com.br/pt_br/noticias/"
   },
   "diaria": [
-   {
-    "ini": "2026-05-22",
-    "fim": "2026-05-28",
-    "n": 40,
-    "media_am": 1.91,
-    "mediana_am": 1.79,
-    "media_aa": 25.81,
-    "mediana_aa": 23.76
-   },
    {
     "ini": "2026-05-25",
     "fim": "2026-05-29",
@@ -4458,6 +4449,15 @@
     "mediana_am": 1.81,
     "media_aa": 24.47,
     "mediana_aa": 24.07
+   },
+   {
+    "ini": "2026-11-18",
+    "fim": "2026-11-25",
+    "n": 39,
+    "media_am": 1.84,
+    "mediana_am": 1.81,
+    "media_aa": 24.79,
+    "mediana_aa": 24.04
    }
   ]
  },
