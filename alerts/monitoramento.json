@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-11T02:13:21-03:00",
- "updatedLabel": "11/12/2026 02:13",
+ "updatedAt": "2026-12-11T02:47:34-03:00",
+ "updatedLabel": "11/12/2026 02:47",
  "fenabrave": {
   "url": "https://www.fenabrave.org.br/portal/files/2026_11_02.pdf",
   "periodo": "Novembro/2026",
@@ -286,6 +286,14 @@
  ],
  "eventos": [
   {
+   "id": "95c5ab0bba6b",
+   "at": "2026-12-11T02:47:34-03:00",
+   "label": "11/12 02:47",
+   "fonte": "Crédito auto · B3/Trillia",
+   "titulo": "nov/26: 0 mil veículos financiados (– a/a) — leves 450 mil",
+   "link": "https://www.b3.com.br/pt_br/noticias/"
+  },
+  {
    "id": "bb9138ca6c28",
    "at": "2026-12-11T01:40:57-03:00",
    "label": "11/12 01:40",
@@ -436,14 +444,6 @@
    "fonte": "ANFIR",
    "titulo": "Desempenho do setor - Janeiro a Outubro de 2026 — reboques e semirreboques no mês: 6.019",
    "link": "https://anfir.org.br/ADM/VIEW/ARQUIVO/ESTATISTICA/1795007986-DADOS%20IMPRENSA%20-%20JANEIRO%20A%20OUTUBRO%202026.pdf"
-  },
-  {
-   "id": "c36a4cf6b7c3",
-   "at": "2026-11-13T11:45:53-03:00",
-   "label": "13/11 11:45",
-   "fonte": "Crédito auto · B3/Trillia",
-   "titulo": "out/26: 671 mil veículos financiados (-3,7% a/a) — leves 466 mil · motos 181 mil · pesados 23 mil",
-   "link": "https://www.b3.com.br/pt_br/noticias/"
   },
   {
    "id": "ccf22b13dcb0",
@@ -3333,10 +3333,14 @@
     "motos": 181000,
     "pesados": 23000,
     "fonte": "relatório mensal Trillia/B3 (mil unidades)"
+   },
+   "2026-11": {
+    "leves": 450000,
+    "fonte": "relatório mensal Trillia/B3 (mil unidades)"
    }
   },
-  "atualizado": "09/12/2026 23:54",
-  "atualizadoAt": "2026-12-09T23:54:35-03:00",
+  "atualizado": "11/12/2026 02:47",
+  "atualizadoAt": "2026-12-11T02:47:34-03:00",
   "fontes": {
    "sgs": "https://www3.bcb.gov.br/sgspub/",
    "diaria": "https://www.bcb.gov.br/estatisticas/txjuros",
@@ -4458,6 +4462,15 @@
     "mediana_am": 1.81,
     "media_aa": 24.79,
     "mediana_aa": 24.04
+   },
+   {
+    "ini": "2026-11-19",
+    "fim": "2026-11-26",
+    "n": 39,
+    "media_am": 1.83,
+    "mediana_am": 1.82,
+    "media_aa": 24.67,
+    "mediana_aa": 24.18
    }
   ]
  },
@@ -10785,6 +10798,7 @@
   "f1cd69bb100c": "2026-11-13T11:45:53-03:00",
   "9bfa552dc4bd": "2026-11-13T11:45:53-03:00",
   "bb36f17f4180": "2026-11-27T18:07:47-03:00",
-  "f4c6d9873728": "2026-12-02T17:13:31-03:00"
+  "f4c6d9873728": "2026-12-02T17:13:31-03:00",
+  "95c5ab0bba6b": "2026-12-11T02:47:34-03:00"
  }
 }
