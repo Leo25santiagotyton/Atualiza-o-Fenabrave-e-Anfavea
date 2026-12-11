@@ -2175,10 +2175,14 @@
    "motos": 181000,
    "pesados": 23000,
    "fonte": "relatório mensal Trillia/B3 (mil unidades)"
+  },
+  "2026-11": {
+   "leves": 450000,
+   "fonte": "relatório mensal Trillia/B3 (mil unidades)"
   }
  },
- "atualizado": "09/12/2026 23:54",
- "atualizadoAt": "2026-12-09T23:54:35-03:00",
+ "atualizado": "11/12/2026 02:47",
+ "atualizadoAt": "2026-12-11T02:47:34-03:00",
  "fontes": {
   "sgs": "https://www3.bcb.gov.br/sgspub/",
   "diaria": "https://www.bcb.gov.br/estatisticas/txjuros",
@@ -3300,6 +3304,15 @@
    "mediana_am": 1.81,
    "media_aa": 24.79,
    "mediana_aa": 24.04
+  },
+  {
+   "ini": "2026-11-19",
+   "fim": "2026-11-26",
+   "n": 39,
+   "media_am": 1.83,
+   "mediana_am": 1.82,
+   "media_aa": 24.67,
+   "mediana_aa": 24.18
   }
  ]
 }
