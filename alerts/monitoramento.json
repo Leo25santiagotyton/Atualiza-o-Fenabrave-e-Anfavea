@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-09T23:54:35-03:00",
- "updatedLabel": "09/12/2026 23:54",
+ "updatedAt": "2026-12-10T23:23:14-03:00",
+ "updatedLabel": "10/12/2026 23:23",
  "fenabrave": {
   "url": "https://www.fenabrave.org.br/portal/files/2026_11_02.pdf",
   "periodo": "Novembro/2026",
@@ -286,6 +286,14 @@
  ],
  "eventos": [
   {
+   "id": "bb9138ca6c28",
+   "at": "2026-12-10T07:16:21-03:00",
+   "label": "10/12 07:16",
+   "fonte": "FIPE",
+   "titulo": "Tabela de dezembro/2026 publicada — Na tabela FIPE de dezembro/2026, a cesta de veículos leves caiu (-1,24%) frente a novembro/2026",
+   "link": "https://veiculos.fipe.org.br/"
+  },
+  {
    "id": "44882c80f184",
    "at": "2026-12-09T23:19:22-03:00",
    "label": "09/12 23:19",
@@ -300,14 +308,6 @@
    "fonte": "ANFAVEA",
    "titulo": "Dezembro/2026",
    "link": "https://www.anfavea.com.br/cartas/carta487.pdf"
-  },
-  {
-   "id": "bb9138ca6c28",
-   "at": "2026-12-09T22:45:56-03:00",
-   "label": "09/12 22:45",
-   "fonte": "FIPE",
-   "titulo": "Tabela de dezembro/2026 publicada — Na tabela FIPE de dezembro/2026, a cesta de veículos leves caiu (-1,24%) frente a novembro/2026",
-   "link": "https://veiculos.fipe.org.br/"
   },
   {
    "id": "e3ab5f9bea3c",
@@ -1070,7 +1070,7 @@
    "Moto": 24
   },
   "resumo": "Na tabela FIPE de dezembro/2026, a cesta de veículos leves caiu (-1,24%) frente a novembro/2026. Entre os segmentos, menor queda: Moto (-0,24%); maior queda: SUV (-1,41%). Caminhões: -0,81%. Acumulado em 12 meses (leves): -7,6%.",
-  "gerado_em": "2026-12-09T22:45:56-03:00",
+  "gerado_em": "2026-12-10T07:16:21-03:00",
   "maiores_altas": [
    {
     "nome": "Mercedes-Benz Atego",
