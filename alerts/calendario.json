@@ -1680,11 +1680,35 @@
       "fonte": "https://visnoinvest.com.br/news/16349/tupy-tupy3-cancela-age-e-convoca-nova-para-9-de-dezembro",
       "grupo": "Ações",
       "hora": "10:00",
-      "obs": "Substitui a AGE de 04/12, cancelada a pedido da BNDESPar para votar as alterações do estatuto item a item; às 10h, exclusivamente digital (https://acionista.com.br/tupy-tupy3-remarca-assembleia-e-muda-votacao-da-reforma-do-estatuto/).",
+      "obs": "Substitui a AGE de 04/12, cancelada a pedido da BNDESPar para votar as alterações do estatuto item a item; às 10h, exclusivamente digital (https://acionista.com.br/tupy-tupy3-remarca-assembleia-e-muda-votacao-da-reforma-do-estatuto/). Na AGE, Gueitiro Matsuo Genso foi eleito membro e presidente do conselho (comunicado ao mercado de 09/12; https://visnoinvest.com.br/news/17010/tupy-tupy3-elege-gueitiro-genso-presidente-do-conselho-de-administracao).",
       "short": "Assembleia",
       "status": "realizado",
       "ticker": "TUPY3",
       "tipo": "assembleia"
+    },
+    {
+      "data": "2026-12-10",
+      "empresa": "Constellation",
+      "evento": "Anúncio da fusão Constellation–Foresea (aprovada pelos conselhos)",
+      "fonte": "https://www.worldoil.com/news/2026/12/10/constellation-foresea-to-merge-creating-brazil-focused-offshore-driller-with-4-billion-backlog/",
+      "grupo": "Bonds",
+      "obs": "Fusão all-share sob a lei de Luxemburgo: 2,3140 ações Constellation por ação Foresea (69,7 mi novas ações); acionistas da Constellation com ~56% e da Foresea com ~44%; backlog combinado ~US$ 4,0 bi, 12 sondas, alavancagem líquida pro forma ~1,1x, sem nova dívida. Conclusão esperada no 2S27, sujeita a assembleias e ao CADE (https://www.oedigital.com/news/544948-constellation-foresea-to-combine-in-major-offshore-drilling-merger).",
+      "short": "Anúncio da fusão Const",
+      "status": "realizado",
+      "ticker": "USL1965HAH32",
+      "tipo": "outro"
+    },
+    {
+      "data": "2026-12-10",
+      "empresa": "Foresea Holding",
+      "evento": "Anúncio da fusão Constellation–Foresea (aprovada pelos conselhos)",
+      "fonte": "https://www.worldoil.com/news/2026/12/10/constellation-foresea-to-merge-creating-brazil-focused-offshore-driller-with-4-billion-backlog/",
+      "grupo": "Bonds",
+      "obs": "Fusão all-share sob a lei de Luxemburgo: 2,3140 ações Constellation por ação Foresea (69,7 mi novas ações); acionistas da Constellation com ~56% e da Foresea com ~44%; backlog combinado ~US$ 4,0 bi, 12 sondas, alavancagem líquida pro forma ~1,1x, sem nova dívida. Conclusão esperada no 2S27, sujeita a assembleias e ao CADE (https://www.oedigital.com/news/544948-constellation-foresea-to-combine-in-major-offshore-drilling-merger).",
+      "short": "Anúncio da fusão Const",
+      "status": "realizado",
+      "ticker": "US262051AA36",
+      "tipo": "outro"
     },
     {
       "data": "2026-12-15",
@@ -2171,6 +2195,6 @@
       "tipo": "teleconferencia"
     }
   ],
-  "updatedAt": "2026-12-10T22:46:18Z",
-  "updatedLabel": "10/12/2026 19:46"
+  "updatedAt": "2026-12-14T22:45:00Z",
+  "updatedLabel": "14/12/2026 19:45"
 }
