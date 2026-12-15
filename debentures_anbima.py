@@ -3,7 +3,7 @@ Debêntures no mercado secundário (ANBIMA)
 -----------------------------------------
 Baixa o arquivo diário de taxas indicativas de debêntures da ANBIMA, filtra os
 papéis dos emissores acompanhados (Simpar, JSL, Movida, Vamos, Automob,
-Localiza, Randoncorp, Frasle, Armac, Priner, Tupy, Mills, Voke, Vrental) e mantém o histórico dia a dia em
+Localiza, Randoncorp, Frasle, Armac, Priner, Tupy, Mills, Iochpe-Maxion, Voke, Vrental) e mantém o histórico dia a dia em
 alerts/debentures.json, que alimenta a aba "Crédito" do painel.
 
 Na primeira execução, busca também os últimos ~2 meses para já ter histórico.
@@ -54,6 +54,7 @@ ISSUERS = [
     (r"\bPRINER\b", "PRNR3", "Priner"),
     (r"\bTUPY\b", "TUPY3", "Tupy"),
     (r"\bMILLS\b", "MILS3", "Mills"),
+    (r"\bIOCHPE\b", "MYPK3", "Iochpe-Maxion"),
     # sem ação listada: o "ticker" é só a chave do grupo (histórico em alerts/historico/<chave>.json)
     (r"\bVOKE\b", "VOKE", "Voke"),
     (r"\bVRENTAL\b", "VRENTAL", "Vrental"),
@@ -890,9 +891,13 @@ def main():
     print(f"[INFO] SND: {len(regs)} emissões registradas; {n_new} papéis dos emissores sem ANBIMA/negócio adicionados.")
 
     # nova emissão: papel dos emissores que não estava na lista conhecida
-    ours = sorted({rg["code"] for rg in regs if group_of({"name": rg["issuer"]})[0]})
+    tk = {rg["code"]: group_of({"name": rg["issuer"]})[0] for rg in regs}
+    ours = sorted(c for c, t in tk.items() if t)
     known = set(db.get("knownCodes", []))
-    fresh = [c for c in ours if c not in known] if known else []  # 1ª execução só grava a base
+    # emissor recém-incluído na lista: os papéis dele entram na base sem virar "nova emissão"
+    known_iss = set(db.get("knownIssuers") or {db["papers"][c].get("ticker") for c in known if c in db["papers"]})
+    fresh = [c for c in ours if c not in known and tk[c] in known_iss] if known else []  # 1ª execução só grava a base
+    db["knownIssuers"] = sorted(t for t in known_iss | {tk[c] for c in ours} if t)
     today_iso = datetime.now(BRT).date().isoformat()
     if fresh:
         for c in fresh:
