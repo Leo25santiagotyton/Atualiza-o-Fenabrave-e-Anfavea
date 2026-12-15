@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-15T05:42:52-03:00",
- "updatedLabel": "15/12/2026 05:42",
+ "updatedAt": "2026-12-15T06:25:23-03:00",
+ "updatedLabel": "15/12/2026 06:25",
  "fenabrave": {
   "url": "https://www.fenabrave.org.br/portal/files/2026_11_02.pdf",
   "periodo": "Novembro/2026",
@@ -285,6 +285,14 @@
   }
  ],
  "eventos": [
+  {
+   "id": "b64ba0d8c36c",
+   "at": "2026-12-15T06:25:22-03:00",
+   "label": "15/12 06:25",
+   "fonte": "ACT Research · pedidos (EUA)",
+   "titulo": "Classe 8 Nov/2026 preliminar: 57.100 pedidos (+192% a/a)",
+   "link": "https://www.fleetequipmentmag.com/act-commercial-vehicle-outlook-class-8-trailers/"
+  },
   {
    "id": "bb9138ca6c28",
    "at": "2026-12-11T08:30:19-03:00",
@@ -596,22 +604,15 @@
    "fonte": "FENABRAVE",
    "titulo": "Emplacamentos de Setembro/2026 — tabela por segmento",
    "link": "https://www.fenabrave.org.br/portal/files/2026_09_02.pdf"
-  },
-  {
-   "id": "b11d567e41fa",
-   "at": "2026-10-07T09:34:19-03:00",
-   "label": "07/10 09:34",
-   "fonte": "ANFAVEA",
-   "titulo": "Carta 484 — resultados de Agosto/2026",
-   "link": "https://www.anfavea.com.br/cartas/carta484.pdf"
   }
  ],
  "act": {
   "fonte": "ACT Research (notícias de pedidos mensais; planilha ACT_Research_August.xlsx como base)",
-  "atualizado": "14/12/2026",
+  "atualizado": "15/12/2026",
   "preliminar": {
    "Classe 8": [
-    "2026-10"
+    "2026-10",
+    "2026-11"
    ],
    "Classes 5-7": [
     "2026-09",
@@ -644,7 +645,8 @@
      22562,
      16951,
      18700,
-     13500
+     13500,
+     57100
     ]
    },
    "Classes 5-7": {
