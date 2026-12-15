@@ -1,9 +1,10 @@
 {
  "fonte": "ACT Research (notícias de pedidos mensais; planilha ACT_Research_August.xlsx como base)",
- "atualizado": "14/12/2026",
+ "atualizado": "15/12/2026",
  "preliminar": {
   "Classe 8": [
-   "2026-10"
+   "2026-10",
+   "2026-11"
   ],
   "Classes 5-7": [
    "2026-09",
@@ -36,7 +37,8 @@
     22562,
     16951,
     18700,
-    13500
+    13500,
+    57100
    ]
   },
   "Classes 5-7": {
