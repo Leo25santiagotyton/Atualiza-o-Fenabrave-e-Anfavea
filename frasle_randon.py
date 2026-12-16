@@ -407,22 +407,22 @@ def cambio(s):
         out["usd"] = {f"{x['data'][6:10]}-{x['data'][3:5]}": round(float(x["valor"]), 4) for x in r.json()}
     except Exception as e:
         log(f"[AVISO] câmbio USD: {e}")
-    try:
-        hoje = datetime.now(BRT)
+    hoje = datetime.now(BRT)
+    acc = {}
+    for ano in range(ANO_INI - 1, hoje.year + 1):
+        fim = min(datetime(ano, 12, 31, tzinfo=BRT), hoje)
         url = ("https://olinda.bcb.gov.br/olinda/service/PTAX/version/v1/odata/CotacaoMoedaPeriodo(moeda=@moeda,dataInicial=@dataInicial,"
-               "dataFinalCotacao=@dataFinalCotacao)?@moeda='MXN'&@dataInicial='01-01-" + str(ANO_INI - 1) + "'&@dataFinalCotacao='"
-               + hoje.strftime("%m-%d-%Y") + "'&$format=json&$select=cotacaoVenda,dataHoraCotacao,tipoBoletim")
-        r = s.get(url, timeout=90)
-        r.raise_for_status()
-        acc = {}
-        for x in r.json().get("value", []):
-            if x.get("tipoBoletim") != "Fechamento":
-                continue
-            acc.setdefault(x["dataHoraCotacao"][:7], []).append(float(x["cotacaoVenda"]))
-        if acc:
-            out["mxn"] = {k: round(sum(v) / len(v), 5) for k, v in sorted(acc.items())}
-    except Exception as e:
-        log(f"[AVISO] câmbio MXN: {e}")
+               f"dataFinalCotacao=@dataFinalCotacao)?@moeda='MXN'&@dataInicial='01-01-{ano}'&@dataFinalCotacao='{fim.strftime('%m-%d-%Y')}'&$format=json")
+        try:
+            r = s.get(url, timeout=90, headers={"Accept": "application/json"})
+            r.raise_for_status()
+            for x in r.json().get("value", []):
+                if x.get("tipoBoletim") == "Fechamento":
+                    acc.setdefault(x["dataHoraCotacao"][:7], []).append(float(x["cotacaoVenda"]))
+        except Exception as e:
+            log(f"[AVISO] câmbio MXN {ano}: {e} · {getattr(getattr(e, 'response', None), 'text', '')[:200]}")
+    if acc:
+        out["mxn"] = {k: round(sum(v) / len(v), 5) for k, v in sorted(acc.items())}
     log(f"[INFO] câmbio: " + ", ".join(f"{k} {len(v)} meses (último {max(v)})" for k, v in out.items()))
     return out or None
 
