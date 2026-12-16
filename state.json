@@ -35,6 +35,14 @@
   },
   "_eventos": [
     {
+      "id": "b2a5afb16fd7",
+      "at": "2026-12-16T02:31:55-03:00",
+      "label": "16/12 02:31",
+      "fonte": "ACT Research · pedidos (EUA)",
+      "titulo": "Class 8 New Truck Orders Climb",
+      "link": "https://www.moderntiredealer.com/commercial-business/news/55425121/class-8-new-truck-orders-climb"
+    },
+    {
       "id": "b64ba0d8c36c",
       "at": "2026-12-15T06:25:22-03:00",
       "label": "15/12 06:25",
@@ -268,8 +276,12 @@
     }
   ],
   "ACT Research - pedidos de caminhões (EUA)": {
-    "hash": "9ecc536a4f8fa2c024015080ba1de89e0b7a50d01abb5b584a904c224a40e055",
+    "hash": "4f1d54c8242c03a9ef379d4ca77738e81611c575808212caea2f078a7ee4eca6",
     "items": [
+      {
+        "text": "Class 8 New Truck Orders Climb",
+        "href": "https://www.moderntiredealer.com/commercial-business/news/55425121/class-8-new-truck-orders-climb"
+      },
       {
         "text": "Class 8 truck orders hit a record as fleets end their wait",
         "href": "https://tlimagazine.com/news/class-8-truck-orders-hit-a-record-as-fleets-end-their-wait/"
@@ -285,10 +297,6 @@
       {
         "text": "ACT Research: Preliminary November Class 8 Orders Surge to Record High on Pent-Up Demand",
         "href": "https://www.monitordaily.com/act-research-preliminary-november-class-8-orders-surge-to-record-high-on-pent-up-demand/"
-      },
-      {
-        "text": "Class 8 truck orders hit all-time high in November, ACT says",
-        "href": "https://www.ttnews.com/articles/class-8-truck-orders-nov-2026"
       }
     ]
   },
