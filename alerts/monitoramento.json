@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-16T17:21:40-03:00",
- "updatedLabel": "16/12/2026 17:21",
+ "updatedAt": "2026-12-16T17:44:58-03:00",
+ "updatedLabel": "16/12/2026 17:44",
  "fenabrave": {
   "url": "https://www.fenabrave.org.br/portal/files/2026_11_02.pdf",
   "periodo": "Novembro/2026",
@@ -262,6 +262,10 @@
    "url": "https://www.actresearch.net/resources/trends-headlines",
    "itens": [
     {
+     "text": "ACT: Record Class 8 orders signal demand outpacing supply",
+     "href": "https://www.thetrucker.com/trucking-news/business/act-record-class-8-orders-signal-demand-outpacing-supply"
+    },
+    {
      "text": "Class 8 New Truck Orders Climb",
      "href": "https://www.moderntiredealer.com/commercial-business/news/55425121/class-8-new-truck-orders-climb"
     },
@@ -276,15 +280,19 @@
     {
      "text": "Class 8 orders surge, approach all-time highs",
      "href": "https://www.truckpartsandservice.com/trucks-trailers/class-7-8/article/16579811/november-class-8-truck-orders-roar-past-50k-units"
-    },
-    {
-     "text": "ACT Research: Preliminary November Class 8 Orders Surge to Record High on Pent-Up Demand",
-     "href": "https://www.monitordaily.com/act-research-preliminary-november-class-8-orders-surge-to-record-high-on-pent-up-demand/"
     }
    ]
   }
  ],
  "eventos": [
+  {
+   "id": "e144a8a63eda",
+   "at": "2026-12-16T17:44:53-03:00",
+   "label": "16/12 17:44",
+   "fonte": "ACT Research · pedidos (EUA)",
+   "titulo": "ACT: Record Class 8 orders signal demand outpacing supply",
+   "link": "https://www.thetrucker.com/trucking-news/business/act-record-class-8-orders-signal-demand-outpacing-supply"
+  },
   {
    "id": "2a7208539931",
    "at": "2026-12-16T17:18:46-03:00",
@@ -596,14 +604,6 @@
    "fonte": "ANFAVEA",
    "titulo": "Coletiva — resultados de Setembro/2026 (Carta ainda não saiu)",
    "link": "https://anfavea.com.br/site/wp-content/uploads/2026/10/Coletiva-de-Imprensa-Outubro.pdf"
-  },
-  {
-   "id": "90de1b70e344",
-   "at": "2026-10-07T10:12:52-03:00",
-   "label": "07/10 10:12",
-   "fonte": "ACT Research · pedidos (EUA)",
-   "titulo": "New order season sputters to take off in September — Trucks, Parts, Service.",
-   "link": "https://www.truckpartsandservice.com/trucks-trailers/class-7-8/article/15836573/september-truck-orders-dip-as-2027-epa-rules-loom"
   }
  ],
  "act": {
