@@ -27,6 +27,7 @@ CAMIN = ROOT / "alerts" / "caminhoes_resumo.json"  # caminhões seminovos Vamos 
 USADOS = ROOT / "alerts" / "usados_fenauto.json"  # mercado de usados e seminovos, press releases da FENAUTO (fenauto_usados.py)
 CHUVA = ROOT / "alerts" / "chuva_priner.json"  # chuva × Priner, visão mensal (chuva_priner.py)
 IMPL = ROOT / "alerts" / "implementos.json"  # implementos rodoviários: ANFIR e Comex Stat de reboques/semirreboques (implementos.py)
+FRAS = ROOT / "alerts" / "frasle_randon.json"  # Frasle e Randoncorp: receita mensal (CVM), ABCR, Comex fricção/freios, reboques EUA (frasle_randon.py)
 ACT = ROOT / "alerts" / "act_pedidos.json"  # pedidos de caminhões nos EUA por classe (planilha da ACT, atualizada à mão)
 BRT = timezone(timedelta(hours=-3))
 MAX_EVENTOS = 40
@@ -82,6 +83,17 @@ def _evento_fipe(f):
     return [{"id": hashlib.sha1(f"FIPE|{f['ref']}".encode()).hexdigest()[:12], "at": at.isoformat(timespec="seconds"),
              "label": at.strftime("%d/%m %H:%M"), "fonte": "FIPE", "titulo": titulo,
              "link": "https://veiculos.fipe.org.br/"}]
+
+
+def _slim_fras(fr):
+    """Painel: sem a lista de protocolos lidos e com o Índice ABCR só desde 2016."""
+    if not fr:
+        return None
+    out = {k: v for k, v in fr.items() if k in ("receita", "abcr", "comex", "reboques_eua", "updatedAt")}
+    out["receita"] = {t: {k: v for k, v in (r or {}).items() if k != "protocolos"} for t, r in (fr.get("receita") or {}).items()}
+    if fr.get("abcr"):
+        out["abcr"] = dict(fr["abcr"], series={k: [p for p in v if p.get("mes", "") >= "2016-01"] for k, v in (fr["abcr"].get("series") or {}).items()})
+    return out
 
 
 def _slim_impl(im):
@@ -192,7 +204,7 @@ def write():
     d.update(updatedAt=now.isoformat(timespec="seconds"), updatedLabel=now.strftime("%d/%m/%Y %H:%M"),
              fenabrave=setor.get("fenabrave"), anfavea=setor.get("anfavea"), fontes=fontes, act=_read(ACT) or None, fipe=_read(FIPE) or None,
              credito=_read(CRED) or None, seminovos=_read(SEMI) or None, caminhoes=_read(CAMIN) or None, usados=_read(USADOS) or None,
-             implementos=_slim_impl(_read(IMPL)))
+             implementos=_slim_impl(_read(IMPL)), frasle=_slim_fras(_read(FRAS)))
     vistos = d.get("_vistos") or {}
     mensais = _eventos_mensais(_read(CRED), _read(CHUVA), vistos, now)
     d["_vistos"] = vistos

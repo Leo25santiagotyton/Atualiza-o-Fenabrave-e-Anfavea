@@ -76,7 +76,7 @@ def _tabela_receita(txt):
     trimestre (1T, 2T...) e Total/Acumulado; linhas por ano. Confere as somas (trimestre e total) antes de aceitar."""
     linhas = [l.strip() for l in txt.splitlines() if l.strip()]
     for i, l in enumerate(linhas):
-        toks = re.findall(r"[A-Za-zçÇ]+\.?|\dT", l)
+        toks = re.findall(r"[A-Za-zçÇ]+\.?|\b\d[T7]\b", l)  # no OCR o "3T" às vezes vira "37"
         if not toks or not re.match(r"jan", toks[0], re.I):
             continue
         cols = []
@@ -84,7 +84,7 @@ def _tabela_receita(txt):
             t3 = t.rstrip(".").lower()[:3]
             if t3 in MESES_PT:
                 cols.append(("m", MESES_PT[t3]))
-            elif re.match(r"\dT", t, re.I):
+            elif re.match(r"\d[T7]$", t, re.I):
                 cols.append(("q", int(t[0])))
             elif t3 in ("tot", "acu"):
                 cols.append(("t", 0))
@@ -93,7 +93,9 @@ def _tabela_receita(txt):
             m = re.match(r"^(20\d\d)\D{0,3}\s+(.*)$", l2)
             if not m:
                 continue
-            nums = [_br(v) for v in re.findall(r"-?\d{1,3}(?:\.\d{3})+,\d|-?\d+,\d", m.group(2))]
+            # números com uma casa decimal; no OCR a vírgula some ("3609" = 360,9) e a soma confere depois
+            nums = [_br(v) if "," in v else int(v) / 10 for v in
+                    re.findall(r"-?\d{1,3}(?:\.\d{3})+,\d|-?\d+,\d|(?<![\d,.%])\d{3,6}(?![\d,.%])", m.group(2))]
             if len(nums) < len(cols):
                 continue
             vals = dict()
