@@ -174,7 +174,7 @@ def receita(s, base):
                     continue
                 tab = _tabela_receita(txt)
                 if DIAG:
-                    log(f"[DIAG] {t} {x.get('Data_Entrega')} {x.get('Assunto')}: {len(tab)} meses · {txt[:600]!r}")
+                    log(f"[DIAG] {t} {x.get('Data_Entrega')} {x.get('Assunto')}: {len(tab)} meses · {txt[:300]!r} … {txt[-1500:]!r}")
                 if not tab:
                     log(f"[AVISO] {t}: tabela de receita não encontrada em '{x.get('Assunto')}'.")
                     continue
