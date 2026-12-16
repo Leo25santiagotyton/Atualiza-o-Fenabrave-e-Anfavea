@@ -39,6 +39,8 @@ EMPRESAS = {"FRAS3": (r"FRAS.?LE", "Frasle Mobility"), "RAPT4": (r"RANDON", "Ran
 MESES_PT = {"jan": 1, "fev": 2, "mar": 3, "abr": 4, "mai": 5, "jun": 6, "jul": 7, "ago": 8, "set": 9, "out": 10, "nov": 11, "dez": 12}
 MESES_EN = {"january": 1, "february": 2, "march": 3, "april": 4, "may": 5, "june": 6, "july": 7, "august": 8,
             "september": 9, "october": 10, "november": 11, "december": 12}
+RAD_HDR = {"Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8",
+           "Upgrade-Insecure-Requests": "1", "Connection": "keep-alive"}
 COMEX_API = "https://api-comexstat.mdic.gov.br"
 COMEX_GRUPOS = {"fric": ("Material de fricção (pastilhas, lonas) · SH 6813", "6813"),
                 "freio": ("Freios e suas partes · SH 8708.30", "870830")}
@@ -113,7 +115,14 @@ def receita(s, base):
                 if prot in lidos:
                     continue
                 try:
-                    pr = s.get(x["Link_Download"], timeout=90)
+                    pr = s.get(x["Link_Download"], timeout=90, headers=RAD_HDR)
+                    if not pr.content.startswith(b"%PDF"):
+                        # o RAD às vezes devolve o PDF em base64 dentro de uma página
+                        mb = re.search(rb"JVBERi0[A-Za-z0-9+/=\s]{200,}", pr.content)
+                        if not mb:
+                            raise RuntimeError(f"resposta não é PDF ({pr.status_code}, {pr.headers.get('content-type')}): {pr.content[:160]!r}")
+                        import base64
+                        pr._content = base64.b64decode(re.sub(rb"\s", b"", mb.group(0)))
                     with pdfplumber.open(io.BytesIO(pr.content)) as pdf:
                         txt = "\n".join((p.extract_text() or "") for p in pdf.pages)
                 except Exception as e:
@@ -245,7 +254,8 @@ def comex():
 # ------------------------------------------------------------------ ACT: reboques nos EUA
 def _mes_ref(texto, titulo, hoje):
     for src in (titulo, texto[:3000]):
-        m = re.search(r"\b(" + "|".join(MESES_EN) + r")\b", src, re.I)
+        ms = list(re.finditer(r"\b(" + "|".join(MESES_EN) + r")\b", src, re.I))
+        m = ms[-1] if ms else None  # o mês citado mais perto do número
         if m:
             mm = MESES_EN[m.group(1).lower()]
             y = hoje.year if mm <= hoje.month + 1 else hoje.year - 1
@@ -281,12 +291,15 @@ def reboques_eua(s, base):
         # recorta o miolo da matéria (a partir da primeira menção a ACT + trailer)
         i = texto.lower().find("trailer", max(0, texto.find(titulo[:40]) if titulo[:40] in texto else 0))
         corpo = texto[max(0, i - 400):i + 3000]
-        mes = _mes_ref(corpo, titulo, hoje)
+        mes = None
         prelim = bool(re.search(r"prelim", titulo + corpo[:600], re.I))
         mo = re.search(r"net (?:trailer )?orders?\D{0,40}?(?:totaled|totalled|of|at|reached|were|came in at|hit)\s+(?:about\s+|nearly\s+|approximately\s+)?([\d,]{4,7})", corpo, re.I) \
             or re.search(r"([\d,]{5,7})\s+(?:units\s+)?(?:in\s+)?net (?:trailer )?orders", corpo, re.I)
         mb = re.search(r"backlog\D{0,40}?(?:reached|to|of|at|totaled|stood at)\s+([\d,]{5,7})", corpo, re.I)
         mr = re.search(r"backlog[- ]to[- ]build[^.]{0,60}?(\d+(?:\.\d)?)\s*months", corpo, re.I)
+        if mo:
+            # mês: o do título; senão, o citado logo antes do número de pedidos (evita pegar outro mês da matéria)
+            mes = _mes_ref("", titulo, hoje) if re.search("|".join(MESES_EN), titulo, re.I) else _mes_ref(corpo[max(0, mo.start() - 250):mo.end()], "", hoje)
         if DIAG:
             log(f"[DIAG] ACT '{titulo}' mês={mes} prelim={prelim} pedidos={mo and mo.group(1)} backlog={mb and mb.group(1)} ratio={mr and mr.group(1)}")
         if not mes or not mo:
