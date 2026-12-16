@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-16T02:53:09-03:00",
- "updatedLabel": "16/12/2026 02:53",
+ "updatedAt": "2026-12-16T09:43:40-03:00",
+ "updatedLabel": "16/12/2026 09:43",
  "fenabrave": {
   "url": "https://www.fenabrave.org.br/portal/files/2026_11_02.pdf",
   "periodo": "Novembro/2026",
@@ -6678,7 +6678,7 @@
   "fipe": null
  },
  "usados": {
-  "updatedAt": "2026-12-16T02:03:28-03:00",
+  "updatedAt": "2026-12-16T09:43:08-03:00",
   "fonte": "FENAUTO (press releases)",
   "meses": [
    {
@@ -10994,7 +10994,7 @@
     }
    ]
   },
-  "gerado_em": "2026-12-16T02:03:31-03:00",
+  "gerado_em": "2026-12-16T09:43:12-03:00",
   "share": {
    "titulo": "Market share em semirreboques · emplacamentos no Brasil",
    "fonte": "Randoncorp, Apresentação Institucional / Videoconferência de Resultados 2T26, slide \"Histórico Market Share\" (p. 45) e \"Market Share Trimestral\" (p. 44)",
@@ -11141,5 +11141,2218 @@
   "bb36f17f4180": "2026-11-27T18:07:47-03:00",
   "f4c6d9873728": "2026-12-02T17:13:31-03:00",
   "95c5ab0bba6b": "2026-12-11T02:47:34-03:00"
+ },
+ "frasle": {
+  "receita": {
+   "FRAS3": {
+    "meses": {
+     "2024-01": 237.8,
+     "2024-02": 310.6,
+     "2024-03": 292.8,
+     "2024-04": 341.8,
+     "2024-05": 328.5,
+     "2024-06": 310.0,
+     "2024-07": 376.3,
+     "2024-08": 365.0,
+     "2024-09": 295.2,
+     "2024-10": 395.7,
+     "2024-11": 371.4,
+     "2025-01": 439.2,
+     "2025-02": 436.2,
+     "2025-03": 456.3,
+     "2025-04": 461.2,
+     "2025-05": 473.1,
+     "2025-06": 425.9,
+     "2025-07": 512.0,
+     "2025-08": 468.5,
+     "2025-09": 433.6,
+     "2025-10": 510.3,
+     "2025-11": 443.0,
+     "2026-01": 360.9,
+     "2026-02": 408.6,
+     "2026-03": 478.7,
+     "2026-04": 454.7,
+     "2026-05": 446.2,
+     "2026-06": 482.9,
+     "2026-07": 482.6,
+     "2026-08": 460.2,
+     "2026-09": 440.7,
+     "2026-10": 448.8
+    },
+    "nome": "Frasle Mobility",
+    "ultimo_comunicado": {
+     "data": "2026-11-23",
+     "assunto": "Comunicado de receita outubro/2026",
+     "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592287&numSequencia=1116993&numVersao=1"
+    },
+    "ultimo": "2026-10"
+   },
+   "RAPT4": {
+    "meses": {
+     "2024-01": 674.4,
+     "2024-02": 922.3,
+     "2024-03": 941.1,
+     "2024-04": 1021.8,
+     "2024-05": 972.0,
+     "2024-06": 990.8,
+     "2024-07": 1057.5,
+     "2024-08": 1100.5,
+     "2024-09": 976.6,
+     "2024-10": 1184.8,
+     "2024-11": 1099.0,
+     "2025-01": 985.2,
+     "2025-02": 1086.5,
+     "2025-03": 1090.9,
+     "2025-04": 1083.8,
+     "2025-05": 1144.8,
+     "2025-06": 1043.5,
+     "2025-07": 1190.2,
+     "2025-08": 1134.2,
+     "2025-09": 1092.1,
+     "2025-10": 1218.4,
+     "2025-11": 1080.0,
+     "2026-01": 919.9,
+     "2026-02": 990.5,
+     "2026-03": 1163.6,
+     "2026-04": 1098.2,
+     "2026-05": 1049.4,
+     "2026-06": 1158.5,
+     "2026-07": 1227.9,
+     "2026-08": 1185.2,
+     "2026-09": 1129.7,
+     "2026-10": 1185.4
+    },
+    "nome": "Randoncorp",
+    "ultimo_comunicado": {
+     "data": "2026-11-23",
+     "assunto": "Divulgação Receita Out/2026",
+     "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592288&numSequencia=1116994&numVersao=1"
+    },
+    "ultimo": "2026-10"
+   }
+  },
+  "abcr": {
+   "fonte": "https://melhoresrodovias.org.br/wp-content/uploads/2026/12/abcr_1126.xlsx",
+   "series": {
+    "(C) Original": [
+     {
+      "mes": "2016-01",
+      "leves": 170.64,
+      "pesados": 133.04,
+      "total": 161.57
+     },
+     {
+      "mes": "2016-02",
+      "leves": 149.61,
+      "pesados": 134.93,
+      "total": 145.55
+     },
+     {
+      "mes": "2016-03",
+      "leves": 151.65,
+      "pesados": 151.26,
+      "total": 150.54
+     },
+     {
+      "mes": "2016-04",
+      "leves": 147.01,
+      "pesados": 145.2,
+      "total": 146.02
+     },
+     {
+      "mes": "2016-05",
+      "leves": 145.94,
+      "pesados": 144.19,
+      "total": 144.83
+     },
+     {
+      "mes": "2016-06",
+      "leves": 136.26,
+      "pesados": 143.8,
+      "total": 137.47
+     },
+     {
+      "mes": "2016-07",
+      "leves": 157.82,
+      "pesados": 145.21,
+      "total": 154.32
+     },
+     {
+      "mes": "2016-08",
+      "leves": 145.72,
+      "pesados": 148.32,
+      "total": 145.67
+     },
+     {
+      "mes": "2016-09",
+      "leves": 144.48,
+      "pesados": 143.27,
+      "total": 143.57
+     },
+     {
+      "mes": "2016-10",
+      "leves": 150.71,
+      "pesados": 141.13,
+      "total": 147.8
+     },
+     {
+      "mes": "2016-11",
+      "leves": 147.35,
+      "pesados": 138.4,
+      "total": 144.6
+     },
+     {
+      "mes": "2016-12",
+      "leves": 173.88,
+      "pesados": 138.12,
+      "total": 165.02
+     },
+     {
+      "mes": "2017-01",
+      "leves": 172.22,
+      "pesados": 129.07,
+      "total": 161.76
+     },
+     {
+      "mes": "2017-02",
+      "leves": 145.06,
+      "pesados": 127.85,
+      "total": 140.39
+     },
+     {
+      "mes": "2017-03",
+      "leves": 151.6,
+      "pesados": 149.6,
+      "total": 150.09
+     },
+     {
+      "mes": "2017-04",
+      "leves": 150.26,
+      "pesados": 132.6,
+      "total": 145.45
+     },
+     {
+      "mes": "2017-05",
+      "leves": 146.75,
+      "pesados": 148.94,
+      "total": 146.58
+     },
+     {
+      "mes": "2017-06",
+      "leves": 144.13,
+      "pesados": 141.37,
+      "total": 142.83
+     },
+     {
+      "mes": "2017-07",
+      "leves": 161.97,
+      "pesados": 148.74,
+      "total": 158.31
+     },
+     {
+      "mes": "2017-08",
+      "leves": 147.5,
+      "pesados": 154.47,
+      "total": 148.5
+     },
+     {
+      "mes": "2017-09",
+      "leves": 153.16,
+      "pesados": 148.14,
+      "total": 151.29
+     },
+     {
+      "mes": "2017-10",
+      "leves": 155.34,
+      "pesados": 152.21,
+      "total": 153.98
+     },
+     {
+      "mes": "2017-11",
+      "leves": 150.17,
+      "pesados": 145.53,
+      "total": 148.45
+     },
+     {
+      "mes": "2017-12",
+      "leves": 177.81,
+      "pesados": 141.15,
+      "total": 168.72
+     },
+     {
+      "mes": "2018-01",
+      "leves": 175.05,
+      "pesados": 137.51,
+      "total": 165.99
+     },
+     {
+      "mes": "2018-02",
+      "leves": 145.32,
+      "pesados": 130.3,
+      "total": 141.19
+     },
+     {
+      "mes": "2018-03",
+      "leves": 155.52,
+      "pesados": 151.26,
+      "total": 153.44
+     },
+     {
+      "mes": "2018-04",
+      "leves": 151.2,
+      "pesados": 146.64,
+      "total": 149.52
+     },
+     {
+      "mes": "2018-05",
+      "leves": 131.21,
+      "pesados": 114.1,
+      "total": 126.49
+     },
+     {
+      "mes": "2018-06",
+      "leves": 133.42,
+      "pesados": 153.1,
+      "total": 137.54
+     },
+     {
+      "mes": "2018-07",
+      "leves": 156.86,
+      "pesados": 153.94,
+      "total": 155.69
+     },
+     {
+      "mes": "2018-08",
+      "leves": 146.93,
+      "pesados": 159.1,
+      "total": 149.18
+     },
+     {
+      "mes": "2018-09",
+      "leves": 151.04,
+      "pesados": 147.71,
+      "total": 149.59
+     },
+     {
+      "mes": "2018-10",
+      "leves": 151.93,
+      "pesados": 156.84,
+      "total": 152.52
+     },
+     {
+      "mes": "2018-11",
+      "leves": 152.8,
+      "pesados": 147.77,
+      "total": 150.98
+     },
+     {
+      "mes": "2018-12",
+      "leves": 178.7,
+      "pesados": 140.88,
+      "total": 169.33
+     },
+     {
+      "mes": "2019-01",
+      "leves": 179.22,
+      "pesados": 143.28,
+      "total": 170.56
+     },
+     {
+      "mes": "2019-02",
+      "leves": 141.91,
+      "pesados": 140.37,
+      "total": 141.11
+     },
+     {
+      "mes": "2019-03",
+      "leves": 157.0,
+      "pesados": 146.09,
+      "total": 153.3
+     },
+     {
+      "mes": "2019-04",
+      "leves": 151.11,
+      "pesados": 148.27,
+      "total": 149.85
+     },
+     {
+      "mes": "2019-05",
+      "leves": 148.24,
+      "pesados": 154.55,
+      "total": 149.05
+     },
+     {
+      "mes": "2019-06",
+      "leves": 144.93,
+      "pesados": 142.78,
+      "total": 143.79
+     },
+     {
+      "mes": "2019-07",
+      "leves": 160.27,
+      "pesados": 159.67,
+      "total": 159.65
+     },
+     {
+      "mes": "2019-08",
+      "leves": 151.33,
+      "pesados": 159.26,
+      "total": 152.54
+     },
+     {
+      "mes": "2019-09",
+      "leves": 155.91,
+      "pesados": 155.13,
+      "total": 155.04
+     },
+     {
+      "mes": "2019-10",
+      "leves": 161.57,
+      "pesados": 165.74,
+      "total": 161.95
+     },
+     {
+      "mes": "2019-11",
+      "leves": 157.87,
+      "pesados": 151.73,
+      "total": 155.76
+     },
+     {
+      "mes": "2019-12",
+      "leves": 180.79,
+      "pesados": 143.1,
+      "total": 171.45
+     },
+     {
+      "mes": "2020-01",
+      "leves": 178.63,
+      "pesados": 144.03,
+      "total": 170.3
+     },
+     {
+      "mes": "2020-02",
+      "leves": 149.77,
+      "pesados": 139.81,
+      "total": 146.92
+     },
+     {
+      "mes": "2020-03",
+      "leves": 116.87,
+      "pesados": 149.66,
+      "total": 123.83
+     },
+     {
+      "mes": "2020-04",
+      "leves": 72.49,
+      "pesados": 115.97,
+      "total": 82.4
+     },
+     {
+      "mes": "2020-05",
+      "leves": 85.79,
+      "pesados": 129.54,
+      "total": 95.67
+     },
+     {
+      "mes": "2020-06",
+      "leves": 101.7,
+      "pesados": 140.12,
+      "total": 110.28
+     },
+     {
+      "mes": "2020-07",
+      "leves": 120.58,
+      "pesados": 158.92,
+      "total": 129.27
+     },
+     {
+      "mes": "2020-08",
+      "leves": 128.01,
+      "pesados": 158.29,
+      "total": 134.63
+     },
+     {
+      "mes": "2020-09",
+      "leves": 141.16,
+      "pesados": 162.37,
+      "total": 145.61
+     },
+     {
+      "mes": "2020-10",
+      "leves": 153.56,
+      "pesados": 166.63,
+      "total": 156.09
+     },
+     {
+      "mes": "2020-11",
+      "leves": 145.98,
+      "pesados": 158.61,
+      "total": 148.42
+     },
+     {
+      "mes": "2020-12",
+      "leves": 164.86,
+      "pesados": 155.09,
+      "total": 162.35
+     },
+     {
+      "mes": "2021-01",
+      "leves": 157.42,
+      "pesados": 147.31,
+      "total": 155.08
+     },
+     {
+      "mes": "2021-02",
+      "leves": 133.71,
+      "pesados": 147.42,
+      "total": 136.68
+     },
+     {
+      "mes": "2021-03",
+      "leves": 115.81,
+      "pesados": 166.67,
+      "total": 127.11
+     },
+     {
+      "mes": "2021-04",
+      "leves": 114.82,
+      "pesados": 153.41,
+      "total": 123.34
+     },
+     {
+      "mes": "2021-05",
+      "leves": 132.94,
+      "pesados": 162.19,
+      "total": 139.17
+     },
+     {
+      "mes": "2021-06",
+      "leves": 129.96,
+      "pesados": 157.64,
+      "total": 135.89
+     },
+     {
+      "mes": "2021-07",
+      "leves": 148.67,
+      "pesados": 166.74,
+      "total": 152.5
+     },
+     {
+      "mes": "2021-08",
+      "leves": 142.42,
+      "pesados": 167.29,
+      "total": 147.69
+     },
+     {
+      "mes": "2021-09",
+      "leves": 145.5,
+      "pesados": 161.98,
+      "total": 148.8
+     },
+     {
+      "mes": "2021-10",
+      "leves": 150.53,
+      "pesados": 163.25,
+      "total": 152.99
+     },
+     {
+      "mes": "2021-11",
+      "leves": 149.18,
+      "pesados": 159.05,
+      "total": 150.94
+     },
+     {
+      "mes": "2021-12",
+      "leves": 173.66,
+      "pesados": 157.96,
+      "total": 169.7
+     },
+     {
+      "mes": "2022-01",
+      "leves": 156.86,
+      "pesados": 148.12,
+      "total": 154.85
+     },
+     {
+      "mes": "2022-02",
+      "leves": 138.82,
+      "pesados": 149.17,
+      "total": 140.96
+     },
+     {
+      "mes": "2022-03",
+      "leves": 152.12,
+      "pesados": 170.3,
+      "total": 155.36
+     },
+     {
+      "mes": "2022-04",
+      "leves": 149.68,
+      "pesados": 157.53,
+      "total": 150.78
+     },
+     {
+      "mes": "2022-05",
+      "leves": 144.4,
+      "pesados": 170.06,
+      "total": 149.72
+     },
+     {
+      "mes": "2022-06",
+      "leves": 137.34,
+      "pesados": 162.26,
+      "total": 142.59
+     },
+     {
+      "mes": "2022-07",
+      "leves": 162.97,
+      "pesados": 169.17,
+      "total": 163.95
+     },
+     {
+      "mes": "2022-08",
+      "leves": 151.0,
+      "pesados": 173.31,
+      "total": 155.63
+     },
+     {
+      "mes": "2022-09",
+      "leves": 151.01,
+      "pesados": 166.28,
+      "total": 154.0
+     },
+     {
+      "mes": "2022-10",
+      "leves": 157.2,
+      "pesados": 164.68,
+      "total": 158.39
+     },
+     {
+      "mes": "2022-11",
+      "leves": 149.58,
+      "pesados": 160.28,
+      "total": 151.54
+     },
+     {
+      "mes": "2022-12",
+      "leves": 177.11,
+      "pesados": 155.55,
+      "total": 171.71
+     },
+     {
+      "mes": "2023-01",
+      "leves": 180.92,
+      "pesados": 151.62,
+      "total": 173.89
+     },
+     {
+      "mes": "2023-02",
+      "leves": 148.81,
+      "pesados": 145.23,
+      "total": 147.54
+     },
+     {
+      "mes": "2023-03",
+      "leves": 160.17,
+      "pesados": 175.78,
+      "total": 162.73
+     },
+     {
+      "mes": "2023-04",
+      "leves": 158.04,
+      "pesados": 154.59,
+      "total": 156.44
+     },
+     {
+      "mes": "2023-05",
+      "leves": 154.76,
+      "pesados": 174.08,
+      "total": 158.54
+     },
+     {
+      "mes": "2023-06",
+      "leves": 151.07,
+      "pesados": 165.65,
+      "total": 153.84
+     },
+     {
+      "mes": "2023-07",
+      "leves": 170.28,
+      "pesados": 173.37,
+      "total": 170.51
+     },
+     {
+      "mes": "2023-08",
+      "leves": 157.68,
+      "pesados": 181.14,
+      "total": 162.55
+     },
+     {
+      "mes": "2023-09",
+      "leves": 163.35,
+      "pesados": 171.63,
+      "total": 164.61
+     },
+     {
+      "mes": "2023-10",
+      "leves": 161.86,
+      "pesados": 177.21,
+      "total": 164.91
+     },
+     {
+      "mes": "2023-11",
+      "leves": 161.42,
+      "pesados": 172.19,
+      "total": 163.35
+     },
+     {
+      "mes": "2023-12",
+      "leves": 189.65,
+      "pesados": 162.91,
+      "total": 182.98
+     },
+     {
+      "mes": "2024-01",
+      "leves": 184.82,
+      "pesados": 161.7,
+      "total": 179.31
+     },
+     {
+      "mes": "2024-02",
+      "leves": 157.22,
+      "pesados": 160.03,
+      "total": 157.48
+     },
+     {
+      "mes": "2024-03",
+      "leves": 166.79,
+      "pesados": 171.07,
+      "total": 166.6
+     },
+     {
+      "mes": "2024-04",
+      "leves": 157.4,
+      "pesados": 176.07,
+      "total": 161.02
+     },
+     {
+      "mes": "2024-05",
+      "leves": 159.94,
+      "pesados": 174.71,
+      "total": 162.62
+     },
+     {
+      "mes": "2024-06",
+      "leves": 157.05,
+      "pesados": 174.33,
+      "total": 160.43
+     },
+     {
+      "mes": "2024-07",
+      "leves": 175.99,
+      "pesados": 187.49,
+      "total": 178.18
+     },
+     {
+      "mes": "2024-08",
+      "leves": 164.43,
+      "pesados": 186.6,
+      "total": 168.96
+     },
+     {
+      "mes": "2024-09",
+      "leves": 164.7,
+      "pesados": 180.61,
+      "total": 167.78
+     },
+     {
+      "mes": "2024-10",
+      "leves": 166.6,
+      "pesados": 190.64,
+      "total": 171.7
+     },
+     {
+      "mes": "2024-11",
+      "leves": 168.52,
+      "pesados": 172.8,
+      "total": 168.87
+     },
+     {
+      "mes": "2024-12",
+      "leves": 190.8,
+      "pesados": 161.75,
+      "total": 183.56
+     },
+     {
+      "mes": "2025-01",
+      "leves": 189.49,
+      "pesados": 165.99,
+      "total": 183.89
+     },
+     {
+      "mes": "2025-02",
+      "leves": 157.61,
+      "pesados": 165.49,
+      "total": 159.1
+     },
+     {
+      "mes": "2025-03",
+      "leves": 170.41,
+      "pesados": 176.1,
+      "total": 170.53
+     },
+     {
+      "mes": "2025-04",
+      "leves": 166.76,
+      "pesados": 174.92,
+      "total": 167.85
+     },
+     {
+      "mes": "2025-05",
+      "leves": 164.37,
+      "pesados": 183.87,
+      "total": 168.14
+     },
+     {
+      "mes": "2025-06",
+      "leves": 158.98,
+      "pesados": 174.19,
+      "total": 161.86
+     },
+     {
+      "mes": "2025-07",
+      "leves": 177.31,
+      "pesados": 192.26,
+      "total": 180.31
+     },
+     {
+      "mes": "2025-08",
+      "leves": 170.16,
+      "pesados": 185.72,
+      "total": 173.1
+     },
+     {
+      "mes": "2025-09",
+      "leves": 167.52,
+      "pesados": 187.96,
+      "total": 171.67
+     },
+     {
+      "mes": "2025-10",
+      "leves": 174.05,
+      "pesados": 194.37,
+      "total": 178.23
+     },
+     {
+      "mes": "2025-11",
+      "leves": 172.05,
+      "pesados": 177.41,
+      "total": 172.64
+     },
+     {
+      "mes": "2025-12",
+      "leves": 197.23,
+      "pesados": 168.73,
+      "total": 190.12
+     },
+     {
+      "mes": "2026-01",
+      "leves": 192.88,
+      "pesados": 166.77,
+      "total": 186.65
+     },
+     {
+      "mes": "2026-02",
+      "leves": 161.77,
+      "pesados": 162.61,
+      "total": 161.54
+     },
+     {
+      "mes": "2026-03",
+      "leves": 169.94,
+      "pesados": 189.36,
+      "total": 173.34
+     },
+     {
+      "mes": "2026-04",
+      "leves": 171.9,
+      "pesados": 181.36,
+      "total": 173.27
+     },
+     {
+      "mes": "2026-05",
+      "leves": 168.29,
+      "pesados": 186.56,
+      "total": 171.75
+     },
+     {
+      "mes": "2026-06",
+      "leves": 159.24,
+      "pesados": 180.33,
+      "total": 163.5
+     },
+     {
+      "mes": "2026-07",
+      "leves": 179.18,
+      "pesados": 192.0,
+      "total": 181.67
+     },
+     {
+      "mes": "2026-08",
+      "leves": 175.21,
+      "pesados": 189.23,
+      "total": 177.76
+     },
+     {
+      "mes": "2026-09",
+      "leves": 168.63,
+      "pesados": 185.83,
+      "total": 172.0
+     },
+     {
+      "mes": "2026-10",
+      "leves": 178.51,
+      "pesados": 192.49,
+      "total": 181.16
+     },
+     {
+      "mes": "2026-11",
+      "leves": 173.87,
+      "pesados": 180.23,
+      "total": 174.69
+     }
+    ],
+    "(D) Dessazonalizado": [
+     {
+      "mes": "2016-01",
+      "leves": 150.6,
+      "pesados": 146.52,
+      "total": 148.9
+     },
+     {
+      "mes": "2016-02",
+      "leves": 155.4,
+      "pesados": 147.56,
+      "total": 152.14
+     },
+     {
+      "mes": "2016-03",
+      "leves": 152.56,
+      "pesados": 146.02,
+      "total": 150.59
+     },
+     {
+      "mes": "2016-04",
+      "leves": 153.04,
+      "pesados": 145.76,
+      "total": 150.31
+     },
+     {
+      "mes": "2016-05",
+      "leves": 154.17,
+      "pesados": 140.56,
+      "total": 150.34
+     },
+     {
+      "mes": "2016-06",
+      "leves": 149.07,
+      "pesados": 144.2,
+      "total": 147.79
+     },
+     {
+      "mes": "2016-07",
+      "leves": 151.83,
+      "pesados": 142.12,
+      "total": 149.83
+     },
+     {
+      "mes": "2016-08",
+      "leves": 150.83,
+      "pesados": 138.55,
+      "total": 147.97
+     },
+     {
+      "mes": "2016-09",
+      "leves": 149.22,
+      "pesados": 138.36,
+      "total": 145.65
+     },
+     {
+      "mes": "2016-10",
+      "leves": 149.65,
+      "pesados": 134.0,
+      "total": 145.92
+     },
+     {
+      "mes": "2016-11",
+      "leves": 150.14,
+      "pesados": 137.94,
+      "total": 146.88
+     },
+     {
+      "mes": "2016-12",
+      "leves": 151.32,
+      "pesados": 144.7,
+      "total": 148.13
+     },
+     {
+      "mes": "2017-01",
+      "leves": 153.47,
+      "pesados": 140.71,
+      "total": 149.52
+     },
+     {
+      "mes": "2017-02",
+      "leves": 154.22,
+      "pesados": 143.29,
+      "total": 150.43
+     },
+     {
+      "mes": "2017-03",
+      "leves": 155.79,
+      "pesados": 141.11,
+      "total": 151.07
+     },
+     {
+      "mes": "2017-04",
+      "leves": 152.4,
+      "pesados": 138.47,
+      "total": 148.54
+     },
+     {
+      "mes": "2017-05",
+      "leves": 154.87,
+      "pesados": 142.89,
+      "total": 151.76
+     },
+     {
+      "mes": "2017-06",
+      "leves": 157.0,
+      "pesados": 142.76,
+      "total": 153.04
+     },
+     {
+      "mes": "2017-07",
+      "leves": 155.91,
+      "pesados": 144.28,
+      "total": 153.63
+     },
+     {
+      "mes": "2017-08",
+      "leves": 153.89,
+      "pesados": 143.88,
+      "total": 151.1
+     },
+     {
+      "mes": "2017-09",
+      "leves": 155.99,
+      "pesados": 145.41,
+      "total": 153.07
+     },
+     {
+      "mes": "2017-10",
+      "leves": 155.23,
+      "pesados": 144.48,
+      "total": 152.75
+     },
+     {
+      "mes": "2017-11",
+      "leves": 153.2,
+      "pesados": 144.41,
+      "total": 150.3
+     },
+     {
+      "mes": "2017-12",
+      "leves": 154.82,
+      "pesados": 150.76,
+      "total": 152.12
+     },
+     {
+      "mes": "2018-01",
+      "leves": 155.5,
+      "pesados": 146.43,
+      "total": 152.83
+     },
+     {
+      "mes": "2018-02",
+      "leves": 154.93,
+      "pesados": 145.78,
+      "total": 151.87
+     },
+     {
+      "mes": "2018-03",
+      "leves": 154.71,
+      "pesados": 148.12,
+      "total": 152.36
+     },
+     {
+      "mes": "2018-04",
+      "leves": 158.6,
+      "pesados": 147.56,
+      "total": 154.81
+     },
+     {
+      "mes": "2018-05",
+      "leves": 140.25,
+      "pesados": 107.15,
+      "total": 131.95
+     },
+     {
+      "mes": "2018-06",
+      "leves": 144.87,
+      "pesados": 156.7,
+      "total": 147.75
+     },
+     {
+      "mes": "2018-07",
+      "leves": 152.16,
+      "pesados": 147.49,
+      "total": 151.15
+     },
+     {
+      "mes": "2018-08",
+      "leves": 152.76,
+      "pesados": 148.95,
+      "total": 150.92
+     },
+     {
+      "mes": "2018-09",
+      "leves": 153.64,
+      "pesados": 146.53,
+      "total": 151.7
+     },
+     {
+      "mes": "2018-10",
+      "leves": 151.01,
+      "pesados": 147.27,
+      "total": 150.82
+     },
+     {
+      "mes": "2018-11",
+      "leves": 155.86,
+      "pesados": 147.61,
+      "total": 152.44
+     },
+     {
+      "mes": "2018-12",
+      "leves": 156.21,
+      "pesados": 150.06,
+      "total": 153.4
+     },
+     {
+      "mes": "2019-01",
+      "leves": 160.12,
+      "pesados": 151.18,
+      "total": 157.2
+     },
+     {
+      "mes": "2019-02",
+      "leves": 156.01,
+      "pesados": 149.47,
+      "total": 152.51
+     },
+     {
+      "mes": "2019-03",
+      "leves": 155.98,
+      "pesados": 148.62,
+      "total": 154.19
+     },
+     {
+      "mes": "2019-04",
+      "leves": 154.69,
+      "pesados": 151.1,
+      "total": 153.55
+     },
+     {
+      "mes": "2019-05",
+      "leves": 156.55,
+      "pesados": 147.96,
+      "total": 153.78
+     },
+     {
+      "mes": "2019-06",
+      "leves": 156.8,
+      "pesados": 147.96,
+      "total": 154.77
+     },
+     {
+      "mes": "2019-07",
+      "leves": 155.0,
+      "pesados": 150.24,
+      "total": 154.3
+     },
+     {
+      "mes": "2019-08",
+      "leves": 156.96,
+      "pesados": 150.42,
+      "total": 154.22
+     },
+     {
+      "mes": "2019-09",
+      "leves": 158.71,
+      "pesados": 152.79,
+      "total": 157.04
+     },
+     {
+      "mes": "2019-10",
+      "leves": 161.17,
+      "pesados": 155.7,
+      "total": 160.24
+     },
+     {
+      "mes": "2019-11",
+      "leves": 159.68,
+      "pesados": 153.75,
+      "total": 156.8
+     },
+     {
+      "mes": "2019-12",
+      "leves": 159.84,
+      "pesados": 151.07,
+      "total": 156.4
+     },
+     {
+      "mes": "2020-01",
+      "leves": 158.41,
+      "pesados": 152.5,
+      "total": 155.96
+     },
+     {
+      "mes": "2020-02",
+      "leves": 156.86,
+      "pesados": 153.99,
+      "total": 155.99
+     },
+     {
+      "mes": "2020-03",
+      "leves": 120.89,
+      "pesados": 143.71,
+      "total": 124.85
+     },
+     {
+      "mes": "2020-04",
+      "leves": 75.82,
+      "pesados": 117.88,
+      "total": 86.21
+     },
+     {
+      "mes": "2020-05",
+      "leves": 93.68,
+      "pesados": 127.12,
+      "total": 101.01
+     },
+     {
+      "mes": "2020-06",
+      "leves": 114.36,
+      "pesados": 142.02,
+      "total": 121.36
+     },
+     {
+      "mes": "2020-07",
+      "leves": 114.94,
+      "pesados": 148.78,
+      "total": 122.91
+     },
+     {
+      "mes": "2020-08",
+      "leves": 133.35,
+      "pesados": 151.54,
+      "total": 136.53
+     },
+     {
+      "mes": "2020-09",
+      "leves": 143.95,
+      "pesados": 157.63,
+      "total": 147.48
+     },
+     {
+      "mes": "2020-10",
+      "leves": 152.08,
+      "pesados": 158.95,
+      "total": 153.68
+     },
+     {
+      "mes": "2020-11",
+      "leves": 148.78,
+      "pesados": 161.01,
+      "total": 149.89
+     },
+     {
+      "mes": "2020-12",
+      "leves": 143.98,
+      "pesados": 159.69,
+      "total": 147.16
+     },
+     {
+      "mes": "2021-01",
+      "leves": 136.75,
+      "pesados": 160.73,
+      "total": 141.38
+     },
+     {
+      "mes": "2021-02",
+      "leves": 144.84,
+      "pesados": 163.8,
+      "total": 149.16
+     },
+     {
+      "mes": "2021-03",
+      "leves": 116.16,
+      "pesados": 160.48,
+      "total": 126.46
+     },
+     {
+      "mes": "2021-04",
+      "leves": 121.17,
+      "pesados": 154.15,
+      "total": 128.34
+     },
+     {
+      "mes": "2021-05",
+      "leves": 141.14,
+      "pesados": 158.82,
+      "total": 144.88
+     },
+     {
+      "mes": "2021-06",
+      "leves": 142.15,
+      "pesados": 158.91,
+      "total": 146.71
+     },
+     {
+      "mes": "2021-07",
+      "leves": 142.56,
+      "pesados": 157.93,
+      "total": 145.9
+     },
+     {
+      "mes": "2021-08",
+      "leves": 148.68,
+      "pesados": 159.05,
+      "total": 149.63
+     },
+     {
+      "mes": "2021-09",
+      "leves": 148.18,
+      "pesados": 156.39,
+      "total": 150.26
+     },
+     {
+      "mes": "2021-10",
+      "leves": 149.17,
+      "pesados": 158.56,
+      "total": 150.83
+     },
+     {
+      "mes": "2021-11",
+      "leves": 152.47,
+      "pesados": 159.53,
+      "total": 152.58
+     },
+     {
+      "mes": "2021-12",
+      "leves": 151.79,
+      "pesados": 163.16,
+      "total": 154.02
+     },
+     {
+      "mes": "2022-01",
+      "leves": 136.71,
+      "pesados": 161.47,
+      "total": 141.71
+     },
+     {
+      "mes": "2022-02",
+      "leves": 150.87,
+      "pesados": 164.32,
+      "total": 153.53
+     },
+     {
+      "mes": "2022-03",
+      "leves": 154.67,
+      "pesados": 162.2,
+      "total": 156.42
+     },
+     {
+      "mes": "2022-04",
+      "leves": 152.53,
+      "pesados": 162.95,
+      "total": 154.38
+     },
+     {
+      "mes": "2022-05",
+      "leves": 153.61,
+      "pesados": 165.11,
+      "total": 155.86
+     },
+     {
+      "mes": "2022-06",
+      "leves": 149.23,
+      "pesados": 162.5,
+      "total": 152.77
+     },
+     {
+      "mes": "2022-07",
+      "leves": 156.29,
+      "pesados": 163.18,
+      "total": 157.18
+     },
+     {
+      "mes": "2022-08",
+      "leves": 156.25,
+      "pesados": 162.5,
+      "total": 156.86
+     },
+     {
+      "mes": "2022-09",
+      "leves": 154.01,
+      "pesados": 161.42,
+      "total": 155.27
+     },
+     {
+      "mes": "2022-10",
+      "leves": 156.76,
+      "pesados": 159.12,
+      "total": 156.55
+     },
+     {
+      "mes": "2022-11",
+      "leves": 152.45,
+      "pesados": 160.67,
+      "total": 153.2
+     },
+     {
+      "mes": "2022-12",
+      "leves": 154.8,
+      "pesados": 162.41,
+      "total": 156.39
+     },
+     {
+      "mes": "2023-01",
+      "leves": 162.16,
+      "pesados": 164.36,
+      "total": 161.49
+     },
+     {
+      "mes": "2023-02",
+      "leves": 159.87,
+      "pesados": 162.42,
+      "total": 160.16
+     },
+     {
+      "mes": "2023-03",
+      "leves": 162.85,
+      "pesados": 166.41,
+      "total": 162.1
+     },
+     {
+      "mes": "2023-04",
+      "leves": 161.57,
+      "pesados": 161.64,
+      "total": 161.76
+     },
+     {
+      "mes": "2023-05",
+      "leves": 163.04,
+      "pesados": 166.37,
+      "total": 163.97
+     },
+     {
+      "mes": "2023-06",
+      "leves": 163.15,
+      "pesados": 166.58,
+      "total": 163.77
+     },
+     {
+      "mes": "2023-07",
+      "leves": 163.57,
+      "pesados": 166.76,
+      "total": 163.69
+     },
+     {
+      "mes": "2023-08",
+      "leves": 163.02,
+      "pesados": 169.34,
+      "total": 163.67
+     },
+     {
+      "mes": "2023-09",
+      "leves": 165.85,
+      "pesados": 168.74,
+      "total": 166.08
+     },
+     {
+      "mes": "2023-10",
+      "leves": 162.91,
+      "pesados": 169.82,
+      "total": 163.35
+     },
+     {
+      "mes": "2023-11",
+      "leves": 164.11,
+      "pesados": 171.98,
+      "total": 164.76
+     },
+     {
+      "mes": "2023-12",
+      "leves": 166.78,
+      "pesados": 173.11,
+      "total": 168.01
+     },
+     {
+      "mes": "2024-01",
+      "leves": 165.55,
+      "pesados": 172.44,
+      "total": 166.7
+     },
+     {
+      "mes": "2024-02",
+      "leves": 165.59,
+      "pesados": 173.71,
+      "total": 167.03
+     },
+     {
+      "mes": "2024-03",
+      "leves": 164.85,
+      "pesados": 169.9,
+      "total": 165.64
+     },
+     {
+      "mes": "2024-04",
+      "leves": 166.54,
+      "pesados": 175.87,
+      "total": 167.55
+     },
+     {
+      "mes": "2024-05",
+      "leves": 167.22,
+      "pesados": 166.51,
+      "total": 166.89
+     },
+     {
+      "mes": "2024-06",
+      "leves": 168.82,
+      "pesados": 178.99,
+      "total": 171.02
+     },
+     {
+      "mes": "2024-07",
+      "leves": 170.02,
+      "pesados": 177.09,
+      "total": 171.25
+     },
+     {
+      "mes": "2024-08",
+      "leves": 168.1,
+      "pesados": 176.91,
+      "total": 169.4
+     },
+     {
+      "mes": "2024-09",
+      "leves": 168.88,
+      "pesados": 177.91,
+      "total": 169.98
+     },
+     {
+      "mes": "2024-10",
+      "leves": 167.56,
+      "pesados": 179.2,
+      "total": 169.42
+     },
+     {
+      "mes": "2024-11",
+      "leves": 170.06,
+      "pesados": 175.53,
+      "total": 170.35
+     },
+     {
+      "mes": "2024-12",
+      "leves": 169.18,
+      "pesados": 170.68,
+      "total": 169.31
+     },
+     {
+      "mes": "2025-01",
+      "leves": 169.75,
+      "pesados": 176.85,
+      "total": 170.67
+     },
+     {
+      "mes": "2025-02",
+      "leves": 172.39,
+      "pesados": 176.79,
+      "total": 171.6
+     },
+     {
+      "mes": "2025-03",
+      "leves": 169.94,
+      "pesados": 177.17,
+      "total": 172.32
+     },
+     {
+      "mes": "2025-04",
+      "leves": 170.86,
+      "pesados": 178.06,
+      "total": 171.95
+     },
+     {
+      "mes": "2025-05",
+      "leves": 171.15,
+      "pesados": 177.17,
+      "total": 172.42
+     },
+     {
+      "mes": "2025-06",
+      "leves": 171.63,
+      "pesados": 177.57,
+      "total": 172.46
+     },
+     {
+      "mes": "2025-07",
+      "leves": 171.89,
+      "pesados": 180.85,
+      "total": 173.35
+     },
+     {
+      "mes": "2025-08",
+      "leves": 173.25,
+      "pesados": 179.17,
+      "total": 173.73
+     },
+     {
+      "mes": "2025-09",
+      "leves": 172.69,
+      "pesados": 182.91,
+      "total": 174.36
+     },
+     {
+      "mes": "2025-10",
+      "leves": 173.63,
+      "pesados": 182.85,
+      "total": 174.72
+     },
+     {
+      "mes": "2025-11",
+      "leves": 174.02,
+      "pesados": 181.63,
+      "total": 174.85
+     },
+     {
+      "mes": "2025-12",
+      "leves": 174.85,
+      "pesados": 175.76,
+      "total": 175.39
+     },
+     {
+      "mes": "2026-01",
+      "leves": 173.08,
+      "pesados": 179.46,
+      "total": 173.82
+     },
+     {
+      "mes": "2026-02",
+      "leves": 172.48,
+      "pesados": 180.6,
+      "total": 173.98
+     },
+     {
+      "mes": "2026-03",
+      "leves": 172.93,
+      "pesados": 184.48,
+      "total": 174.39
+     },
+     {
+      "mes": "2026-04",
+      "leves": 177.84,
+      "pesados": 181.66,
+      "total": 178.14
+     },
+     {
+      "mes": "2026-05",
+      "leves": 174.52,
+      "pesados": 182.92,
+      "total": 176.16
+     },
+     {
+      "mes": "2026-06",
+      "leves": 172.64,
+      "pesados": 181.57,
+      "total": 174.42
+     },
+     {
+      "mes": "2026-07",
+      "leves": 172.9,
+      "pesados": 181.05,
+      "total": 173.96
+     },
+     {
+      "mes": "2026-08",
+      "leves": 178.43,
+      "pesados": 182.31,
+      "total": 178.62
+     },
+     {
+      "mes": "2026-09",
+      "leves": 173.73,
+      "pesados": 180.32,
+      "total": 174.67
+     },
+     {
+      "mes": "2026-10",
+      "leves": 177.66,
+      "pesados": 182.1,
+      "total": 177.67
+     },
+     {
+      "mes": "2026-11",
+      "leves": 176.27,
+      "pesados": 183.14,
+      "total": 176.85
+     }
+    ]
+   }
+  },
+  "comex": {
+   "atualizado": "2026-12-04",
+   "ultimo": "2026-11",
+   "grupos": {
+    "fric": "Material de fricção (pastilhas, lonas) · SH 6813",
+    "freio": "Freios e suas partes · SH 8708.30"
+   },
+   "meses": [
+    {
+     "mes": "2023-01",
+     "exp_fric_fob": 7030174.0,
+     "exp_fric_kg": 2701989.0,
+     "exp_freio_fob": 20376023.0,
+     "exp_freio_kg": 4497085.0,
+     "imp_fric_fob": 2879340.0,
+     "imp_fric_kg": 247597.0,
+     "imp_freio_fob": 34249256.0,
+     "imp_freio_kg": 4452582.0
+    },
+    {
+     "mes": "2023-02",
+     "exp_fric_fob": 4732740.0,
+     "exp_fric_kg": 1759429.0,
+     "exp_freio_fob": 23465752.0,
+     "exp_freio_kg": 5491994.0,
+     "imp_fric_fob": 2813395.0,
+     "imp_fric_kg": 185637.0,
+     "imp_freio_fob": 30935446.0,
+     "imp_freio_kg": 4242304.0
+    },
+    {
+     "mes": "2023-03",
+     "exp_fric_fob": 10111294.0,
+     "exp_fric_kg": 3620192.0,
+     "exp_freio_fob": 30641576.0,
+     "exp_freio_kg": 7407758.0,
+     "imp_fric_fob": 3257750.0,
+     "imp_fric_kg": 235369.0,
+     "imp_freio_fob": 40797824.0,
+     "imp_freio_kg": 5203592.0
+    },
+    {
+     "mes": "2023-04",
+     "exp_fric_fob": 7133651.0,
+     "exp_fric_kg": 2529647.0,
+     "exp_freio_fob": 28412291.0,
+     "exp_freio_kg": 6819638.0,
+     "imp_fric_fob": 2330301.0,
+     "imp_fric_kg": 182204.0,
+     "imp_freio_fob": 34596353.0,
+     "imp_freio_kg": 4697811.0
+    },
+    {
+     "mes": "2023-05",
+     "exp_fric_fob": 9647659.0,
+     "exp_fric_kg": 3428106.0,
+     "exp_freio_fob": 28854820.0,
+     "exp_freio_kg": 6384418.0,
+     "imp_fric_fob": 2193359.0,
+     "imp_fric_kg": 166454.0,
+     "imp_freio_fob": 42542782.0,
+     "imp_freio_kg": 5201217.0
+    },
+    {
+     "mes": "2023-06",
+     "exp_fric_fob": 9055459.0,
+     "exp_fric_kg": 3318265.0,
+     "exp_freio_fob": 27293582.0,
+     "exp_freio_kg": 5776755.0,
+     "imp_fric_fob": 2424499.0,
+     "imp_fric_kg": 230795.0,
+     "imp_freio_fob": 32974232.0,
+     "imp_freio_kg": 4436953.0
+    },
+    {
+     "mes": "2023-07",
+     "exp_fric_fob": 8295162.0,
+     "exp_fric_kg": 3115036.0,
+     "exp_freio_fob": 30214389.0,
+     "exp_freio_kg": 6851495.0,
+     "imp_fric_fob": 3441462.0,
+     "imp_fric_kg": 211464.0,
+     "imp_freio_fob": 35444652.0,
+     "imp_freio_kg": 4389031.0
+    },
+    {
+     "mes": "2023-08",
+     "exp_fric_fob": 8764108.0,
+     "exp_fric_kg": 2951548.0,
+     "exp_freio_fob": 34172964.0,
+     "exp_freio_kg": 7955276.0,
+     "imp_fric_fob": 3136279.0,
+     "imp_fric_kg": 203201.0,
+     "imp_freio_fob": 40459630.0,
+     "imp_freio_kg": 4814182.0
+    },
+    {
+     "mes": "2023-09",
+     "exp_fric_fob": 7093505.0,
+     "exp_fric_kg": 2272025.0,
+     "exp_freio_fob": 28730656.0,
+     "exp_freio_kg": 6322746.0,
+     "imp_fric_fob": 2988285.0,
+     "imp_fric_kg": 158537.0,
+     "imp_freio_fob": 35243428.0,
+     "imp_freio_kg": 4348705.0
+    },
+    {
+     "mes": "2023-10",
+     "exp_fric_fob": 9412692.0,
+     "exp_fric_kg": 3378258.0,
+     "exp_freio_fob": 28574144.0,
+     "exp_freio_kg": 6112151.0,
+     "imp_fric_fob": 2551218.0,
+     "imp_fric_kg": 226082.0,
+     "imp_freio_fob": 36850552.0,
+     "imp_freio_kg": 4908437.0
+    },
+    {
+     "mes": "2023-11",
+     "exp_fric_fob": 8504579.0,
+     "exp_fric_kg": 3038207.0,
+     "exp_freio_fob": 29049744.0,
+     "exp_freio_kg": 6815894.0,
+     "imp_fric_fob": 2598722.0,
+     "imp_fric_kg": 206145.0,
+     "imp_freio_fob": 33979538.0,
+     "imp_freio_kg": 4581443.0
+    },
+    {
+     "mes": "2023-12",
+     "exp_fric_fob": 7708387.0,
+     "exp_fric_kg": 2438162.0,
+     "exp_freio_fob": 21655093.0,
+     "exp_freio_kg": 5502814.0,
+     "imp_fric_fob": 3110093.0,
+     "imp_fric_kg": 247886.0,
+     "imp_freio_fob": 30229515.0,
+     "imp_freio_kg": 3858449.0
+    },
+    {
+     "mes": "2024-01",
+     "exp_fric_fob": 7548582.0,
+     "exp_fric_kg": 2648358.0,
+     "exp_freio_fob": 24678322.0,
+     "exp_freio_kg": 5838250.0,
+     "imp_fric_fob": 3747625.0,
+     "imp_fric_kg": 299389.0,
+     "imp_freio_fob": 39283595.0,
+     "imp_freio_kg": 5216349.0
+    },
+    {
+     "mes": "2024-02",
+     "exp_fric_fob": 7073502.0,
+     "exp_fric_kg": 1985663.0,
+     "exp_freio_fob": 27388188.0,
+     "exp_freio_kg": 5863691.0,
+     "imp_fric_fob": 2209524.0,
+     "imp_fric_kg": 156189.0,
+     "imp_freio_fob": 30140269.0,
+     "imp_freio_kg": 4157695.0
+    },
+    {
+     "mes": "2024-03",
+     "exp_fric_fob": 7010489.0,
+     "exp_fric_kg": 2122570.0,
+     "exp_freio_fob": 27835484.0,
+     "exp_freio_kg": 5740078.0,
+     "imp_fric_fob": 3219701.0,
+     "imp_fric_kg": 201507.0,
+     "imp_freio_fob": 40856080.0,
+     "imp_freio_kg": 5270890.0
+    },
+    {
+     "mes": "2024-04",
+     "exp_fric_fob": 9680110.0,
+     "exp_fric_kg": 3474398.0,
+     "exp_freio_fob": 27680872.0,
+     "exp_freio_kg": 6321252.0,
+     "imp_fric_fob": 3450626.0,
+     "imp_fric_kg": 270341.0,
+     "imp_freio_fob": 44895547.0,
+     "imp_freio_kg": 5956425.0
+    },
+    {
+     "mes": "2024-05",
+     "exp_fric_fob": 8005914.0,
+     "exp_fric_kg": 2431923.0,
+     "exp_freio_fob": 24371186.0,
+     "exp_freio_kg": 5728632.0,
+     "imp_fric_fob": 3849359.0,
+     "imp_fric_kg": 151615.0,
+     "imp_freio_fob": 34750997.0,
+     "imp_freio_kg": 4634542.0
+    },
+    {
+     "mes": "2024-06",
+     "exp_fric_fob": 8835214.0,
+     "exp_fric_kg": 3046343.0,
+     "exp_freio_fob": 20031217.0,
+     "exp_freio_kg": 5341911.0,
+     "imp_fric_fob": 3425897.0,
+     "imp_fric_kg": 223948.0,
+     "imp_freio_fob": 39479699.0,
+     "imp_freio_kg": 5291854.0
+    },
+    {
+     "mes": "2024-07",
+     "exp_fric_fob": 8293803.0,
+     "exp_fric_kg": 3081409.0,
+     "exp_freio_fob": 28336867.0,
+     "exp_freio_kg": 6663149.0,
+     "imp_fric_fob": 3287448.0,
+     "imp_fric_kg": 266379.0,
+     "imp_freio_fob": 41573021.0,
+     "imp_freio_kg": 5740951.0
+    },
+    {
+     "mes": "2024-08",
+     "exp_fric_fob": 8027273.0,
+     "exp_fric_kg": 2574095.0,
+     "exp_freio_fob": 27273961.0,
+     "exp_freio_kg": 6857818.0,
+     "imp_fric_fob": 2468431.0,
+     "imp_fric_kg": 203785.0,
+     "imp_freio_fob": 48110009.0,
+     "imp_freio_kg": 6632901.0
+    },
+    {
+     "mes": "2024-09",
+     "exp_fric_fob": 10114865.0,
+     "exp_fric_kg": 3495855.0,
+     "exp_freio_fob": 26946550.0,
+     "exp_freio_kg": 6833200.0,
+     "imp_fric_fob": 2905538.0,
+     "imp_fric_kg": 245312.0,
+     "imp_freio_fob": 40857741.0,
+     "imp_freio_kg": 5493086.0
+    },
+    {
+     "mes": "2024-10",
+     "exp_fric_fob": 8296184.0,
+     "exp_fric_kg": 2578009.0,
+     "exp_freio_fob": 26810189.0,
+     "exp_freio_kg": 6290319.0,
+     "imp_fric_fob": 3041458.0,
+     "imp_fric_kg": 297151.0,
+     "imp_freio_fob": 54441177.0,
+     "imp_freio_kg": 7780179.0
+    },
+    {
+     "mes": "2024-11",
+     "exp_fric_fob": 13714428.0,
+     "exp_fric_kg": 5353143.0,
+     "exp_freio_fob": 32927267.0,
+     "exp_freio_kg": 8255308.0,
+     "imp_fric_fob": 2702739.0,
+     "imp_fric_kg": 211989.0,
+     "imp_freio_fob": 43710591.0,
+     "imp_freio_kg": 6125989.0
+    },
+    {
+     "mes": "2024-12",
+     "exp_fric_fob": 6145308.0,
+     "exp_fric_kg": 2105704.0,
+     "exp_freio_fob": 27562321.0,
+     "exp_freio_kg": 7368238.0,
+     "imp_fric_fob": 2735290.0,
+     "imp_fric_kg": 179029.0,
+     "imp_freio_fob": 37788020.0,
+     "imp_freio_kg": 5513165.0
+    },
+    {
+     "mes": "2025-01",
+     "exp_fric_fob": 10523863.0,
+     "exp_fric_kg": 3679283.0,
+     "exp_freio_fob": 21991232.0,
+     "exp_freio_kg": 5605842.0,
+     "imp_fric_fob": 3517410.0,
+     "imp_fric_kg": 414768.0,
+     "imp_freio_fob": 48282953.0,
+     "imp_freio_kg": 6897873.0
+    },
+    {
+     "mes": "2025-02",
+     "exp_fric_fob": 10923447.0,
+     "exp_fric_kg": 3808986.0,
+     "exp_freio_fob": 25664448.0,
+     "exp_freio_kg": 6460076.0,
+     "imp_fric_fob": 3113390.0,
+     "imp_fric_kg": 266135.0,
+     "imp_freio_fob": 41386062.0,
+     "imp_freio_kg": 5270751.0
+    },
+    {
+     "mes": "2025-03",
+     "exp_fric_fob": 9175308.0,
+     "exp_fric_kg": 3183856.0,
+     "exp_freio_fob": 31038632.0,
+     "exp_freio_kg": 7444411.0,
+     "imp_fric_fob": 3414094.0,
+     "imp_fric_kg": 334858.0,
+     "imp_freio_fob": 45240242.0,
+     "imp_freio_kg": 6058308.0
+    },
+    {
+     "mes": "2025-04",
+     "exp_fric_fob": 9316546.0,
+     "exp_fric_kg": 3106540.0,
+     "exp_freio_fob": 25618055.0,
+     "exp_freio_kg": 6592455.0,
+     "imp_fric_fob": 3213791.0,
+     "imp_fric_kg": 260539.0,
+     "imp_freio_fob": 45797788.0,
+     "imp_freio_kg": 5531847.0
+    },
+    {
+     "mes": "2025-05",
+     "exp_fric_fob": 8749046.0,
+     "exp_fric_kg": 2969649.0,
+     "exp_freio_fob": 31170518.0,
+     "exp_freio_kg": 8162487.0,
+     "imp_fric_fob": 2942777.0,
+     "imp_fric_kg": 337577.0,
+     "imp_freio_fob": 44939487.0,
+     "imp_freio_kg": 5685532.0
+    },
+    {
+     "mes": "2025-06",
+     "exp_fric_fob": 7559672.0,
+     "exp_fric_kg": 2693687.0,
+     "exp_freio_fob": 28792685.0,
+     "exp_freio_kg": 7609889.0,
+     "imp_fric_fob": 3781205.0,
+     "imp_fric_kg": 293210.0,
+     "imp_freio_fob": 52014268.0,
+     "imp_freio_kg": 6399011.0
+    },
+    {
+     "mes": "2025-07",
+     "exp_fric_fob": 5976314.0,
+     "exp_fric_kg": 1948477.0,
+     "exp_freio_fob": 27774259.0,
+     "exp_freio_kg": 7707090.0,
+     "imp_fric_fob": 3778769.0,
+     "imp_fric_kg": 408931.0,
+     "imp_freio_fob": 49537182.0,
+     "imp_freio_kg": 6545915.0
+    },
+    {
+     "mes": "2025-08",
+     "exp_fric_fob": 7880875.0,
+     "exp_fric_kg": 3026261.0,
+     "exp_freio_fob": 27800311.0,
+     "exp_freio_kg": 6377917.0,
+     "imp_fric_fob": 3067952.0,
+     "imp_fric_kg": 195614.0,
+     "imp_freio_fob": 50816315.0,
+     "imp_freio_kg": 6516774.0
+    },
+    {
+     "mes": "2025-09",
+     "exp_fric_fob": 8117399.0,
+     "exp_fric_kg": 2733865.0,
+     "exp_freio_fob": 30335254.0,
+     "exp_freio_kg": 7047965.0,
+     "imp_fric_fob": 2954990.0,
+     "imp_fric_kg": 266380.0,
+     "imp_freio_fob": 48930634.0,
+     "imp_freio_kg": 5948915.0
+    },
+    {
+     "mes": "2025-10",
+     "exp_fric_fob": 6055501.0,
+     "exp_fric_kg": 1948237.0,
+     "exp_freio_fob": 29645052.0,
+     "exp_freio_kg": 7322294.0,
+     "imp_fric_fob": 3135961.0,
+     "imp_fric_kg": 461993.0,
+     "imp_freio_fob": 49970189.0,
+     "imp_freio_kg": 6723700.0
+    },
+    {
+     "mes": "2025-11",
+     "exp_fric_fob": 7782774.0,
+     "exp_fric_kg": 2488801.0,
+     "exp_freio_fob": 25577078.0,
+     "exp_freio_kg": 6383517.0,
+     "imp_fric_fob": 3339777.0,
+     "imp_fric_kg": 321327.0,
+     "imp_freio_fob": 44271265.0,
+     "imp_freio_kg": 5311281.0
+    },
+    {
+     "mes": "2025-12",
+     "exp_fric_fob": 6911330.0,
+     "exp_fric_kg": 2164971.0,
+     "exp_freio_fob": 24841686.0,
+     "exp_freio_kg": 5522785.0,
+     "imp_fric_fob": 4303337.0,
+     "imp_fric_kg": 281957.0,
+     "imp_freio_fob": 38767061.0,
+     "imp_freio_kg": 5192600.0
+    },
+    {
+     "mes": "2026-01",
+     "exp_fric_fob": 5652532.0,
+     "exp_fric_kg": 2181145.0,
+     "exp_freio_fob": 16952281.0,
+     "exp_freio_kg": 3374439.0,
+     "imp_fric_fob": 4086333.0,
+     "imp_fric_kg": 317033.0,
+     "imp_freio_fob": 42143702.0,
+     "imp_freio_kg": 5778545.0
+    },
+    {
+     "mes": "2026-02",
+     "exp_fric_fob": 6939974.0,
+     "exp_fric_kg": 2373281.0,
+     "exp_freio_fob": 19596164.0,
+     "exp_freio_kg": 4214873.0,
+     "imp_fric_fob": 2760256.0,
+     "imp_fric_kg": 198047.0,
+     "imp_freio_fob": 38011965.0,
+     "imp_freio_kg": 5513407.0
+    },
+    {
+     "mes": "2026-03",
+     "exp_fric_fob": 7635974.0,
+     "exp_fric_kg": 2772572.0,
+     "exp_freio_fob": 25344608.0,
+     "exp_freio_kg": 5072586.0,
+     "imp_fric_fob": 4142981.0,
+     "imp_fric_kg": 236523.0,
+     "imp_freio_fob": 54351486.0,
+     "imp_freio_kg": 7070028.0
+    },
+    {
+     "mes": "2026-04",
+     "exp_fric_fob": 9384438.0,
+     "exp_fric_kg": 3860362.0,
+     "exp_freio_fob": 25750825.0,
+     "exp_freio_kg": 5656917.0,
+     "imp_fric_fob": 3435510.0,
+     "imp_fric_kg": 235270.0,
+     "imp_freio_fob": 53201676.0,
+     "imp_freio_kg": 7071375.0
+    },
+    {
+     "mes": "2026-05",
+     "exp_fric_fob": 6642191.0,
+     "exp_fric_kg": 2494019.0,
+     "exp_freio_fob": 28775377.0,
+     "exp_freio_kg": 6898649.0,
+     "imp_fric_fob": 3566784.0,
+     "imp_fric_kg": 188604.0,
+     "imp_freio_fob": 45466202.0,
+     "imp_freio_kg": 6286193.0
+    },
+    {
+     "mes": "2026-06",
+     "exp_fric_fob": 8590092.0,
+     "exp_fric_kg": 3331796.0,
+     "exp_freio_fob": 29489345.0,
+     "exp_freio_kg": 7404430.0,
+     "imp_fric_fob": 3415740.0,
+     "imp_fric_kg": 220832.0,
+     "imp_freio_fob": 55299088.0,
+     "imp_freio_kg": 6908094.0
+    },
+    {
+     "mes": "2026-07",
+     "exp_fric_fob": 6989554.0,
+     "exp_fric_kg": 2559746.0,
+     "exp_freio_fob": 26364271.0,
+     "exp_freio_kg": 6063730.0,
+     "imp_fric_fob": 3136966.0,
+     "imp_fric_kg": 215543.0,
+     "imp_freio_fob": 52055093.0,
+     "imp_freio_kg": 6900222.0
+    },
+    {
+     "mes": "2026-08",
+     "exp_fric_fob": 8125521.0,
+     "exp_fric_kg": 3034076.0,
+     "exp_freio_fob": 29468146.0,
+     "exp_freio_kg": 6666965.0,
+     "imp_fric_fob": 4572828.0,
+     "imp_fric_kg": 225921.0,
+     "imp_freio_fob": 61551638.0,
+     "imp_freio_kg": 8342362.0
+    },
+    {
+     "mes": "2026-09",
+     "exp_fric_fob": 7622601.0,
+     "exp_fric_kg": 2797562.0,
+     "exp_freio_fob": 31808361.0,
+     "exp_freio_kg": 7396676.0,
+     "imp_fric_fob": 2551477.0,
+     "imp_fric_kg": 168793.0,
+     "imp_freio_fob": 64404543.0,
+     "imp_freio_kg": 9414647.0
+    },
+    {
+     "mes": "2026-10",
+     "exp_fric_fob": 7504320.0,
+     "exp_fric_kg": 2857829.0,
+     "exp_freio_fob": 28800912.0,
+     "exp_freio_kg": 6629420.0,
+     "imp_fric_fob": 3176727.0,
+     "imp_fric_kg": 241494.0,
+     "imp_freio_fob": 51344756.0,
+     "imp_freio_kg": 7444542.0
+    },
+    {
+     "mes": "2026-11",
+     "exp_fric_fob": 8006975.0,
+     "exp_fric_kg": 2670578.0,
+     "exp_freio_fob": 28604568.0,
+     "exp_freio_kg": 20526819.0,
+     "imp_fric_fob": 2995398.0,
+     "imp_fric_kg": 153871.0,
+     "imp_freio_fob": 52484760.0,
+     "imp_freio_kg": 7818165.0
+    }
+   ]
+  },
+  "reboques_eua": {
+   "2026-08": {
+    "pedidos": 24200,
+    "final": false,
+    "fonte": "https://www.thetrucker.com/trucking-news/business/act-preliminary-net-trailer-order-activity-continues-to-burn-brightly-in-august"
+   },
+   "2026-10": {
+    "pedidos": 35800,
+    "final": true,
+    "fonte": "https://www.thetrucker.com/trucking-news/business/act-trailer-orders-outpace-build-backlogs-grow-in-october",
+    "carteira": 129756,
+    "meses_carteira": 7.4
+   }
+  },
+  "updatedAt": "2026-12-16T09:43:40-03:00"
  }
 }
