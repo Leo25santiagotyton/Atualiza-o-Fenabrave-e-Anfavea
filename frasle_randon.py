@@ -409,7 +409,7 @@ def cambio(s):
         log(f"[AVISO] câmbio USD: {e}")
     # peso mexicano em reais = (R$/US$) ÷ (MXN/US$); MXN/US$ é a média mensal do Fed (FRED, série EXMXUS)
     try:
-        r = s.get("https://fred.stlouisfed.org/graph/fredgraph.csv", params={"id": "EXMXUS", "cosd": f"{ANO_INI - 1}-01-01"}, timeout=60)
+        r = s.get("https://fred.stlouisfed.org/graph/fredgraph.csv", params={"id": "EXMXUS", "cosd": f"{ANO_INI - 1}-01-01"}, timeout=150)
         r.raise_for_status()
         mxus = {}
         for linha in r.text.splitlines()[1:]:
