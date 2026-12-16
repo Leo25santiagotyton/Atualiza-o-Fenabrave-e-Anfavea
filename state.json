@@ -35,6 +35,14 @@
   },
   "_eventos": [
     {
+      "id": "e144a8a63eda",
+      "at": "2026-12-16T17:44:53-03:00",
+      "label": "16/12 17:44",
+      "fonte": "ACT Research · pedidos (EUA)",
+      "titulo": "ACT: Record Class 8 orders signal demand outpacing supply",
+      "link": "https://www.thetrucker.com/trucking-news/business/act-record-class-8-orders-signal-demand-outpacing-supply"
+    },
+    {
       "id": "b2a5afb16fd7",
       "at": "2026-12-16T02:31:55-03:00",
       "label": "16/12 02:31",
@@ -276,8 +284,12 @@
     }
   ],
   "ACT Research - pedidos de caminhões (EUA)": {
-    "hash": "4f1d54c8242c03a9ef379d4ca77738e81611c575808212caea2f078a7ee4eca6",
+    "hash": "59e6c6d2e545bac4ada15ae32d8c9f0d6b89475717ca04c4bf84befcbbbd214b",
     "items": [
+      {
+        "text": "ACT: Record Class 8 orders signal demand outpacing supply",
+        "href": "https://www.thetrucker.com/trucking-news/business/act-record-class-8-orders-signal-demand-outpacing-supply"
+      },
       {
         "text": "Class 8 New Truck Orders Climb",
         "href": "https://www.moderntiredealer.com/commercial-business/news/55425121/class-8-new-truck-orders-climb"
@@ -293,10 +305,6 @@
       {
         "text": "Class 8 orders surge, approach all-time highs",
         "href": "https://www.truckpartsandservice.com/trucks-trailers/class-7-8/article/16579811/november-class-8-truck-orders-roar-past-50k-units"
-      },
-      {
-        "text": "ACT Research: Preliminary November Class 8 Orders Surge to Record High on Pent-Up Demand",
-        "href": "https://www.monitordaily.com/act-research-preliminary-november-class-8-orders-surge-to-record-high-on-pent-up-demand/"
       }
     ]
   },

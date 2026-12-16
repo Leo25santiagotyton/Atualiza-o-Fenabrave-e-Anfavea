@@ -2942,11 +2942,75 @@
     "exp_aa": 4128,
     "url": "https://anfir.org.br/ADM/VIEW/ARQUIVO/ESTATISTICA/1795007986-DADOS%20IMPRENSA%20-%20JANEIRO%20A%20OUTUBRO%202026.pdf",
     "titulo": "Desempenho do setor - Janeiro a Outubro de 2026"
+   },
+   "2026-11": {
+    "reb": {
+     "Basculante": 10839,
+     "Porta Conteiner": 4543,
+     "Graneleiro / Carga Seca": 12186,
+     "Canavieiro": 1230,
+     "Baú Carga Geral": 12063,
+     "Carrega Tudo": 1871,
+     "Dolly": 5487,
+     "Especial": 2704,
+     "Transporte De Toras": 2493,
+     "Baú Frigorífico": 1880,
+     "Baú Lonado": 4702,
+     "Silo": 607,
+     "Tanque Carbono": 3898,
+     "Tanque Inox": 476,
+     "Tanque Aluminio": 0
+    },
+    "carr": {
+     "Graneleiro / Carga Seca": 13321,
+     "Baú Alumínio / Frigorífico": 30937,
+     "Baú Lonado": 433,
+     "Basculante": 7711,
+     "Betoneira": 1651,
+     "Tanque": 4739,
+     "Outras / Diversas": 9867
+    },
+    "reb_aa": {
+     "Basculante": 11080,
+     "Porta Conteiner": 4554,
+     "Graneleiro / Carga Seca": 11809,
+     "Canavieiro": 1355,
+     "Baú Carga Geral": 11115,
+     "Carrega Tudo": 2341,
+     "Dolly": 5170,
+     "Especial": 2607,
+     "Transporte De Toras": 2025,
+     "Baú Frigorífico": 1951,
+     "Baú Lonado": 5787,
+     "Silo": 573,
+     "Tanque Carbono": 4754,
+     "Tanque Inox": 451,
+     "Tanque Aluminio": 2
+    },
+    "carr_aa": {
+     "Graneleiro / Carga Seca": 15800,
+     "Baú Alumínio / Frigorífico": 30510,
+     "Baú Lonado": 456,
+     "Basculante": 7928,
+     "Betoneira": 1571,
+     "Tanque": 5017,
+     "Outras / Diversas": 10457
+    },
+    "reb_total": 64979,
+    "reb_total_aa": 65574,
+    "carr_total": 68659,
+    "carr_total_aa": 71739,
+    "total": 133638,
+    "total_aa": 137313,
+    "exp": 5417,
+    "exp_aa": 4577,
+    "url": "https://anfir.org.br/ADM/VIEW/ARQUIVO/ESTATISTICA/1797447633-DADOS%20IMPRENSA%20-%20JANEIRO%20A%20NOVEMBRO%202026.pdf",
+    "titulo": "Desempenho do setor - Janeiro a Novembro de 2026"
    }
   },
-  "ultimo": "2026-10",
-  "titulo": "Desempenho do setor - Janeiro a Outubro de 2026",
-  "url": "https://anfir.org.br/ADM/VIEW/ARQUIVO/ESTATISTICA/1795007986-DADOS%20IMPRENSA%20-%20JANEIRO%20A%20OUTUBRO%202026.pdf",
+  "ultimo": "2026-11",
+  "titulo": "Desempenho do setor - Janeiro a Novembro de 2026",
+  "url": "https://anfir.org.br/ADM/VIEW/ARQUIVO/ESTATISTICA/1797447633-DADOS%20IMPRENSA%20-%20JANEIRO%20A%20NOVEMBRO%202026.pdf",
   "meses": [
    {
     "mes": "2023-01",
@@ -4050,10 +4114,34 @@
      "Tanque Inox": 30,
      "Tanque Aluminio": 0
     }
+   },
+   {
+    "mes": "2026-11",
+    "reb": 5186,
+    "carr": 6025,
+    "total": 11211,
+    "exp": 633,
+    "familias": {
+     "Basculante": 718,
+     "Porta Conteiner": 341,
+     "Graneleiro / Carga Seca": 911,
+     "Canavieiro": 7,
+     "Baú Carga Geral": 962,
+     "Carrega Tudo": 162,
+     "Dolly": 337,
+     "Especial": 235,
+     "Transporte De Toras": 379,
+     "Baú Frigorífico": 172,
+     "Baú Lonado": 434,
+     "Silo": 49,
+     "Tanque Carbono": 444,
+     "Tanque Inox": 35,
+     "Tanque Aluminio": 0
+    }
    }
   ],
   "fonte": "https://anfir.org.br/dados-do-setor.php",
-  "novo_em": "2026-11-18T16:25:18-03:00"
+  "novo_em": "2026-12-16T17:18:46-03:00"
  },
  "comex": {
   "atualizado": "2026-12-04",
@@ -5242,7 +5330,7 @@
    }
   ]
  },
- "gerado_em": "2026-12-16T11:05:51-03:00",
+ "gerado_em": "2026-12-16T17:18:48-03:00",
  "share": {
   "titulo": "Market share em semirreboques · emplacamentos no Brasil",
   "fonte": "Randoncorp, Apresentação Institucional / Videoconferência de Resultados 2T26, slide \"Histórico Market Share\" (p. 45) e \"Market Share Trimestral\" (p. 44)",
