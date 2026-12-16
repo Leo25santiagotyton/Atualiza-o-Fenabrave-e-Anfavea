@@ -10,7 +10,7 @@ Junta em alerts/frasle_randon.json:
   "abcr_MMAA.xlsx" linkada em abcr.org.br.
 - comex: exportação e importação (Comex Stat) de material de fricção (SH4 6813: pastilhas e lonas) e de
   freios e servofreios e suas partes (SH6 8708.30).
-- cambio: médias mensais do dólar (PTAX/SGS 3698) e do peso mexicano (PTAX), do Banco Central.
+- cambio: médias mensais do dólar (PTAX/SGS 3698, Banco Central) e do peso mexicano em reais (dólar ÷ MXN por US$, FRED).
 - reboques_eua: pedidos líquidos e carteira de reboques nos EUA (ACT Research), lidos das notícias listadas
   na página de manchetes da ACT.
 
@@ -399,7 +399,7 @@ def reboques_eua(s, base):
 
 # ------------------------------------------------------------------ câmbio (BCB)
 def cambio(s):
-    """Médias mensais: dólar (PTAX venda, SGS 3698) e peso mexicano (PTAX venda de fechamento, média dos dias)."""
+    """Médias mensais: dólar (PTAX venda, SGS 3698) e peso mexicano em reais (dólar ÷ MXN por US$ do FRED/Fed)."""
     out = {}
     try:
         r = s.get("https://api.bcb.gov.br/dados/serie/bcdata.sgs.3698/dados", params={"formato": "json", "dataInicial": f"01/01/{ANO_INI - 1}"}, timeout=60)
@@ -407,22 +407,23 @@ def cambio(s):
         out["usd"] = {f"{x['data'][6:10]}-{x['data'][3:5]}": round(float(x["valor"]), 4) for x in r.json()}
     except Exception as e:
         log(f"[AVISO] câmbio USD: {e}")
-    hoje = datetime.now(BRT)
-    acc = {}
-    for ano in range(ANO_INI - 1, hoje.year + 1):
-        fim = min(datetime(ano, 12, 31, tzinfo=BRT), hoje)
-        url = ("https://olinda.bcb.gov.br/olinda/service/PTAX/version/v1/odata/CotacaoMoedaPeriodo(moeda=@moeda,dataInicial=@dataInicial,"
-               f"dataFinalCotacao=@dataFinalCotacao)?@moeda='MXN'&@dataInicial='01-01-{ano}'&@dataFinalCotacao='{fim.strftime('%m-%d-%Y')}'&$format=json")
-        try:
-            r = s.get(url, timeout=90, headers={"Accept": "application/json"})
-            r.raise_for_status()
-            for x in r.json().get("value", []):
-                if x.get("tipoBoletim") == "Fechamento":
-                    acc.setdefault(x["dataHoraCotacao"][:7], []).append(float(x["cotacaoVenda"]))
-        except Exception as e:
-            log(f"[AVISO] câmbio MXN {ano}: {e} · {getattr(getattr(e, 'response', None), 'text', '')[:200]}")
-    if acc:
-        out["mxn"] = {k: round(sum(v) / len(v), 5) for k, v in sorted(acc.items())}
+    # peso mexicano em reais = (R$/US$) ÷ (MXN/US$); MXN/US$ é a média mensal do Fed (FRED, série EXMXUS)
+    try:
+        r = s.get("https://fred.stlouisfed.org/graph/fredgraph.csv", params={"id": "EXMXUS", "cosd": f"{ANO_INI - 1}-01-01"}, timeout=60)
+        r.raise_for_status()
+        mxus = {}
+        for linha in r.text.splitlines()[1:]:
+            d, _, v = linha.partition(",")
+            try:
+                mxus[d[:7]] = float(v)
+            except ValueError:
+                continue
+        usd = out.get("usd") or {}
+        mx = {k: round(usd[k] / v, 5) for k, v in sorted(mxus.items()) if k in usd and v}
+        if mx:
+            out["mxn"] = mx
+    except Exception as e:
+        log(f"[AVISO] câmbio MXN (FRED): {e}")
     log(f"[INFO] câmbio: " + ", ".join(f"{k} {len(v)} meses (último {max(v)})" for k, v in out.items()))
     return out or None
 
