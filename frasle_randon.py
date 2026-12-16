@@ -72,28 +72,73 @@ def _ipe(s, ano):
 
 
 def _tabela_receita(txt):
-    """Tabela 'Receita Líquida Consolidada (R$ Milhões)': cabeçalho Jan. Fev. ... Total e linhas por ano."""
-    linhas = [l.strip() for l in txt.splitlines()]
-    out = {}
+    """Tabela 'Receita Líquida Consolidada (R$ Milhões)'. Cabeçalho com meses e, conforme a empresa, colunas de
+    trimestre (1T, 2T...) e Total/Acumulado; linhas por ano. Confere as somas (trimestre e total) antes de aceitar."""
+    linhas = [l.strip() for l in txt.splitlines() if l.strip()]
     for i, l in enumerate(linhas):
-        hdr = re.findall(r"\b(Jan|Fev|Mar|Abr|Mai|Jun|Jul|Ago|Set|Out|Nov|Dez)\w*\.?", l, re.I)
-        if len(hdr) < 1 or not re.search(r"\bjan", l, re.I):
+        toks = re.findall(r"[A-Za-zçÇ]+\.?|\dT", l)
+        if not toks or not re.match(r"jan", toks[0], re.I):
             continue
-        meses = [MESES_PT[h[:3].lower()] for h in hdr]
-        for l2 in linhas[i + 1:i + 6]:
-            m = re.match(r"^(20\d\d)\S*\s+(.*)$", l2)
+        cols = []
+        for t in toks:
+            t3 = t.rstrip(".").lower()[:3]
+            if t3 in MESES_PT:
+                cols.append(("m", MESES_PT[t3]))
+            elif re.match(r"\dT", t, re.I):
+                cols.append(("q", int(t[0])))
+            elif t3 in ("tot", "acu"):
+                cols.append(("t", 0))
+        out = {}
+        for l2 in linhas[i + 1:i + 5]:
+            m = re.match(r"^(20\d\d)\D{0,3}\s+(.*)$", l2)
             if not m:
                 continue
-            nums = re.findall(r"-?\d{1,3}(?:\.\d{3})*,\d+", m.group(2))
-            for k, v in zip(meses, nums):
-                out[f"{m.group(1)}-{k:02d}"] = round(_br(v), 1)
+            nums = [_br(v) for v in re.findall(r"-?\d{1,3}(?:\.\d{3})+,\d|-?\d+,\d", m.group(2))]
+            if len(nums) < len(cols):
+                continue
+            vals = dict()
+            ok = True
+            soma_q, soma_t = 0.0, 0.0
+            for (k, n), v in zip(cols, nums):
+                if k == "m":
+                    vals[n] = v
+                    soma_q += v
+                    soma_t += v
+                elif k == "q":
+                    ok &= abs(soma_q - v) <= max(1.0, v * 0.002)
+                    soma_q = 0.0
+                else:
+                    ok &= abs(soma_t - v) <= max(1.5, v * 0.002)
+            if not ok:
+                log(f"[AVISO] receita {m.group(1)}: somas não batem, linha ignorada: {l2[:160]}")
+                continue
+            for n, v in vals.items():
+                out[f"{m.group(1)}-{n:02d}"] = round(v, 1)
         if out:
-            break
-    return out
+            return out
+    return {}
+
+
+def _texto_pdf(conteudo):
+    """Texto do PDF; se a tabela vier como imagem, tenta OCR (tesseract) na página."""
+    import pdfplumber
+    with pdfplumber.open(io.BytesIO(conteudo)) as pdf:
+        txt = "\n".join((p.extract_text() or "") for p in pdf.pages)
+        if _tabela_receita(txt):
+            return txt
+        try:
+            import pytesseract
+            ocr = []
+            for p in pdf.pages[:2]:
+                img = p.to_image(resolution=300).original
+                ocr.append(pytesseract.image_to_string(img, lang="por", config="--psm 6"))
+            return txt + "\n" + "\n".join(ocr)
+        except Exception as e:
+            log(f"[AVISO] OCR indisponível: {type(e).__name__}: {e}")
+            return txt
 
 
 def receita(s, base):
-    import pdfplumber
     res = {t: dict(base.get(t) or {}) for t in EMPRESAS}
     for t in res:
         res[t].setdefault("meses", {})
@@ -123,8 +168,7 @@ def receita(s, base):
                             raise RuntimeError(f"resposta não é PDF ({pr.status_code}, {pr.headers.get('content-type')}): {pr.content[:160]!r}")
                         import base64
                         pr._content = base64.b64decode(re.sub(rb"\s", b"", mb.group(0)))
-                    with pdfplumber.open(io.BytesIO(pr.content)) as pdf:
-                        txt = "\n".join((p.extract_text() or "") for p in pdf.pages)
+                    txt = _texto_pdf(pr.content)
                 except Exception as e:
                     log(f"[AVISO] {t} {x.get('Assunto')}: {e}")
                     continue

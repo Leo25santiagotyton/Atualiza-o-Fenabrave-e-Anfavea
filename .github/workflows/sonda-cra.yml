@@ -11,6 +11,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+      - run: sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-por >/dev/null
       - run: pip install -r requirements.txt
       - run: python tools/sonda_turbi.py
       - uses: actions/upload-artifact@v4
