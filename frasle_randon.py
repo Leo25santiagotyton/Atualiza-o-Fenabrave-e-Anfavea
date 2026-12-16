@@ -10,6 +10,7 @@ Junta em alerts/frasle_randon.json:
   "abcr_MMAA.xlsx" linkada em abcr.org.br.
 - comex: exportação e importação (Comex Stat) de material de fricção (SH4 6813: pastilhas e lonas) e de
   freios e servofreios e suas partes (SH6 8708.30).
+- cambio: médias mensais do dólar (PTAX/SGS 3698) e do peso mexicano (PTAX), do Banco Central.
 - reboques_eua: pedidos líquidos e carteira de reboques nos EUA (ACT Research), lidos das notícias listadas
   na página de manchetes da ACT.
 
@@ -396,6 +397,36 @@ def reboques_eua(s, base):
     return dict(sorted(dados.items()))
 
 
+# ------------------------------------------------------------------ câmbio (BCB)
+def cambio(s):
+    """Médias mensais: dólar (PTAX venda, SGS 3698) e peso mexicano (PTAX venda de fechamento, média dos dias)."""
+    out = {}
+    try:
+        r = s.get("https://api.bcb.gov.br/dados/serie/bcdata.sgs.3698/dados", params={"formato": "json", "dataInicial": f"01/01/{ANO_INI - 1}"}, timeout=60)
+        r.raise_for_status()
+        out["usd"] = {f"{x['data'][6:10]}-{x['data'][3:5]}": round(float(x["valor"]), 4) for x in r.json()}
+    except Exception as e:
+        log(f"[AVISO] câmbio USD: {e}")
+    try:
+        hoje = datetime.now(BRT)
+        url = ("https://olinda.bcb.gov.br/olinda/service/PTAX/version/v1/odata/CotacaoMoedaPeriodo(moeda=@moeda,dataInicial=@dataInicial,"
+               "dataFinalCotacao=@dataFinalCotacao)?@moeda='MXN'&@dataInicial='01-01-" + str(ANO_INI - 1) + "'&@dataFinalCotacao='"
+               + hoje.strftime("%m-%d-%Y") + "'&$format=json&$select=cotacaoVenda,dataHoraCotacao,tipoBoletim")
+        r = s.get(url, timeout=90)
+        r.raise_for_status()
+        acc = {}
+        for x in r.json().get("value", []):
+            if x.get("tipoBoletim") != "Fechamento":
+                continue
+            acc.setdefault(x["dataHoraCotacao"][:7], []).append(float(x["cotacaoVenda"]))
+        if acc:
+            out["mxn"] = {k: round(sum(v) / len(v), 5) for k, v in sorted(acc.items())}
+    except Exception as e:
+        log(f"[AVISO] câmbio MXN: {e}")
+    log(f"[INFO] câmbio: " + ", ".join(f"{k} {len(v)} meses (último {max(v)})" for k, v in out.items()))
+    return out or None
+
+
 def main():
     global DIAG
     ap = argparse.ArgumentParser()
@@ -406,7 +437,8 @@ def main():
     s.headers.update(UA)
     out = dict(base)
     for nome, fn in (("receita", lambda: receita(s, base.get("receita") or {})), ("abcr", lambda: abcr(s)),
-                     ("comex", comex), ("reboques_eua", lambda: reboques_eua(s, base.get("reboques_eua")))):
+                     ("comex", comex), ("reboques_eua", lambda: reboques_eua(s, base.get("reboques_eua"))),
+                     ("cambio", lambda: cambio(s))):
         try:
             v = fn()
             if v:
@@ -415,7 +447,7 @@ def main():
             log(f"[ERRO] {nome}: {type(e).__name__}: {e}")
     out["updatedAt"] = datetime.now(BRT).isoformat(timespec="seconds")
     OUT.write_text(json.dumps(out, ensure_ascii=False), encoding="utf-8")
-    log(f"[OK] {OUT.name}: {', '.join(k for k in ('receita', 'abcr', 'comex', 'reboques_eua') if out.get(k))}.")
+    log(f"[OK] {OUT.name}: {', '.join(k for k in ('receita', 'abcr', 'comex', 'reboques_eua', 'cambio') if out.get(k))}.")
 
 
 if __name__ == "__main__":
