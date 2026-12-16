@@ -138,50 +138,75 @@ def _texto_pdf(conteudo):
             return txt
 
 
+def _baixa_pdf(s, url):
+    """PDF do RAD/CVM. O RAD às vezes responde com uma página HTML em vez do arquivo: tenta de novo com pausa."""
+    import base64
+    import time
+    ult = None
+    for espera in (0, 4, 10, 20):
+        time.sleep(espera)
+        try:
+            pr = s.get(url, timeout=90, headers=RAD_HDR)
+        except Exception as e:
+            ult = e
+            continue
+        if pr.content.startswith(b"%PDF"):
+            return pr.content
+        mb = re.search(rb"JVBERi0[A-Za-z0-9+/=\s]{200,}", pr.content)  # PDF em base64 dentro da página
+        if mb:
+            return base64.b64decode(re.sub(rb"\s", b"", mb.group(0)))
+        ult = RuntimeError(f"resposta não é PDF ({pr.status_code}, {pr.headers.get('content-type')})")
+    raise ult
+
+
 def receita(s, base):
+    """Lê, para cada ano, o comunicado mais novo (ele traz o ano inteiro até o mês, revisado). Se o mais novo não
+    tiver a tabela em texto nem OCR legível, usa o anterior. Só baixa comunicados ainda não lidos."""
     res = {t: dict(base.get(t) or {}) for t in EMPRESAS}
     for t in res:
         res[t].setdefault("meses", {})
         res[t]["nome"] = EMPRESAS[t][1]
     ano = datetime.now(BRT).year
+    rows = []
     for a in (ano - 1, ano):
         try:
-            rows = _ipe(s, a)
+            rows += _ipe(s, a)
         except Exception as e:
             log(f"[AVISO] IPE {a}: {e}")
-            continue
-        for t, (pat, _) in EMPRESAS.items():
-            docs = [x for x in rows if re.search(pat, x.get("Nome_Companhia", ""), re.I)
-                    and re.search(r"receita", x.get("Assunto") or "", re.I) and x.get("Categoria") == "Comunicado ao Mercado"]
-            docs.sort(key=lambda x: x.get("Data_Entrega") or "")
-            lidos = set(res[t].get("protocolos") or [])
-            for x in docs:
-                prot = x.get("Protocolo_Entrega") or x.get("Link_Download")
-                if prot in lidos:
-                    continue
-                try:
-                    pr = s.get(x["Link_Download"], timeout=90, headers=RAD_HDR)
-                    if not pr.content.startswith(b"%PDF"):
-                        # o RAD às vezes devolve o PDF em base64 dentro de uma página
-                        mb = re.search(rb"JVBERi0[A-Za-z0-9+/=\s]{200,}", pr.content)
-                        if not mb:
-                            raise RuntimeError(f"resposta não é PDF ({pr.status_code}, {pr.headers.get('content-type')}): {pr.content[:160]!r}")
-                        import base64
-                        pr._content = base64.b64decode(re.sub(rb"\s", b"", mb.group(0)))
-                    txt = _texto_pdf(pr.content)
-                except Exception as e:
-                    log(f"[AVISO] {t} {x.get('Assunto')}: {e}")
-                    continue
-                tab = _tabela_receita(txt)
-                if DIAG:
-                    log(f"[DIAG] {t} {x.get('Data_Entrega')} {x.get('Assunto')}: {len(tab)} meses · {txt[:300]!r} … {txt[-1500:]!r}")
-                if not tab:
-                    log(f"[AVISO] {t}: tabela de receita não encontrada em '{x.get('Assunto')}'.")
-                    continue
-                res[t]["meses"].update(tab)  # o comunicado mais novo revisa os meses anteriores
-                lidos.add(prot)
+    for t, (pat, _) in EMPRESAS.items():
+        docs = [x for x in rows if re.search(pat, x.get("Nome_Companhia", ""), re.I)
+                and re.search(r"receita", x.get("Assunto") or "", re.I) and x.get("Categoria") == "Comunicado ao Mercado"]
+        docs.sort(key=lambda x: (x.get("Data_Entrega") or "", x.get("Protocolo_Entrega") or ""), reverse=True)
+        lidos = set(res[t].get("protocolos") or [])
+        anos_ok, novos = set(), set()
+        for x in docs:
+            yr = (x.get("Data_Referencia") or x.get("Data_Entrega") or "")[:4]
+            prot = x.get("Protocolo_Entrega") or x.get("Link_Download")
+            if yr in anos_ok:
+                continue
+            if prot in lidos:  # o mais novo deste ano já foi lido numa execução anterior
+                anos_ok.add(yr)
+                continue
+            try:
+                txt = _texto_pdf(_baixa_pdf(s, x["Link_Download"]))
+            except Exception as e:
+                log(f"[AVISO] {t} {x.get('Assunto')}: {e}")
+                continue  # não marca como lido: tenta de novo na próxima execução
+            lidos.add(prot)
+            tab = _tabela_receita(txt)
+            if DIAG:
+                log(f"[DIAG] {t} {x.get('Data_Entrega')} {x.get('Assunto')}: {len(tab)} meses · {txt[:300]!r} … {txt[-1500:]!r}")
+            if not tab:
+                log(f"[AVISO] {t}: tabela de receita não encontrada em '{x.get('Assunto')}' (imagem?); usando o comunicado anterior.")
+                continue
+            for k, v in tab.items():
+                if k not in novos:  # o comunicado mais novo prevalece
+                    res[t]["meses"][k] = v
+                    novos.add(k)
+            anos_ok.add(yr)
+            if not res[t].get("ultimo_comunicado") or (x.get("Data_Entrega") or "") > res[t]["ultimo_comunicado"].get("data", ""):
                 res[t]["ultimo_comunicado"] = {"data": x.get("Data_Entrega"), "assunto": x.get("Assunto"), "link": x.get("Link_Download")}
-            res[t]["protocolos"] = sorted(lidos)
+        res[t]["protocolos"] = sorted(lidos)
     for t in res:
         res[t]["meses"] = dict(sorted(res[t]["meses"].items()))
         ms = list(res[t]["meses"])
