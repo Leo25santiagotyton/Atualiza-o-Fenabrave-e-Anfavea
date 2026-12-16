@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-16T02:03:31-03:00",
- "updatedLabel": "16/12/2026 02:03",
+ "updatedAt": "2026-12-16T02:32:02-03:00",
+ "updatedLabel": "16/12/2026 02:32",
  "fenabrave": {
   "url": "https://www.fenabrave.org.br/portal/files/2026_11_02.pdf",
   "periodo": "Novembro/2026",
@@ -262,6 +262,10 @@
    "url": "https://www.actresearch.net/resources/trends-headlines",
    "itens": [
     {
+     "text": "Class 8 New Truck Orders Climb",
+     "href": "https://www.moderntiredealer.com/commercial-business/news/55425121/class-8-new-truck-orders-climb"
+    },
+    {
      "text": "Class 8 truck orders hit a record as fleets end their wait",
      "href": "https://tlimagazine.com/news/class-8-truck-orders-hit-a-record-as-fleets-end-their-wait/"
     },
@@ -276,15 +280,19 @@
     {
      "text": "ACT Research: Preliminary November Class 8 Orders Surge to Record High on Pent-Up Demand",
      "href": "https://www.monitordaily.com/act-research-preliminary-november-class-8-orders-surge-to-record-high-on-pent-up-demand/"
-    },
-    {
-     "text": "Class 8 truck orders hit all-time high in November, ACT says",
-     "href": "https://www.ttnews.com/articles/class-8-truck-orders-nov-2026"
     }
    ]
   }
  ],
  "eventos": [
+  {
+   "id": "b2a5afb16fd7",
+   "at": "2026-12-16T02:31:55-03:00",
+   "label": "16/12 02:31",
+   "fonte": "ACT Research · pedidos (EUA)",
+   "titulo": "Class 8 New Truck Orders Climb",
+   "link": "https://www.moderntiredealer.com/commercial-business/news/55425121/class-8-new-truck-orders-climb"
+  },
   {
    "id": "b64ba0d8c36c",
    "at": "2026-12-15T06:25:22-03:00",
@@ -596,19 +604,11 @@
    "fonte": "ACT Research · pedidos (EUA)",
    "titulo": "New order season sputters to take off in September — Trucks, Parts, Service.",
    "link": "https://www.truckpartsandservice.com/trucks-trailers/class-7-8/article/15836573/september-truck-orders-dip-as-2027-epa-rules-loom"
-  },
-  {
-   "id": "84782722b85e",
-   "at": "2026-10-07T09:34:19-03:00",
-   "label": "07/10 09:34",
-   "fonte": "FENABRAVE",
-   "titulo": "Emplacamentos de Setembro/2026 — tabela por segmento",
-   "link": "https://www.fenabrave.org.br/portal/files/2026_09_02.pdf"
   }
  ],
  "act": {
   "fonte": "ACT Research (notícias de pedidos mensais; planilha ACT_Research_August.xlsx como base)",
-  "atualizado": "15/12/2026",
+  "atualizado": "16/12/2026",
   "preliminar": {
    "Classe 8": [
     "2026-10",
