@@ -10,6 +10,7 @@ Junta em alerts/frasle_randon.json:
   "abcr_MMAA.xlsx" linkada em abcr.org.br.
 - comex: exportação e importação (Comex Stat) de material de fricção (SH4 6813: pastilhas e lonas) e de
   freios e servofreios e suas partes (SH6 8708.30).
+- receita_tri: receita líquida consolidada por trimestre de Tupy, Frasle e Randoncorp (CVM, dados abertos ITR/DFP).
 - cambio: médias mensais do dólar (PTAX/SGS 3698, Banco Central) e do peso mexicano em reais (dólar ÷ MXN por US$, FRED).
 - reboques_eua: pedidos líquidos e carteira de reboques nos EUA (ACT Research), lidos das notícias listadas
   na página de manchetes da ACT.
@@ -428,6 +429,78 @@ def cambio(s):
     return out or None
 
 
+# ------------------------------------------------------------------ receita trimestral (CVM ITR/DFP)
+TRI_EMP = {"TUPY3": r"\bTUPY\b", "FRAS3": r"FRAS.?LE", "RAPT4": r"RANDON"}
+
+
+def _dre_rows(s, tipo, ano):
+    """Linhas da conta 3.01 (receita líquida) da DRE consolidada nos dados abertos da CVM (ITR ou DFP)."""
+    r = s.get(f"https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/{tipo.upper()}/DADOS/{tipo}_cia_aberta_{ano}.zip", timeout=240)
+    if r.status_code == 404:
+        return []
+    r.raise_for_status()
+    z = zipfile.ZipFile(io.BytesIO(r.content))
+    nome = next((n for n in z.namelist() if "DRE_con" in n), None)
+    if not nome:
+        return []
+    out = []
+    for x in csv.DictReader(io.TextIOWrapper(z.open(nome), encoding="latin-1"), delimiter=";"):
+        if x.get("CD_CONTA") != "3.01" or x.get("ORDEM_EXERC") not in ("ÚLTIMO", "ULTIMO"):
+            continue
+        emp = next((t for t, pat in TRI_EMP.items() if re.search(pat, x.get("DENOM_CIA", ""), re.I)), None)
+        if emp:
+            out.append((emp, x))
+    return out
+
+
+def receita_trimestral(s, base):
+    """Receita líquida consolidada por trimestre (R$ mi). ITR traz o 1º ao 3º trimestre; o 4º é o ano (DFP) menos os
+    três primeiros. Baixa os arquivos no máximo uma vez por dia."""
+    hoje = datetime.now(BRT)
+    if base and (base.get("lido_em") or "")[:10] == hoje.date().isoformat():
+        return base
+    tri = {t: {} for t in TRI_EMP}
+    anual = {t: {} for t in TRI_EMP}
+    escolhido = {}
+    for ano in range(ANO_INI - 1, hoje.year + 1):
+        for tipo in ("itr", "dfp"):
+            try:
+                rows = _dre_rows(s, tipo, ano)
+            except Exception as e:
+                log(f"[AVISO] CVM {tipo.upper()} {ano}: {e}")
+                continue
+            for emp, x in rows:
+                ini, fim = x.get("DT_INI_EXERC", ""), x.get("DT_FIM_EXERC", "")
+                try:
+                    v = float(x["VL_CONTA"])
+                except (KeyError, ValueError):
+                    continue
+                esc = (x.get("ESCALA_MOEDA") or "").upper()
+                v = v / 1000 if esc.startswith("MIL") else v / 1e6  # → R$ milhões
+                chave = (emp, tipo, ini, fim)
+                ver = int(x.get("VERSAO") or 0)
+                if chave in escolhido and escolhido[chave] > ver:
+                    continue
+                escolhido[chave] = ver
+                d0 = datetime.strptime(ini, "%Y-%m-%d")
+                d1 = datetime.strptime(fim, "%Y-%m-%d")
+                meses = (d1.year - d0.year) * 12 + d1.month - d0.month + 1
+                if tipo == "itr" and meses == 3:
+                    tri[emp][f"{d1.year}T{(d1.month - 1) // 3 + 1}"] = round(v, 1)
+                elif tipo == "dfp" and meses == 12:
+                    anual[emp][d1.year] = v
+    for emp in TRI_EMP:
+        for a, v in anual[emp].items():
+            q = [tri[emp].get(f"{a}T{i}") for i in (1, 2, 3)]
+            if all(x is not None for x in q):
+                tri[emp][f"{a}T4"] = round(v - sum(q), 1)
+        tri[emp] = dict(sorted(tri[emp].items()))
+    log("[INFO] receita trimestral: " + ", ".join(f"{t} {len(v)} tri (último {max(v) if v else '–'})" for t, v in tri.items()))
+    if not any(tri.values()):
+        return base
+    return {"lido_em": hoje.isoformat(timespec="seconds"), "empresas": tri}
+
+
 def main():
     global DIAG
     ap = argparse.ArgumentParser()
@@ -439,7 +512,7 @@ def main():
     out = dict(base)
     for nome, fn in (("receita", lambda: receita(s, base.get("receita") or {})), ("abcr", lambda: abcr(s)),
                      ("comex", comex), ("reboques_eua", lambda: reboques_eua(s, base.get("reboques_eua"))),
-                     ("cambio", lambda: cambio(s))):
+                     ("cambio", lambda: cambio(s)), ("receita_tri", lambda: receita_trimestral(s, base.get("receita_tri")))):
         try:
             v = fn()
             if v:
@@ -448,7 +521,7 @@ def main():
             log(f"[ERRO] {nome}: {type(e).__name__}: {e}")
     out["updatedAt"] = datetime.now(BRT).isoformat(timespec="seconds")
     OUT.write_text(json.dumps(out, ensure_ascii=False), encoding="utf-8")
-    log(f"[OK] {OUT.name}: {', '.join(k for k in ('receita', 'abcr', 'comex', 'reboques_eua', 'cambio') if out.get(k))}.")
+    log(f"[OK] {OUT.name}: {', '.join(k for k in ('receita', 'abcr', 'comex', 'reboques_eua', 'cambio', 'receita_tri') if out.get(k))}.")
 
 
 if __name__ == "__main__":

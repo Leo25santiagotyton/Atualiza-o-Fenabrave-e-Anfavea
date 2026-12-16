@@ -89,7 +89,7 @@ def _slim_fras(fr):
     """Painel: sem a lista de protocolos lidos e com o Índice ABCR só desde 2016."""
     if not fr:
         return None
-    out = {k: v for k, v in fr.items() if k in ("receita", "abcr", "comex", "reboques_eua", "cambio", "updatedAt")}
+    out = {k: v for k, v in fr.items() if k in ("receita", "abcr", "comex", "reboques_eua", "cambio", "receita_tri", "updatedAt")}
     out["receita"] = {t: {k: v for k, v in (r or {}).items() if k != "protocolos"} for t, r in (fr.get("receita") or {}).items()}
     if fr.get("abcr"):
         out["abcr"] = dict(fr["abcr"], series={k: [p for p in v if p.get("mes", "") >= "2016-01"] for k, v in (fr["abcr"].get("series") or {}).items()})
