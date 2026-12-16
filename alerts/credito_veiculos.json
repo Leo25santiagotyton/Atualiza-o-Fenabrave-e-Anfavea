@@ -2181,50 +2181,14 @@
    "fonte": "relatório mensal Trillia/B3 (mil unidades)"
   }
  },
- "atualizado": "15/12/2026 06:59",
- "atualizadoAt": "2026-12-15T06:59:18-03:00",
+ "atualizado": "16/12/2026 02:53",
+ "atualizadoAt": "2026-12-16T02:53:09-03:00",
  "fontes": {
   "sgs": "https://www3.bcb.gov.br/sgspub/",
   "diaria": "https://www.bcb.gov.br/estatisticas/txjuros",
   "b3": "https://www.b3.com.br/pt_br/noticias/"
  },
  "diaria": [
-  {
-   "ini": "2026-05-26",
-   "fim": "2026-06-01",
-   "n": 41,
-   "media_am": 1.97,
-   "mediana_am": 1.83,
-   "media_aa": 26.67,
-   "mediana_aa": 24.24
-  },
-  {
-   "ini": "2026-05-27",
-   "fim": "2026-06-02",
-   "n": 41,
-   "media_am": 1.94,
-   "mediana_am": 1.83,
-   "media_aa": 26.21,
-   "mediana_aa": 24.33
-  },
-  {
-   "ini": "2026-05-28",
-   "fim": "2026-06-03",
-   "n": 38,
-   "media_am": 1.95,
-   "mediana_am": 1.85,
-   "media_aa": 26.39,
-   "mediana_aa": 24.63
-  },
-  {
-   "ini": "2026-05-29",
-   "fim": "2026-06-05",
-   "n": 37,
-   "media_am": 1.94,
-   "mediana_am": 1.83,
-   "media_aa": 26.22,
-   "mediana_aa": 24.33
-  },
   {
    "ini": "2026-06-01",
    "fim": "2026-06-08",
@@ -3313,6 +3277,24 @@
    "mediana_am": 1.85,
    "media_aa": 25.45,
    "mediana_aa": 24.65
+  },
+  {
+   "ini": "2026-11-24",
+   "fim": "2026-11-30",
+   "n": 42,
+   "media_am": 1.85,
+   "mediana_am": 1.83,
+   "media_aa": 24.95,
+   "mediana_aa": 24.36
+  },
+  {
+   "ini": "2026-11-25",
+   "fim": "2026-12-01",
+   "n": 41,
+   "media_am": 1.88,
+   "mediana_am": 1.84,
+   "media_aa": 25.33,
+   "mediana_aa": 24.41
   }
  ]
 }
