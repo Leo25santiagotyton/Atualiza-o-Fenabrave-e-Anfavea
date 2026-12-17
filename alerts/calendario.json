@@ -1717,9 +1717,21 @@
       "fonte": "https://investors.foresea.com/investors/senior-secured-notes/",
       "grupo": "Bonds",
       "short": "Cupom",
-      "status": "confirmado",
+      "status": "realizado",
       "ticker": "US262051AA36",
       "tipo": "cupom"
+    },
+    {
+      "data": "2026-12-17",
+      "empresa": "Frasle Mobility",
+      "evento": "Data-com JCP R$ 76,3 mi (R$ 0,274940/ação bruto); ex a partir de 18/12",
+      "fonte": "https://investidor10.com.br/acoes/link_comunicado/FRAS3/54725/",
+      "grupo": "Ações",
+      "obs": "Fato relevante: R$ 76.250.509,92 brutos (R$ 0,274940/ação); imputáveis aos dividendos de 2026 (AGO 2027). Notícia: https://visnoinvest.com.br/news/17104/fras-le-fras3-aprova-jcp-de-r-02749-por-acao-data-com-em-17-12",
+      "short": "Proventos",
+      "status": "confirmado",
+      "ticker": "FRAS3",
+      "tipo": "dividendos"
     },
     {
       "data": "2026-12-21",
@@ -1779,6 +1791,18 @@
       "status": "estimado",
       "ticker": "US67712MAB54",
       "tipo": "cupom"
+    },
+    {
+      "data": "2027-01-25",
+      "empresa": "Frasle Mobility",
+      "evento": "Pagamento JCP R$ 76,3 mi (R$ 0,274940/ação bruto)",
+      "fonte": "https://investidor10.com.br/acoes/link_comunicado/FRAS3/54725/",
+      "grupo": "Ações",
+      "obs": "Fato relevante: R$ 76.250.509,92 brutos (R$ 0,274940/ação); imputáveis aos dividendos de 2026 (AGO 2027). Notícia: https://visnoinvest.com.br/news/17104/fras-le-fras3-aprova-jcp-de-r-02749-por-acao-data-com-em-17-12",
+      "short": "Proventos",
+      "status": "confirmado",
+      "ticker": "FRAS3",
+      "tipo": "dividendos"
     },
     {
       "data": "2027-01-26",
@@ -2195,6 +2219,6 @@
       "tipo": "teleconferencia"
     }
   ],
-  "updatedAt": "2026-12-14T22:45:00Z",
-  "updatedLabel": "14/12/2026 19:45"
+  "updatedAt": "2026-12-17T22:45:00Z",
+  "updatedLabel": "17/12/2026 19:45"
 }
