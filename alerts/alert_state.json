@@ -3,6 +3,8 @@
   "levels": {
     "MOVI3": 4,
     "SIMH3": 2,
-    "JSLG3": 2
+    "JSLG3": 2,
+    "RAPT3": 2,
+    "RAPT4": 2
   }
 }
