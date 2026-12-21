@@ -1,9 +1,11 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "levels": {
-    "RAPT3": 4,
-    "AMOB3": 4,
+    "RAPT3": 8,
+    "JSLG3": 4,
     "MOVI3": 2,
-    "RAPT4": 2
+    "VAMO3": 2,
+    "RAPT4": 2,
+    "SIMH3": 2
   }
 }
