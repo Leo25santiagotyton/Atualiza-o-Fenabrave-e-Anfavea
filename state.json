@@ -35,6 +35,14 @@
   },
   "_eventos": [
     {
+      "id": "c827d5b76c7d",
+      "at": "2026-12-21T17:44:58-03:00",
+      "label": "21/12 17:44",
+      "fonte": "ACT Research · pedidos (EUA)",
+      "titulo": "Record Class 8 truck orders test supply chain capacity: ACT Research",
+      "link": "https://www.trucknews.com/equipment/record-class-8-truck-orders-test-supply-chain-capacity-act-research/1003226250/"
+    },
+    {
       "id": "a57bd0809b7c",
       "at": "2026-12-17T14:36:37-03:00",
       "label": "17/12 14:36",
@@ -292,8 +300,12 @@
     }
   ],
   "ACT Research - pedidos de caminhões (EUA)": {
-    "hash": "286e11d0eb5ea0aa3f5f6074b725ac7784b79d3f3ff89c351933dd5723a712e9",
+    "hash": "1cb57239ff2975614d951f47326f5a70b27dc3cf940d05913d4ced3fdb961157",
     "items": [
+      {
+        "text": "Record Class 8 truck orders test supply chain capacity: ACT Research",
+        "href": "https://www.trucknews.com/equipment/record-class-8-truck-orders-test-supply-chain-capacity-act-research/1003226250/"
+      },
       {
         "text": "ACT Research: Record Class 8 Orders Signal Demand Outpacing Supply in North American Commercial Vehicle Market",
         "href": "https://www.monitordaily.com/act-research-record-class-8-orders-signal-demand-outpacing-supply-in-north-american-commercial-vehicle-market/"
@@ -309,10 +321,6 @@
       {
         "text": "Class 8 truck orders hit a record as fleets end their wait",
         "href": "https://tlimagazine.com/news/class-8-truck-orders-hit-a-record-as-fleets-end-their-wait/"
-      },
-      {
-        "text": "ACT: Preliminary November Class 8 orders surge to record high",
-        "href": "https://www.thetrucker.com/trucking-news/business/act-preliminary-november-class-8-orders-surge-to-record-high"
       }
     ]
   },

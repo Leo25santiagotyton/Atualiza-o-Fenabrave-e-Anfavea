@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-21T17:20:32-03:00",
- "updatedLabel": "21/12/2026 17:20",
+ "updatedAt": "2026-12-21T17:45:27-03:00",
+ "updatedLabel": "21/12/2026 17:45",
  "fenabrave": {
   "url": "https://www.fenabrave.org.br/portal/files/2026_11_02.pdf",
   "periodo": "Novembro/2026",
@@ -262,6 +262,10 @@
    "url": "https://www.actresearch.net/resources/trends-headlines",
    "itens": [
     {
+     "text": "Record Class 8 truck orders test supply chain capacity: ACT Research",
+     "href": "https://www.trucknews.com/equipment/record-class-8-truck-orders-test-supply-chain-capacity-act-research/1003226250/"
+    },
+    {
      "text": "ACT Research: Record Class 8 Orders Signal Demand Outpacing Supply in North American Commercial Vehicle Market",
      "href": "https://www.monitordaily.com/act-research-record-class-8-orders-signal-demand-outpacing-supply-in-north-american-commercial-vehicle-market/"
     },
@@ -276,15 +280,19 @@
     {
      "text": "Class 8 truck orders hit a record as fleets end their wait",
      "href": "https://tlimagazine.com/news/class-8-truck-orders-hit-a-record-as-fleets-end-their-wait/"
-    },
-    {
-     "text": "ACT: Preliminary November Class 8 orders surge to record high",
-     "href": "https://www.thetrucker.com/trucking-news/business/act-preliminary-november-class-8-orders-surge-to-record-high"
     }
    ]
   }
  ],
  "eventos": [
+  {
+   "id": "c827d5b76c7d",
+   "at": "2026-12-21T17:44:58-03:00",
+   "label": "21/12 17:44",
+   "fonte": "ACT Research · pedidos (EUA)",
+   "titulo": "Record Class 8 truck orders test supply chain capacity: ACT Research",
+   "link": "https://www.trucknews.com/equipment/record-class-8-truck-orders-test-supply-chain-capacity-act-research/1003226250/"
+  },
   {
    "id": "a57bd0809b7c",
    "at": "2026-12-17T14:36:37-03:00",
@@ -596,19 +604,11 @@
    "fonte": "ACT Research · pedidos (EUA)",
    "titulo": "Classe 8 Set/2026 final: 18.700 pedidos (-10% a/a)",
    "link": "https://www.logisticsmgmt.com/article/preliminary_september_class_8_orders_see_mixed_results"
-  },
-  {
-   "id": "ca7295f05593",
-   "at": "2026-10-08T09:12:40-03:00",
-   "label": "08/10 09:12",
-   "fonte": "ANFAVEA",
-   "titulo": "Outubro/2026",
-   "link": "https://www.anfavea.com.br/cartas/carta485.pdf"
   }
  ],
  "act": {
   "fonte": "ACT Research (notícias de pedidos mensais; planilha ACT_Research_August.xlsx como base)",
-  "atualizado": "20/12/2026",
+  "atualizado": "21/12/2026",
   "preliminar": {
    "Classe 8": [
     "2026-10",
