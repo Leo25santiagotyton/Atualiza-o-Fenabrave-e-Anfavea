@@ -1729,7 +1729,7 @@
       "grupo": "Ações",
       "obs": "Fato relevante: R$ 76.250.509,92 brutos (R$ 0,274940/ação); imputáveis aos dividendos de 2026 (AGO 2027). Notícia: https://visnoinvest.com.br/news/17104/fras-le-fras3-aprova-jcp-de-r-02749-por-acao-data-com-em-17-12",
       "short": "Proventos",
-      "status": "confirmado",
+      "status": "realizado",
       "ticker": "FRAS3",
       "tipo": "dividendos"
     },
@@ -1744,6 +1744,18 @@
       "status": "confirmado",
       "ticker": "FRAS3",
       "tipo": "outro"
+    },
+    {
+      "data": "2026-12-23",
+      "empresa": "Movida",
+      "evento": "Data-com JCP (R$ 0,707601/ação bruto, estimado)",
+      "fonte": "https://visnoinvest.com.br/news/17266/movida-movi3-aprova-jcp-de-r-07076-por-acao-data-com-em-23-12",
+      "grupo": "Ações",
+      "obs": "JCP relativos a 2026: R$ 0,70760083816/ação (valor bruto estimado), para posição ao fim do pregão de 23/12/2026; data de pagamento ainda não informada.",
+      "short": "Proventos",
+      "status": "confirmado",
+      "ticker": "MOVI3",
+      "tipo": "dividendos"
     },
     {
       "data": "2026-12-28",
@@ -2219,6 +2231,6 @@
       "tipo": "teleconferencia"
     }
   ],
-  "updatedAt": "2026-12-17T22:45:00Z",
-  "updatedLabel": "17/12/2026 19:45"
+  "updatedAt": "2026-12-21T22:45:00Z",
+  "updatedLabel": "21/12/2026 19:45"
 }
