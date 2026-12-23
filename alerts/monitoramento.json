@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-23T14:58:15-03:00",
- "updatedLabel": "23/12/2026 14:58",
+ "updatedAt": "2026-12-23T15:37:21-03:00",
+ "updatedLabel": "23/12/2026 15:37",
  "fenabrave": {
   "url": "https://www.fenabrave.org.br/portal/files/2026_11_02.pdf",
   "periodo": "Novembro/2026",
@@ -236,7 +236,7 @@
    "url": "https://fred.stlouisfed.org/series/HTRUCKSSAAR",
    "itens": [
     {
-     "text": "Nov/2026 · 503,0 mil (anualizado) · m/m -1,9% · a/a +45,8%",
+     "text": "Nov/2026 · 497,0 mil (anualizado) · m/m -3,1% · a/a +44,1%",
      "href": "https://fred.stlouisfed.org/series/HTRUCKSSAAR#2026-11"
     },
     {
@@ -262,6 +262,14 @@
    "url": "https://www.actresearch.net/resources/trends-headlines",
    "itens": [
     {
+     "text": "November Class 8 orders set all-time record",
+     "href": "https://www.truckpartsandservice.com/business/outlook-and-benchmarking/article/16582689/november-class-8-orders-set-record-capacity-contracts-sharply"
+    },
+    {
+     "text": "ACT: Class 8 orders reach all-time high as medium-duty market recovery continues",
+     "href": "https://www.thetrucker.com/trucking-news/business/act-class-8-orders-reach-all-time-high-as-medium-duty-market-recovery-continues"
+    },
+    {
      "text": "Record Class 8 truck orders test supply chain capacity: ACT Research",
      "href": "https://www.trucknews.com/equipment/record-class-8-truck-orders-test-supply-chain-capacity-act-research/1003226250/"
     },
@@ -272,19 +280,35 @@
     {
      "text": "ACT: Record Class 8 orders signal demand outpacing supply",
      "href": "https://www.thetrucker.com/trucking-news/business/act-record-class-8-orders-signal-demand-outpacing-supply"
-    },
-    {
-     "text": "Class 8 New Truck Orders Climb",
-     "href": "https://www.moderntiredealer.com/commercial-business/news/55425121/class-8-new-truck-orders-climb"
-    },
-    {
-     "text": "Class 8 truck orders hit a record as fleets end their wait",
-     "href": "https://tlimagazine.com/news/class-8-truck-orders-hit-a-record-as-fleets-end-their-wait/"
     }
    ]
   }
  ],
  "eventos": [
+  {
+   "id": "20322926eb85",
+   "at": "2026-12-23T15:37:16-03:00",
+   "label": "23/12 15:37",
+   "fonte": "ACT Research · pedidos (EUA)",
+   "titulo": "ACT: Class 8 orders reach all-time high as medium-duty market recovery continues",
+   "link": "https://www.thetrucker.com/trucking-news/business/act-class-8-orders-reach-all-time-high-as-medium-duty-market-recovery-continues"
+  },
+  {
+   "id": "d814b9f1332b",
+   "at": "2026-12-23T15:37:16-03:00",
+   "label": "23/12 15:37",
+   "fonte": "ACT Research · pedidos (EUA)",
+   "titulo": "November Class 8 orders set all-time record",
+   "link": "https://www.truckpartsandservice.com/business/outlook-and-benchmarking/article/16582689/november-class-8-orders-set-record-capacity-contracts-sharply"
+  },
+  {
+   "id": "693a51492f05",
+   "at": "2026-12-23T15:37:16-03:00",
+   "label": "23/12 15:37",
+   "fonte": "FRED · vendas heavy trucks (EUA)",
+   "titulo": "Nov/2026 · 497,0 mil (anualizado) · m/m -3,1% · a/a +44,1%",
+   "link": "https://fred.stlouisfed.org/series/HTRUCKSSAAR#2026-11"
+  },
   {
    "id": "c827d5b76c7d",
    "at": "2026-12-21T17:44:58-03:00",
@@ -580,35 +604,11 @@
    "fonte": "FENABRAVE",
    "titulo": "Emplacamentos de veículos alcançam 2º. maior acumulado da série histórica e Fenabrave reav · 04/11/2026",
    "link": "https://www.fenabrave.org.br/portalv2/Noticia/17491"
-  },
-  {
-   "id": "6a061a1c6323",
-   "at": "2026-10-27T14:24:13-03:00",
-   "label": "27/10 14:24",
-   "fonte": "ACT Research · pedidos (EUA)",
-   "titulo": "ACT: Final Class 8 orders down in September",
-   "link": "https://www.thetrucker.com/trucking-news/business/act-final-class-8-orders-down-in-september"
-  },
-  {
-   "id": "b7b34fb7fdb3",
-   "at": "2026-10-26T15:10:19-03:00",
-   "label": "26/10 15:10",
-   "fonte": "ACT Research · pedidos (EUA)",
-   "titulo": "Class 8 Orders Slip as Trailer Demand Builds",
-   "link": "https://www.fleetequipmentmag.com/act-commercial-vehicle-outlook-class-8-trailers/"
-  },
-  {
-   "id": "85abab079efc",
-   "at": "2026-10-20T18:12:23-03:00",
-   "label": "20/10 18:12",
-   "fonte": "ACT Research · pedidos (EUA)",
-   "titulo": "Classe 8 Set/2026 final: 18.700 pedidos (-10% a/a)",
-   "link": "https://www.logisticsmgmt.com/article/preliminary_september_class_8_orders_see_mixed_results"
   }
  ],
  "act": {
   "fonte": "ACT Research (notícias de pedidos mensais; planilha ACT_Research_August.xlsx como base)",
-  "atualizado": "22/12/2026",
+  "atualizado": "23/12/2026",
   "preliminar": {
    "Classe 8": [
     "2026-10",
