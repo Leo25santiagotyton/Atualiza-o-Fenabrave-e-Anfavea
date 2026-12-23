@@ -35,6 +35,30 @@
   },
   "_eventos": [
     {
+      "id": "20322926eb85",
+      "at": "2026-12-23T15:37:16-03:00",
+      "label": "23/12 15:37",
+      "fonte": "ACT Research · pedidos (EUA)",
+      "titulo": "ACT: Class 8 orders reach all-time high as medium-duty market recovery continues",
+      "link": "https://www.thetrucker.com/trucking-news/business/act-class-8-orders-reach-all-time-high-as-medium-duty-market-recovery-continues"
+    },
+    {
+      "id": "d814b9f1332b",
+      "at": "2026-12-23T15:37:16-03:00",
+      "label": "23/12 15:37",
+      "fonte": "ACT Research · pedidos (EUA)",
+      "titulo": "November Class 8 orders set all-time record",
+      "link": "https://www.truckpartsandservice.com/business/outlook-and-benchmarking/article/16582689/november-class-8-orders-set-record-capacity-contracts-sharply"
+    },
+    {
+      "id": "693a51492f05",
+      "at": "2026-12-23T15:37:16-03:00",
+      "label": "23/12 15:37",
+      "fonte": "FRED · vendas heavy trucks (EUA)",
+      "titulo": "Nov/2026 · 497,0 mil (anualizado) · m/m -3,1% · a/a +44,1%",
+      "link": "https://fred.stlouisfed.org/series/HTRUCKSSAAR#2026-11"
+    },
+    {
       "id": "c827d5b76c7d",
       "at": "2026-12-21T17:44:58-03:00",
       "label": "21/12 17:44",
@@ -300,8 +324,16 @@
     }
   ],
   "ACT Research - pedidos de caminhões (EUA)": {
-    "hash": "1cb57239ff2975614d951f47326f5a70b27dc3cf940d05913d4ced3fdb961157",
+    "hash": "f94369f20ef8a55d03fc3e5254754348753edc6dea2c0973ce84c558baf15215",
     "items": [
+      {
+        "text": "November Class 8 orders set all-time record",
+        "href": "https://www.truckpartsandservice.com/business/outlook-and-benchmarking/article/16582689/november-class-8-orders-set-record-capacity-contracts-sharply"
+      },
+      {
+        "text": "ACT: Class 8 orders reach all-time high as medium-duty market recovery continues",
+        "href": "https://www.thetrucker.com/trucking-news/business/act-class-8-orders-reach-all-time-high-as-medium-duty-market-recovery-continues"
+      },
       {
         "text": "Record Class 8 truck orders test supply chain capacity: ACT Research",
         "href": "https://www.trucknews.com/equipment/record-class-8-truck-orders-test-supply-chain-capacity-act-research/1003226250/"
@@ -313,22 +345,14 @@
       {
         "text": "ACT: Record Class 8 orders signal demand outpacing supply",
         "href": "https://www.thetrucker.com/trucking-news/business/act-record-class-8-orders-signal-demand-outpacing-supply"
-      },
-      {
-        "text": "Class 8 New Truck Orders Climb",
-        "href": "https://www.moderntiredealer.com/commercial-business/news/55425121/class-8-new-truck-orders-climb"
-      },
-      {
-        "text": "Class 8 truck orders hit a record as fleets end their wait",
-        "href": "https://tlimagazine.com/news/class-8-truck-orders-hit-a-record-as-fleets-end-their-wait/"
       }
     ]
   },
   "FRED - vendas de caminhões pesados (EUA)": {
-    "hash": "55ba1b0ef9edce5b6629f371a49f1833825da9abc9d5db12e50c7b49833b25a7",
+    "hash": "7d2215ce8fa4e0177eb830f9e044a6fd348b5363a527f0396521aa71faedb935",
     "items": [
       {
-        "text": "Nov/2026 · 503,0 mil (anualizado) · m/m -1,9% · a/a +45,8%",
+        "text": "Nov/2026 · 497,0 mil (anualizado) · m/m -3,1% · a/a +44,1%",
         "href": "https://fred.stlouisfed.org/series/HTRUCKSSAAR#2026-11"
       },
       {
