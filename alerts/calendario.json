@@ -1741,19 +1741,31 @@
       "grupo": "Ações",
       "obs": "Comunicado ao mercado da companhia.",
       "short": "Última divulgação de r",
-      "status": "confirmado",
+      "status": "realizado",
       "ticker": "FRAS3",
       "tipo": "outro"
     },
     {
       "data": "2026-12-23",
+      "empresa": "JSL",
+      "evento": "Data-com JCP R$ 103,6 mi (R$ 0,363291/ação bruto); ex a partir de 28/12",
+      "fonte": "https://visnoinvest.com.br/news/17237/jsl-jslg3-aprova-jcp-de-r-03633-por-acao-data-com-em-23-12",
+      "grupo": "Ações",
+      "obs": "JCP relativos a 2026: ~R$ 103,6 mi, R$ 0,36329143/ação bruto (R$ 0,29922168 líquido); data-com 23/12/2026, ex a partir de 28/12; pagamento até 29/01/2027. Notícia: https://www.meusdividendos.com/news/jslg3-aprova-jcp-de-r-036-por-acao-e-paga-em-janeiro-de-2027",
+      "short": "Proventos",
+      "status": "realizado",
+      "ticker": "JSLG3",
+      "tipo": "dividendos"
+    },
+    {
+      "data": "2026-12-23",
       "empresa": "Movida",
-      "evento": "Data-com JCP (R$ 0,707601/ação bruto, estimado)",
+      "evento": "Data-com JCP R$ 300 mi (R$ 0,707601/ação bruto, estimado); ex a partir de 28/12",
       "fonte": "https://visnoinvest.com.br/news/17266/movida-movi3-aprova-jcp-de-r-07076-por-acao-data-com-em-23-12",
       "grupo": "Ações",
-      "obs": "JCP relativos a 2026: R$ 0,70760083816/ação (valor bruto estimado), para posição ao fim do pregão de 23/12/2026; data de pagamento ainda não informada.",
+      "obs": "JCP relativos a 2026: ~R$ 300,15 mi, R$ 0,70760083816/ação (valor bruto estimado, excluindo tesouraria), para posição ao fim do pregão de 23/12/2026; pagamento até 31/12/2027 (https://infomoney.com.br/mercados/movida-movi3-anuncia-proventos-de-r-300-milhoes-veja-quem-tem-direito; https://investidor10.com.br/noticias/movida-movi3-aprova-r-300-milhoes-em-jcp-e-quer-fazer-aumento-de-capital-veja-124593/).",
       "short": "Proventos",
-      "status": "confirmado",
+      "status": "realizado",
       "ticker": "MOVI3",
       "tipo": "dividendos"
     },
@@ -1767,6 +1779,30 @@
       "short": "Proventos",
       "status": "confirmado",
       "ticker": "JSLG3",
+      "tipo": "dividendos"
+    },
+    {
+      "data": "2026-12-28",
+      "empresa": "Localiza",
+      "evento": "Data-com JCP R$ 632,7 mi (R$ 0,581012/ação bruto); ex a partir de 29/12",
+      "fonte": "https://moneytimes.com.br/localiza-rent3-aprova-pagamento-de-r-6327-milhoes-em-jcp-veja-quem-tem-direito",
+      "grupo": "Ações",
+      "obs": "Aprovado em 21/12/2026: R$ 632.682.547,24 brutos (R$ 0,581011603/ação, sujeito a ajuste por ações em tesouraria); data-com 28/12/2026, ex a partir de 29/12; pagamento em 17/02/2027. Notícia: https://investidor10.com.br/noticias/localiza-rent3-aprova-pagamento-de-r-632-7-milhoes-em-jcp-veja-se-tem-direito-124624/",
+      "short": "Proventos",
+      "status": "confirmado",
+      "ticker": "RENT3",
+      "tipo": "dividendos"
+    },
+    {
+      "data": "2026-12-28",
+      "empresa": "Vamos",
+      "evento": "Data-com JCP R$ 240 mi (R$ 0,196427/ação bruto); ex a partir de 29/12",
+      "fonte": "https://moneytimes.com.br/vamos-vamo3-aprova-pagamento-de-r-240-milhoes-em-jcp-veja-quem-tem-direito",
+      "grupo": "Ações",
+      "obs": "Aprovado em 21/12/2026: R$ 240 mi brutos (R$ 0,19642717547/ação), imputados ao dividendo mínimo de 2026; data-com 28/12/2026, ex a partir de 29/12; pagamento em 01/04/2027. Notícia: https://visnoinvest.com.br/news/17298/vamos-vamo3-aprova-jcp-de-r-01964-por-acao-data-com-em-28-12",
+      "short": "Proventos",
+      "status": "confirmado",
+      "ticker": "VAMO3",
       "tipo": "dividendos"
     },
     {
@@ -1839,6 +1875,18 @@
       "tipo": "cupom"
     },
     {
+      "data": "2027-01-29",
+      "empresa": "JSL",
+      "evento": "Pagamento JCP R$ 103,6 mi (R$ 0,363291/ação bruto) (até 29/01)",
+      "fonte": "https://visnoinvest.com.br/news/17237/jsl-jslg3-aprova-jcp-de-r-03633-por-acao-data-com-em-23-12",
+      "grupo": "Ações",
+      "obs": "JCP relativos a 2026: ~R$ 103,6 mi, R$ 0,36329143/ação bruto (R$ 0,29922168 líquido); data-com 23/12/2026, ex a partir de 28/12; pagamento até 29/01/2027. Notícia: https://www.meusdividendos.com/news/jslg3-aprova-jcp-de-r-036-por-acao-e-paga-em-janeiro-de-2027",
+      "short": "Proventos",
+      "status": "confirmado",
+      "ticker": "JSLG3",
+      "tipo": "dividendos"
+    },
+    {
       "data": "2027-02-03",
       "empresa": "Constellation",
       "evento": "1º cupom semestral da 7,70% 2033",
@@ -1872,6 +1920,18 @@
       "status": "estimado",
       "ticker": "US100018AC46",
       "tipo": "resultado"
+    },
+    {
+      "data": "2027-02-17",
+      "empresa": "Localiza",
+      "evento": "Pagamento JCP R$ 632,7 mi (R$ 0,581012/ação bruto)",
+      "fonte": "https://moneytimes.com.br/localiza-rent3-aprova-pagamento-de-r-6327-milhoes-em-jcp-veja-quem-tem-direito",
+      "grupo": "Ações",
+      "obs": "Aprovado em 21/12/2026: R$ 632.682.547,24 brutos (R$ 0,581011603/ação, sujeito a ajuste por ações em tesouraria); data-com 28/12/2026, ex a partir de 29/12; pagamento em 17/02/2027. Notícia: https://investidor10.com.br/noticias/localiza-rent3-aprova-pagamento-de-r-632-7-milhoes-em-jcp-veja-se-tem-direito-124624/",
+      "short": "Proventos",
+      "status": "confirmado",
+      "ticker": "RENT3",
+      "tipo": "dividendos"
     },
     {
       "data": "2027-02-18",
@@ -2100,6 +2160,18 @@
       "tipo": "resultado"
     },
     {
+      "data": "2027-04-01",
+      "empresa": "Vamos",
+      "evento": "Pagamento JCP R$ 240 mi (R$ 0,196427/ação bruto)",
+      "fonte": "https://moneytimes.com.br/vamos-vamo3-aprova-pagamento-de-r-240-milhoes-em-jcp-veja-quem-tem-direito",
+      "grupo": "Ações",
+      "obs": "Aprovado em 21/12/2026: R$ 240 mi brutos (R$ 0,19642717547/ação), imputados ao dividendo mínimo de 2026; data-com 28/12/2026, ex a partir de 29/12; pagamento em 01/04/2027. Notícia: https://visnoinvest.com.br/news/17298/vamos-vamo3-aprova-jcp-de-r-01964-por-acao-data-com-em-28-12",
+      "short": "Proventos",
+      "status": "confirmado",
+      "ticker": "VAMO3",
+      "tipo": "dividendos"
+    },
+    {
       "data": "2027-04-11",
       "empresa": "Movida Europe",
       "evento": "Cupom semestral da 7,85% 2029",
@@ -2229,8 +2301,20 @@
       "status": "confirmado",
       "ticker": "RAPT4",
       "tipo": "teleconferencia"
+    },
+    {
+      "data": "2027-12-31",
+      "empresa": "Movida",
+      "evento": "Pagamento JCP R$ 300 mi (R$ 0,707601/ação bruto, estimado) (até 31/12/2027)",
+      "fonte": "https://investidor10.com.br/noticias/movida-movi3-aprova-r-300-milhoes-em-jcp-e-quer-fazer-aumento-de-capital-veja-124593/",
+      "grupo": "Ações",
+      "obs": "Prazo-limite informado no anúncio de 18/12/2026; data-com 23/12/2026. Data exata ainda não definida (https://infomoney.com.br/mercados/movida-movi3-anuncia-proventos-de-r-300-milhoes-veja-quem-tem-direito).",
+      "short": "Proventos",
+      "status": "confirmado",
+      "ticker": "MOVI3",
+      "tipo": "dividendos"
     }
   ],
-  "updatedAt": "2026-12-21T22:45:00Z",
-  "updatedLabel": "21/12/2026 19:45"
+  "updatedAt": "2026-12-24T22:45:00Z",
+  "updatedLabel": "24/12/2026 19:45"
 }
