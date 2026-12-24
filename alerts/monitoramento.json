@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-24T13:05:48-03:00",
- "updatedLabel": "24/12/2026 13:05",
+ "updatedAt": "2026-12-24T14:50:21-03:00",
+ "updatedLabel": "24/12/2026 14:50",
  "fenabrave": {
   "url": "https://www.fenabrave.org.br/portal/files/2026_11_02.pdf",
   "periodo": "Novembro/2026",
@@ -6812,7 +6812,7 @@
   "fipe": null
  },
  "usados": {
-  "updatedAt": "2026-12-23T20:44:35-03:00",
+  "updatedAt": "2026-12-24T14:47:19-03:00",
   "fonte": "FENAUTO (press releases)",
   "meses": [
    {
@@ -11222,7 +11222,7 @@
     }
    ]
   },
-  "gerado_em": "2026-12-23T20:44:39-03:00",
+  "gerado_em": "2026-12-24T14:47:22-03:00",
   "share": {
    "titulo": "Market share em semirreboques · emplacamentos no Brasil",
    "fonte": "Randoncorp, Apresentação Institucional / Videoconferência de Resultados 2T26, slide \"Histórico Market Share\" (p. 45) e \"Market Share Trimestral\" (p. 44)",
@@ -13586,7 +13586,7 @@
     "fonte": "https://www.thetrucker.com/trucking-news/business/act-november-u-s-trailer-backlogs-remained-healthy-industry-facing-early-cycle-supply-chain-hurdles"
    }
   },
-  "updatedAt": "2026-12-23T20:47:42-03:00",
+  "updatedAt": "2026-12-24T14:50:21-03:00",
   "cambio": {
    "usd": {
     "2022-01": 5.5341,
@@ -13651,7 +13651,7 @@
    }
   },
   "receita_tri": {
-   "lido_em": "2026-12-23T14:58:10-03:00",
+   "lido_em": "2026-12-24T14:50:17-03:00",
    "empresas": {
     "TUPY3": {
      "2022T1": 2364.3,
