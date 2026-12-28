@@ -1777,7 +1777,7 @@
       "grupo": "Ações",
       "obs": "Total de R$ 421,1 mi em duas parcelas; base acionária de 29/12/2025.",
       "short": "Proventos",
-      "status": "confirmado",
+      "status": "realizado",
       "ticker": "JSLG3",
       "tipo": "dividendos"
     },
@@ -1789,7 +1789,7 @@
       "grupo": "Ações",
       "obs": "Aprovado em 21/12/2026: R$ 632.682.547,24 brutos (R$ 0,581011603/ação, sujeito a ajuste por ações em tesouraria); data-com 28/12/2026, ex a partir de 29/12; pagamento em 17/02/2027. Notícia: https://investidor10.com.br/noticias/localiza-rent3-aprova-pagamento-de-r-632-7-milhoes-em-jcp-veja-se-tem-direito-124624/",
       "short": "Proventos",
-      "status": "confirmado",
+      "status": "realizado",
       "ticker": "RENT3",
       "tipo": "dividendos"
     },
@@ -1801,7 +1801,7 @@
       "grupo": "Ações",
       "obs": "Aprovado em 21/12/2026: R$ 240 mi brutos (R$ 0,19642717547/ação), imputados ao dividendo mínimo de 2026; data-com 28/12/2026, ex a partir de 29/12; pagamento em 01/04/2027. Notícia: https://visnoinvest.com.br/news/17298/vamos-vamo3-aprova-jcp-de-r-01964-por-acao-data-com-em-28-12",
       "short": "Proventos",
-      "status": "confirmado",
+      "status": "realizado",
       "ticker": "VAMO3",
       "tipo": "dividendos"
     },
@@ -2315,6 +2315,6 @@
       "tipo": "dividendos"
     }
   ],
-  "updatedAt": "2026-12-24T22:45:00Z",
-  "updatedLabel": "24/12/2026 19:45"
+  "updatedAt": "2026-12-28T22:45:00Z",
+  "updatedLabel": "28/12/2026 19:45"
 }
