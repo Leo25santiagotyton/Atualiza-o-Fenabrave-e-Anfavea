@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-28T18:07:52-03:00",
- "updatedLabel": "28/12/2026 18:07",
+ "updatedAt": "2026-12-28T18:35:29-03:00",
+ "updatedLabel": "28/12/2026 18:35",
  "fenabrave": {
   "url": "https://www.fenabrave.org.br/portal/files/2026_11_02.pdf",
   "periodo": "Novembro/2026",
@@ -6932,7 +6932,7 @@
   "fipe": null
  },
  "usados": {
-  "updatedAt": "2026-12-25T20:27:10-03:00",
+  "updatedAt": "2026-12-28T18:32:23-03:00",
   "fonte": "FENAUTO (press releases)",
   "meses": [
    {
@@ -11412,7 +11412,7 @@
     }
    ]
   },
-  "gerado_em": "2026-12-25T20:27:23-03:00",
+  "gerado_em": "2026-12-28T18:32:26-03:00",
   "share": {
    "titulo": "Market share em semirreboques · emplacamentos no Brasil",
    "fonte": "Randoncorp, Apresentação Institucional / Videoconferência de Resultados 2T26, slide \"Histórico Market Share\" (p. 45) e \"Market Share Trimestral\" (p. 44)",
@@ -11628,7 +11628,7 @@
      "2025-08": 1134.2,
      "2025-09": 1092.1,
      "2025-10": 1218.4,
-     "2025-11": 1080.0,
+     "2025-11": 1074.3,
      "2026-01": 919.9,
      "2026-02": 990.5,
      "2026-03": 1163.6,
@@ -11638,15 +11638,16 @@
      "2026-07": 1227.9,
      "2026-08": 1185.2,
      "2026-09": 1129.7,
-     "2026-10": 1185.4
+     "2026-10": 1185.4,
+     "2026-11": 1118.2
     },
     "nome": "Randoncorp",
     "ultimo_comunicado": {
-     "data": "2026-11-23",
-     "assunto": "Divulgação Receita Out/2026",
-     "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592288&numSequencia=1116994&numVersao=1"
+     "data": "2026-12-21",
+     "assunto": "Divulgação Receita Nov/2026",
+     "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602869&numSequencia=1127575&numVersao=1"
     },
-    "ultimo": "2026-10"
+    "ultimo": "2026-11"
    }
   },
   "abcr": {
@@ -13776,7 +13777,7 @@
     "fonte": "https://www.thetrucker.com/trucking-news/business/act-november-u-s-trailer-backlogs-remained-healthy-industry-facing-early-cycle-supply-chain-hurdles"
    }
   },
-  "updatedAt": "2026-12-25T20:30:13-03:00",
+  "updatedAt": "2026-12-28T18:35:29-03:00",
   "cambio": {
    "usd": {
     "2022-01": 5.5341,
@@ -13841,7 +13842,7 @@
    }
   },
   "receita_tri": {
-   "lido_em": "2026-12-25T14:51:49-03:00",
+   "lido_em": "2026-12-28T18:35:23-03:00",
    "empresas": {
     "TUPY3": {
      "2022T1": 2364.3,
