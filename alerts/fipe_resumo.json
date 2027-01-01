@@ -1,7 +1,7 @@
 {
- "ref": 340,
- "mes": "dezembro/2026",
- "mes_anterior": "novembro/2026",
+ "ref": 341,
+ "mes": "janeiro/2027",
+ "mes_anterior": "dezembro/2026",
  "colunas": [
   "Hatch",
   "Sedã",
@@ -12,6 +12,29 @@
   "Moto"
  ],
  "mensal": [
+  {
+   "ref": 341,
+   "mes": "janeiro/2027",
+   "curto": "jan/27",
+   "var": {
+    "Hatch": -1.0105317265359126,
+    "Sedã": -1.1087825022581321,
+    "SUV": -2.035053734939507,
+    "Picape": -1.6528024372705397,
+    "Leves": -1.5876833692513803,
+    "Caminhão": -0.23222307933722375,
+    "Moto": -0.541156355196859
+   },
+   "n": {
+    "Hatch": 13,
+    "Sedã": 12,
+    "SUV": 27,
+    "Picape": 17,
+    "Leves": 69,
+    "Caminhão": 21,
+    "Moto": 24
+   }
+  },
   {
    "ref": 340,
    "mes": "dezembro/2026",
@@ -264,69 +287,46 @@
     "Caminhão": 10,
     "Moto": 14
    }
-  },
-  {
-   "ref": 329,
-   "mes": "janeiro/2026",
-   "curto": "jan/26",
-   "var": {
-    "Hatch": -1.0496658203250298,
-    "Sedã": 0.09350763774176318,
-    "SUV": -0.31085230160109445,
-    "Picape": -0.726358311316655,
-    "Leves": -0.6095961726725774,
-    "Caminhão": -2.353537767608771,
-    "Moto": 0.31147082609124244
-   },
-   "n": {
-    "Hatch": 10,
-    "Sedã": 5,
-    "SUV": 5,
-    "Picape": 5,
-    "Leves": 25,
-    "Caminhão": 1,
-    "Moto": 9
-   }
   }
  ],
  "acumulado": {
   "Hatch": {
-   "var": -6.322955358623705,
+   "var": -6.285906810164765,
    "meses": 12
   },
   "Sedã": {
-   "var": -6.658696430942435,
+   "var": -7.779881326789761,
    "meses": 12
   },
   "SUV": {
-   "var": -7.711723711965646,
+   "var": -9.30792131150352,
    "meses": 12
   },
   "Picape": {
-   "var": -8.231102610906271,
+   "var": -9.087510762004458,
    "meses": 12
   },
   "Leves": {
-   "var": -7.555270108875279,
+   "var": -8.465005890357546,
    "meses": 12
   },
   "Caminhão": {
-   "var": -13.996805138741186,
+   "var": -12.128433911289282,
    "meses": 12
   },
   "Moto": {
-   "var": -2.547333205085578,
+   "var": -3.3756611312348417,
    "meses": 12
   }
  },
  "preco_medio": {
-  "Hatch": 81883.15384615384,
-  "Sedã": 111701.16666666667,
-  "SUV": 135011.1851851852,
-  "Picape": 170263.5294117647,
-  "Leves": 129633.0,
-  "Caminhão": 576595.4761904762,
-  "Moto": 19998.0
+  "Hatch": 81147.30769230769,
+  "Sedã": 110229.16666666667,
+  "SUV": 132180.14814814815,
+  "Picape": 167495.0588235294,
+  "Leves": 127448.47826086957,
+  "Caminhão": 574316.0476190476,
+  "Moto": 19888.125
  },
  "itens": {
   "Hatch": 13,
@@ -337,89 +337,89 @@
   "Caminhão": 21,
   "Moto": 24
  },
- "resumo": "Na tabela FIPE de dezembro/2026, a cesta de veículos leves caiu (-1,24%) frente a novembro/2026. Entre os segmentos, menor queda: Moto (-0,24%); maior queda: SUV (-1,41%). Caminhões: -0,81%. Acumulado em 12 meses (leves): -7,6%.",
- "gerado_em": "2026-12-11T08:30:19-03:00",
+ "resumo": "Na tabela FIPE de janeiro/2027, a cesta de veículos leves caiu (-1,59%) frente a dezembro/2026. Entre os segmentos, menor queda: Caminhão (-0,23%); maior queda: SUV (-2,04%). Motos: -0,54%. Acumulado em 12 meses (leves): -8,5%.",
+ "gerado_em": "2027-01-01T15:59:28-03:00",
  "maiores_altas": [
   {
-   "nome": "Mercedes-Benz Atego",
-   "versao": "Atego 2429 6x2 2p (diesel)(E6)",
+   "nome": "Volvo VM",
+   "versao": "VM 360 6x2 2p (diesel)(E6)",
    "segmento": "Caminhão",
    "ano": "2024",
-   "preco": 450821.0,
+   "preco": 437653.0,
    "var": 3.5
-  },
-  {
-   "nome": "VW Nivus",
-   "versao": "Nivus Comfortline 1.0 200 TSI Flex Aut.",
-   "segmento": "SUV",
-   "ano": "2027 Flex",
-   "preco": 137113.0,
-   "var": 3.5
-  },
-  {
-   "nome": "Honda Biz",
-   "versao": "BIZ 125 ES/ 125 ES FLEX",
-   "segmento": "Moto",
-   "ano": "2027",
-   "preco": 15748.0,
-   "var": 2.79
   },
   {
    "nome": "Honda CG 160",
-   "versao": "CG 160 START",
+   "versao": "CG 160 CARGO Flex",
    "segmento": "Moto",
    "ano": "2026",
-   "preco": 18959.0,
-   "var": 2.71
+   "preco": 20086.0,
+   "var": 3.5
   },
   {
    "nome": "Mercedes-Benz Accelo",
    "versao": "Accelo 817 4x2 2p (diesel)(E6)",
    "segmento": "Caminhão",
    "ano": "2024",
-   "preco": 292854.0,
-   "var": 1.88
+   "preco": 302412.0,
+   "var": 3.26
+  },
+  {
+   "nome": "Yamaha Crosser 150",
+   "versao": "XTZ 150 CROSSER Z WOLVERINE",
+   "segmento": "Moto",
+   "ano": "2027",
+   "preco": 24052.0,
+   "var": 3.03
+  },
+  {
+   "nome": "Chevrolet Onix Plus",
+   "versao": "ONIX SEDAN Plus 1.0 12V Mec.",
+   "segmento": "Sedã",
+   "ano": "2027 Flex",
+   "preco": 92150.0,
+   "var": 2.72
   }
  ],
  "maiores_quedas": [
   {
-   "nome": "VW Constellation",
-   "versao": "25.480 Constellation 6x2 2p (diesel)(E6)",
-   "segmento": "Caminhão",
-   "ano": "2027",
-   "preco": 650200.0,
-   "var": -5.4
+   "nome": "Toyota Corolla",
+   "versao": "Corolla Altis 1.8 16V Aut. (Híbrido)",
+   "segmento": "Sedã",
+   "ano": "2025 Híbrido",
+   "preco": 162562.0,
+   "var": -3.5
   },
   {
-   "nome": "VW T-Cross",
-   "versao": "T-Cross Comfor. 200 TSI 1.0 Flex 5p Aut.",
-   "segmento": "SUV",
-   "ano": "2027 Flex",
-   "preco": 142865.0,
-   "var": -4.65
-  },
-  {
-   "nome": "Fiat Toro",
-   "versao": "Toro Freedom 1.3 T270 4x2 Flex Aut.",
+   "nome": "Mitsubishi L200",
+   "versao": "L200 Tri. Outd. GLX 2.4 CD 4x4 Die. Mec.",
    "segmento": "Picape",
-   "ano": "2027 Flex",
-   "preco": 152145.0,
-   "var": -4.14
+   "ano": "2025 Diesel",
+   "preco": 173069.0,
+   "var": -3.5
   },
   {
-   "nome": "Honda Biz",
-   "versao": "BIZ 125 EX/ 125 EX FLEX",
-   "segmento": "Moto",
-   "ano": "2015",
-   "preco": 11847.0,
-   "var": -3.51
+   "nome": "Jeep Renegade",
+   "versao": "Renegade SAHARA T270 1.3 TB 4x2 Flex Aut",
+   "segmento": "SUV",
+   "ano": "2026 Flex",
+   "preco": 127503.0,
+   "var": -3.5
   },
   {
-   "nome": "Hyundai Creta",
-   "versao": "Creta Platinum 1.0 TB 12V Flex Aut.",
+   "nome": "Chevrolet Tracker",
+   "versao": "TRACKER 1.0 Turbo 12V Flex Aut.",
    "segmento": "SUV",
    "ano": "2027 Flex",
-   "preco": 157083.0,
+   "preco": 112316.0,
+   "var": -3.5
+  },
+  {
+   "nome": "Jeep Compass",
+   "versao": "COMPASS Black Hurricane 2.0 4x4 TB Aut.",
+   "segmento": "SUV",
+   "ano": "2026 Gasolina",
+   "preco": 193811.0,
    "var": -3.5
   }
  ]
