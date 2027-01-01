@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-31T22:53:29-03:00",
- "updatedLabel": "31/12/2026 22:53",
+ "updatedAt": "2027-01-01T14:09:56-03:00",
+ "updatedLabel": "01/01/2027 14:09",
  "fenabrave": {
   "url": "https://www.fenabrave.org.br/portal/files/2026_11_02.pdf",
   "periodo": "Novembro/2026",
@@ -286,6 +286,14 @@
  ],
  "eventos": [
   {
+   "id": "978a71da7779",
+   "at": "2027-01-01T14:09:56-03:00",
+   "label": "01/01 14:09",
+   "fonte": "Chuva × Priner",
+   "titulo": "dez/26 fechou com 135 mm em média nos pontos da Priner (ponderado pela relevância), -17,7% contra o normal do mês",
+   "link": "https://open-meteo.com/"
+  },
+  {
    "id": "bb0edd09d295",
    "at": "2026-12-28T19:20:35-03:00",
    "label": "28/12 19:20",
@@ -460,14 +468,6 @@
    "fonte": "FENABRAVE",
    "titulo": "Emplacamentos de Novembro/2026 — tabela por segmento",
    "link": "https://www.fenabrave.org.br/portal/files/2026_11_02.pdf"
-  },
-  {
-   "id": "f4c6d9873728",
-   "at": "2026-12-02T17:13:31-03:00",
-   "label": "02/12 17:13",
-   "fonte": "Chuva × Priner",
-   "titulo": "nov/26 fechou com 193 mm em média nos pontos da Priner (ponderado pela relevância), +26,3% contra o normal do mês",
-   "link": "https://open-meteo.com/"
   },
   {
    "id": "2f4fa159dab7",
@@ -11561,7 +11561,8 @@
   "bb36f17f4180": "2026-11-27T18:07:47-03:00",
   "f4c6d9873728": "2026-12-02T17:13:31-03:00",
   "95c5ab0bba6b": "2026-12-11T02:47:34-03:00",
-  "bb0edd09d295": "2026-12-28T19:20:35-03:00"
+  "bb0edd09d295": "2026-12-28T19:20:35-03:00",
+  "978a71da7779": "2027-01-01T14:09:56-03:00"
  },
  "frasle": {
   "receita": {
