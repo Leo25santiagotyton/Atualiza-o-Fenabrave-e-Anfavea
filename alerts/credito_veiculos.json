@@ -2192,23 +2192,14 @@
    "fonte": "relatório mensal Trillia/B3 (mil unidades)"
   }
  },
- "atualizado": "01/01/2027 16:45",
- "atualizadoAt": "2027-01-01T16:45:53-03:00",
+ "atualizado": "01/01/2027 22:10",
+ "atualizadoAt": "2027-01-01T22:10:57-03:00",
  "fontes": {
   "sgs": "https://www3.bcb.gov.br/sgspub/",
   "diaria": "https://www.bcb.gov.br/estatisticas/txjuros",
   "b3": "https://www.b3.com.br/pt_br/noticias/"
  },
  "diaria": [
-  {
-   "ini": "2026-06-15",
-   "fim": "2026-06-19",
-   "n": 37,
-   "media_am": 1.95,
-   "mediana_am": 1.82,
-   "media_aa": 26.38,
-   "mediana_aa": 24.22
-  },
   {
    "ini": "2026-06-16",
    "fim": "2026-06-22",
