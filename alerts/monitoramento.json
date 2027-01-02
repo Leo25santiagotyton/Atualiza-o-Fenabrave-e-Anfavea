@@ -1,6 +1,6 @@
 {
- "updatedAt": "2027-01-02T13:04:04-03:00",
- "updatedLabel": "02/01/2027 13:04",
+ "updatedAt": "2027-01-02T14:51:44-03:00",
+ "updatedLabel": "02/01/2027 14:51",
  "fenabrave": {
   "url": "https://www.fenabrave.org.br/portal/files/2026_11_02.pdf",
   "periodo": "Novembro/2026",
@@ -287,8 +287,8 @@
  "eventos": [
   {
    "id": "4a990074a565",
-   "at": "2027-01-01T23:23:40-03:00",
-   "label": "01/01 23:23",
+   "at": "2027-01-02T14:29:10-03:00",
+   "label": "02/01 14:29",
    "fonte": "FIPE",
    "titulo": "Tabela de janeiro/2027 publicada — Na tabela FIPE de janeiro/2027, a cesta de veículos leves caiu (-1,59%) frente a dezembro/2026",
    "link": "https://veiculos.fipe.org.br/"
@@ -608,7 +608,7 @@
  ],
  "act": {
   "fonte": "ACT Research (notícias de pedidos mensais; planilha ACT_Research_August.xlsx como base)",
-  "atualizado": "01/01/2027",
+  "atualizado": "02/01/2027",
   "preliminar": {
    "Classe 8": [
     "2026-10",
@@ -1072,7 +1072,7 @@
    "Moto": 24
   },
   "resumo": "Na tabela FIPE de janeiro/2027, a cesta de veículos leves caiu (-1,59%) frente a dezembro/2026. Entre os segmentos, menor queda: Caminhão (-0,23%); maior queda: SUV (-2,04%). Motos: -0,54%. Acumulado em 12 meses (leves): -8,5%.",
-  "gerado_em": "2027-01-01T23:23:40-03:00",
+  "gerado_em": "2027-01-02T14:29:10-03:00",
   "maiores_altas": [
    {
     "nome": "Volvo VM",
